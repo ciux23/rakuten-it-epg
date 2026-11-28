@@ -128,7 +128,7 @@
     <title lang="it">Passaggio a Nord-Ovest - Puntata del 28/11/2026</title>
     <desc lang="it">In questa puntata: raggiungiamo nel cuore di Roma la villa di Scipione Borghese, divenuta poi la Galleria Borghese; giungiamo nel cuore della magica isola indonesiana di Bali e nel suo verde entroterra: foreste pluviali tropicali, imponenti templi, risaie a terrazze, vulcani attivi e una cultura induista unica che si combinano per creare un luogo onirico incomparabile. La città di Autun, in Borgogna, contiene ancora le vestigia di un'antica città della Gallia romana: Augustodunum. Siamo a Roma, presso il Palazzo Bonaparte per ammirare le opere di uno dei più grandi interpreti del Novecento, il padre dell'astrattismo: Vassily Kandinsky.</desc>
   </programme>
-  <programme start="20261128161000 +0200" stop="20261128165500 +0200" channel="Rai1.it">
+  <programme start="20261128161000 +0200" stop="20261128164700 +0200" channel="Rai1.it">
     <title lang="it">A Sua immagine - Puntata del 28/11/2026</title>
     <desc lang="it">Lorena Bianchetti incontra Alessandra Galli de Min, sopravvissuta al rogo di Crans-Montana del 1° gennaio 2026. Il racconto della tragedia, il lungo percorso di cura e la riscoperta della fede, sostenuta dalla vicinanza degli amici e della famiglia. Dai pellegrinaggi a Lourdes e Assisi alla nascita di un'associazione insieme ai familiari di alcuni dei ragazzi coinvolti, una storia di rinascita e di impegno per gli altri, per custodire la memoria e impedire che simili tragedie si ripetano.</desc>
   </programme>
@@ -283,8 +283,8 @@
     <title lang="it">TG1 Sera</title>
   </programme>
   <programme start="20261129234500 +0200" stop="20261130005500 +0200" channel="Rai1.it">
-    <title lang="it">Speciale Tg1 - Puntata del 29/11/2026</title>
-    <desc lang="it">Settimanale del TG1.</desc>
+    <title lang="it">Speciale Tg1 - Le nuove tavole: i Flexitariani - Puntata del 29/11/2026</title>
+    <desc lang="it">A Speciale Tg1, un viaggio nell'Italia del cibo vegetale, un mercato in crescita che sta trasformando i consumi, le abitudini alimentari e le strategie dell'industria agroalimentare. Dai formaggi ai salumi, dai burger alla pasta fresca, il reportage indaga il fenomeno del plant based e le motivazioni di un pubblico sempre più eterogeneo, tra esigenze alimentari, scelte ambientali e nuovi stili di vita. Dalle piccole realtà artigianali ai grandi gruppi alimentari, il racconto attraversa un settore in evoluzione, tra investimenti industriali e nuove interpretazioni della tradizione gastronomica italiana. Dal caseificio vegetale in Sardegna alla piadineria plant based di Bologna, fino agli chef e ai professionisti che sperimentano nuovi ingredienti e ricette. Attraverso il contributo di economisti, nutrizionisti ed esperti di diritto agroalimentare, il reportage approfondisce gli aspetti economici, nutrizionali e normativi del fenomeno. Un viaggio tra innovazione e tradizione per comprendere come l'alimentazione vegetale stia cambiando il nostro rapporto con il cibo, riscoprendo anche le radici della cucina italiana.</desc>
   </programme>
   <programme start="20261130005500 +0200" stop="20261130010000 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
@@ -879,12 +879,12 @@
   <programme start="20261128193000 +0200" stop="20261128195100 +0200" channel="Rai3.it">
     <title lang="it">TG Regione</title>
   </programme>
-  <programme start="20261128195100 +0200" stop="20261128201500 +0200" channel="Rai3.it">
+  <programme start="20261128195100 +0200" stop="20261128200000 +0200" channel="Rai3.it">
     <title lang="it">TG Regione Meteo</title>
   </programme>
-  <programme start="20261128201500 +0200" stop="20261128202000 +0200" channel="Rai3.it">
-    <title lang="it">Generazione Bellezza</title>
-    <desc lang="it">ATTUALITA' - Generazione Bellezza, il programma ideato e condotto da Emilio Casalini, per un nuovo e affascinante viaggio attraverso un'Italia laboriosa, visionaria e ostinata. Venti nuove puntate raccontano la storia di chi  - ha deciso di non arrendersi allo spopolamento, al degrado o alle rassegnazioni del presente, dimostrando come l'unione tra cultura, innovazione e senso di comunità sappia trasformare territori in crisi in straordinari laboratori di futuro. - Conduce Emilio Casalini Un programma di Emilio Casalini, Cristina Erbetta, Simone Giorgi e di Marta La Licata, Livia Russo, Silvia Lazzarini, Luca Cambi  A cura di Michela Sellitto Produttore Esecutivo Selma Al Mudarris Regia Davide Rinaldi</desc>
+  <programme start="20261128200000 +0200" stop="20261128202000 +0200" channel="Rai3.it">
+    <title lang="it">Generazione Bellezza - Soveria Mannelli, un futuro antico tra libri, arte e lana - Puntata del 28/11/2026</title>
+    <desc lang="it">Nella Sila catanzarese, realtà come la casa editrice Rubbettino e lo storico Lanificio Leo dimostrano che fare impresa culturale e manifatturiera di alta qualità è possibile anche nelle aree interne. Lavoro che genera reddito, un parco pieno di opere d'arte, orgoglio per inventare festival davvero originali. Imprenditori che creano le condizioni perché i giovani restino e credano nella propria terra e nel proprio futuro.</desc>
   </programme>
   <programme start="20261128202000 +0200" stop="20261128213000 +0200" channel="Rai3.it">
     <title lang="it">L'Elefante - Puntata del 28/11/2026</title>
@@ -2421,9 +2421,13 @@
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261128163000 +0200" stop="20261128170000 +0200" channel="RaiNews24.it">
+  <programme start="20261128163000 +0200" stop="20261128165000 +0200" channel="RaiNews24.it">
     <title lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIA</title>
     <desc lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIAL ROOM - , - ,</desc>
+  </programme>
+  <programme start="20261128165000 +0200" stop="20261128170000 +0200" channel="RaiNews24.it">
+    <title lang="it">Altri Mondi - Puntata del 28/11/2026</title>
+    <desc lang="it">In questa puntata: "GTA VI e le guerre culturali" a cura di Lorenzo Fantoni, "Intervista a Christopher Judge, la voce di Kratos" di Dario Marchetti, "Speedrun: Virtue and a Sledgehammer, Derelikt, Rulehouse" a cura di Alberto Alessi.</desc>
   </programme>
   <programme start="20261128170000 +0200" stop="20261128173000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
