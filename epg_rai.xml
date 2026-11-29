@@ -117,20 +117,14 @@
   </programme>
   <programme start="20261129140000 +0200" stop="20261129150000 +0200" channel="Rai1.it">
     <title lang="it">Domenica In - Puntata del 29/11/2026</title>
-    <desc lang="it">Mara Venier, la "signora della domenica", accoglie i protagonisti dell'attualità, i grandi nomi e i nuovi talenti dello spettacolo, per una domenica pomeriggio piena di allegria, ospiti, interviste, musica e storie di vita. </desc>
+    <desc lang="it">Ospiti della punta, Alberto Ravagnani, ex sacerdote diventato popolare sui social e attualmente concorrente di Ballando con le Stelle, racconterà il suo percorso di vita e la scelta di lasciare il ministero sacerdotale. Salvo Ficarra e Valentino Picone presenteranno il loro nuovo film"La notte delle fragole".</desc>
   </programme>
   <programme start="20261129150000 +0200" stop="20261129170000 +0200" channel="Rai1.it">
-    <title lang="it">Tennis: Coppa Davis 2026  - Finale Italia – Spagna: 1o match</title>
-    <desc lang="it">Finale Italia – Spagna: 1o match</desc>
+    <title lang="it">Tennis: Coppa Davis 2026 - Finale Italia - Spagna: Musetti - Jodar</title>
+    <desc lang="it">Il primo match della finale 2026 di Coppa Davis si gioca tra Lorenzo Musetti e Rafel Jodar.</desc>
   </programme>
-  <programme start="20261129170000 +0200" stop="20261129170700 +0200" channel="Rai1.it">
-    <title lang="it">TG 1</title>
-  </programme>
-  <programme start="20261129170700 +0200" stop="20261129171000 +0200" channel="Rai1.it">
-    <title lang="it">Che tempo fa</title>
-  </programme>
-  <programme start="20261129171000 +0200" stop="20261129190000 +0200" channel="Rai1.it">
-    <title lang="it">Tennis: Coppa Davis 2026  - Finale Italia – Spagna: 2o match</title>
+  <programme start="20261129170000 +0200" stop="20261129190000 +0200" channel="Rai1.it">
+    <title lang="it">Tennis: Coppa Davis 2026 - Finale Italia - Spagna: Cobolli - Alcaraz</title>
     <desc lang="it">Tennis: Coppa Davis 2026  - Finale Italia – Spagna: 2o match</desc>
   </programme>
   <programme start="20261129190000 +0200" stop="20261129200000 +0200" channel="Rai1.it">
@@ -473,8 +467,8 @@
     <desc lang="it">Il racconto dell'attualità del calcio e degli altri sport attraverso immagini, dati, interviste e opinioni. In studio e in collegamento, i protagonisti raccontano i loro successi sportivi e personali. </desc>
   </programme>
   <programme start="20261129145500 +0200" stop="20261129152900 +0200" channel="Rai2.it">
-    <title lang="it">Pallavolo: SuperLega Credem Banca 2026-2027 - 8a giornata: Verona - Trento del 29/11/2026</title>
-    <desc lang="it">Pallavolo Maschile. Superlega Credem Banca 2026/27 8a giornata Telecronaca di Edi Dembinski e Matteo Piano</desc>
+    <title lang="it">Pallavolo: SuperLega Credem Banca 2026-2027 - 7a giornata: Rana Verona - Itas Trentino</title>
+    <desc lang="it">Il settimo turno della regular season della SuperLega offre il 53° derby dell'Adige, vale a dire il big match tra Verona e Trento.</desc>
   </programme>
   <programme start="20261129152900 +0200" stop="20261129180500 +0200" channel="Rai2.it">
     <title lang="it">Domenica Sportiva Pomeriggio del 29/11/2026</title>
@@ -870,11 +864,7 @@
     <title lang="it">Blob - Puntata del 29/11/2026</title>
     <desc lang="it">Venti minuti di "surrogato televisivo". La tv smontata, rimontata e messa a nudo attraverso il montaggio per svelare cosa il video e i suoi protagonisti di tutti i giorni ci dicono in realtà.</desc>
   </programme>
-  <programme start="20261129203000 +0200" stop="20261129210000 +0200" channel="Rai3.it">
-    <title lang="it">PLAY Report</title>
-    <desc lang="it">APPROFONDIMENTO. - Un programma di Bernardo Iovene, Giulio Valesini  Conduttori Claudia Di Pasquale, Daniele Piervincenzi  Con la collaborazione di Cataldo Ciccolella, Ilaria Proietti  E di Alessia Marzi, Greta Orsi  Capo Progetto Paola Bisogni Di Battista  Regia Claudio Del Signore</desc>
-  </programme>
-  <programme start="20261129210000 +0200" stop="20261129231500 +0200" channel="Rai3.it">
+  <programme start="20261129203000 +0200" stop="20261129231500 +0200" channel="Rai3.it">
     <title lang="it">Report - Puntata del 29/11/2026</title>
     <desc lang="it">Il sistema dei finanziamenti garantiti dallo Stato e gli interrogativi sui controlli delle imprese beneficiarie. Report ricostruisce il caso di Banca Progetto, al centro di un'inchiesta giudiziaria sui prestiti che sarebbero arrivati anche a società vicine alla 'ndrangheta, tra imprenditori, mediatori e rapporti con la politica. Dalla difesa del Made in Italy al Bangladesh, dove vengono prodotte le magliette ufficiali di Fratelli d'Italia: un viaggio nelle fabbriche tessili per documentare le condizioni di lavoro degli operai. Sempre sul fronte del Made in Italy, l'ascesa e la crisi di una dinastia dell'industria alimentare emiliana, tra debiti, bilanci e rapporti con il mondo della politica e delle banche. Infine, Giulia Innocenzi torna a occuparsi della filiera delle uova, tra interrogazioni parlamentari, ispezioni dei Nas e nuove rivelazioni dopo l'inchiesta sul maggiore produttore europeo.</desc>
   </programme>
@@ -3192,99 +3182,96 @@
     <desc lang="it">La storica rubrica Rai che mostra tutti i gol e le azioni salienti degli anticipi di campionato di Serie A. </desc>
   </programme>
   <programme start="20261129115500 +0200" stop="20261129130000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci di Fondo. Coppa del Mondo Ruka: 20 km Mass Start femminile - t. libera</title>
-    <desc lang="it">Sci di Fondo. Coppa del Mondo Ruka: 20 km Mass Start femminile - t. libera</desc>
+    <title lang="it">Sci di Fondo: Coppa del Mondo 2026-2027 - Ruka: 20 km Mass Start femminile a tecnica libera</title>
+    <desc lang="it">Ruka: 20 km Mass Start femminile a tecnica libera</desc>
   </programme>
   <programme start="20261129130000 +0200" stop="20261129140000 +0200" channel="RaiSport.it">
-    <title lang="it">Passaggi</title>
+    <title lang="it">Passaggi - 20/11/2026</title>
+    <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere. A cura della Redazione Speciali di Rai Sport</desc>
   </programme>
   <programme start="20261129140000 +0200" stop="20261129161500 +0200" channel="RaiSport.it">
-    <title lang="it">Rugby. Serie A Elite maschile: Vicenza-Fiamme Oro - 4a g.ta</title>
-    <desc lang="it">Rugby. Serie A Elite maschile: Vicenza-Fiamme Oro - 4a g.ta</desc>
+    <title lang="it">Rugby: Serie A Elite 2026-2027 - 4a giornata: Vicenza - Fiamme Oro</title>
+    <desc lang="it">4a giornata: Vicenza - Fiamme Oro</desc>
   </programme>
   <programme start="20261129161500 +0200" stop="20261129173500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Killington: Slalom (1a manche)</title>
+    <desc lang="it">Va in scena sulle nevi di Killington, sulla pista Superstar, il terzo slalom stagionale della Coppa del Mondo e il primo per Her Majesty Mikaela Shiffrin che qui ha trionfato molte volte.</desc>
   </programme>
   <programme start="20261129173500 +0200" stop="20261129175500 +0200" channel="RaiSport.it">
     <title lang="it">Memory</title>
     <desc lang="it">Memory - Rai Sport</desc>
   </programme>
   <programme start="20261129175500 +0200" stop="20261129190000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Copper Mountain: Gigante (1a manche)</title>
+    <desc lang="it">Al via il secondo gigante della stagione a Copper Mountain, negli Stati Uniti. Scendono in pista ben sette atleti azzurri, tra loro Alex Vinatzer e Giovanni Franzoni.</desc>
   </programme>
   <programme start="20261129190000 +0200" stop="20261129192500 +0200" channel="RaiSport.it">
     <title lang="it">Memory</title>
     <desc lang="it">Memory - Rai Sport</desc>
   </programme>
   <programme start="20261129192500 +0200" stop="20261129203000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Killington: Slalom (2a manche)</title>
+    <desc lang="it">Seconda manche dello slalom di Killington, scendono in ordine inverso le prime 30 atlete che hanno fatto registrare i migliori tempi nella prima manche.</desc>
   </programme>
   <programme start="20261129203000 +0200" stop="20261129205500 +0200" channel="RaiSport.it">
     <title lang="it">Memory - Rai Sport</title>
     <desc lang="it">Memory - Rai Sport</desc>
   </programme>
   <programme start="20261129205500 +0200" stop="20261129221000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Copper Mountain: Gigante (2a manche)</title>
+    <desc lang="it">Seconda manche del gigante di Copper Mountain, scendono in ordine inverso i primi 30 atleti che hanno fatto registrare i migliori tempi nella prima manche.</desc>
   </programme>
   <programme start="20261129221000 +0200" stop="20261130000000 +0200" channel="RaiSport.it">
-    <title lang="it">Biliardo Stecca. NBC Saint Vincent - 2a prova</title>
-    <desc lang="it">Biliardo Stecca. NBC Saint Vincent - 2a prova</desc>
+    <title lang="it">National Billiard Challenge 2026-2027 - 2a prova: Saint Vincent</title>
+    <desc lang="it">National Billiard Challenge - 2a prova: Saint Vincent (Gran Premio Goriziana)</desc>
   </programme>
   <programme start="20261130000000 +0200" stop="20261130024000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallavolo Maschile: Superlega Credem Banca 2026/27 Verona - Trento</title>
-    <desc lang="it">Pallavolo Maschile: Superlega Credem Banca 2026/27 Verona - Trento</desc>
+    <title lang="it">Pallavolo: SuperLega Credem Banca 2026-2027 - 7a giornata: Rana Verona - Itas Trentino</title>
+    <desc lang="it">Il settimo turno della regular season della SuperLega offre il 53° derby dell'Adige, vale a dire il big match tra Verona e Trento.</desc>
   </programme>
   <programme start="20261130024000 +0200" stop="20261130034000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Killington: Slalom (1a manche)</title>
+    <desc lang="it">Va in scena sulle nevi di Killington, sulla pista Superstar, il terzo slalom stagionale della Coppa del Mondo e il primo per Her Majesty Mikaela Shiffrin che qui ha trionfato molte volte.</desc>
   </programme>
   <programme start="20261130034000 +0200" stop="20261130044000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Killington: Slalom (2a manche)</title>
+    <desc lang="it">Seconda manche dello slalom di Killington, scendono in ordine inverso le prime 30 atlete che hanno fatto registrare i migliori tempi nella prima manche.</desc>
   </programme>
   <programme start="20261130044000 +0200" stop="20261130060000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Copper Mountain: Gigante (2a manche)</title>
+    <desc lang="it">Seconda manche del gigante di Copper Mountain, scendono in ordine inverso i primi 30 atleti che hanno fatto registrare i migliori tempi nella prima manche.</desc>
   </programme>
   <programme start="20261130060000 +0200" stop="20261130075000 +0200" channel="RaiSport.it">
-    <title lang="it">Domenica Sportiva</title>
-    <desc lang="it">Notizie, approfondimenti e interviste su tutti i principali eventi sportivi del fine settimana: dal calcio agli altri sport di squadra, dai motori al ciclismo, con servizi filmati, ospiti in studio e collegamenti con i protagonisti di tutto il mondo dello sport.</desc>
+    <title lang="it">Domenica Sportiva - Puntata del 29/11/2026</title>
+    <desc lang="it">Il racconto dell'attualità del calcio e degli altri sport attraverso immagini, dati, interviste ed opinioni. In studio ed in collegamento, i protagonisti raccontano i loro successi sportivi e personali. </desc>
   </programme>
   <programme start="20261130075000 +0200" stop="20261130082500 +0200" channel="RaiSport.it">
-    <title lang="it">Domenica Sportiva Extra Time</title>
-    <desc lang="it">Notizie, approfondimenti e interviste su tutti i principali eventi sportivi del fine settimana: dal calcio agli altri sport di squadra, dai motori al ciclismo, con servizi filmati, ospiti in studio e collegamenti con i protagonisti di tutto il mondo dello sport.</desc>
+    <title lang="it">Domenica Sportiva Extratime - 29/11/2026</title>
+    <desc lang="it">Servizi, interviste ed approfondimenti a tutto campo, cronaca ed anticipazioni sugli eventi più importanti dello Sport e sul mondo dei Motori. </desc>
   </programme>
   <programme start="20261130082500 +0200" stop="20261130102500 +0200" channel="RaiSport.it">
-    <title lang="it">Rugby. Serie A Elite maschile: Vicenza-Fiamme Oro - 4a g.ta</title>
-    <desc lang="it">Rugby. Serie A Elite maschile: Vicenza-Fiamme Oro - 4a g.ta</desc>
+    <title lang="it">Rugby: Serie A Elite 2026-2027 - 4a giornata: Vicenza - Fiamme Oro</title>
+    <desc lang="it">4a giornata: Vicenza - Fiamme Oro</desc>
   </programme>
   <programme start="20261130102500 +0200" stop="20261130114500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Killington: Slalom (1a manche)</title>
+    <desc lang="it">Va in scena sulle nevi di Killington, sulla pista Superstar, il terzo slalom stagionale della Coppa del Mondo e il primo per Her Majesty Mikaela Shiffrin che qui ha trionfato molte volte.</desc>
   </programme>
-  <programme start="20261130114500 +0200" stop="20261130130000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Killington: Slalom femminile - 2a manche</desc>
+  <programme start="20261130114500 +0200" stop="20261130132000 +0200" channel="RaiSport.it">
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Killington: Slalom (2a manche)</title>
+    <desc lang="it">Seconda manche dello slalom di Killington, scendono in ordine inverso le prime 30 atlete che hanno fatto registrare i migliori tempi nella prima manche.</desc>
   </programme>
-  <programme start="20261130130000 +0200" stop="20261130143000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 1a manche</desc>
+  <programme start="20261130132000 +0200" stop="20261130162000 +0200" channel="RaiSport.it">
+    <title lang="it">Calcio: Mondiali U17 2026 - Sedicesimi di finale: Italia - Tagikistan</title>
+    <desc lang="it">Dopo aver chiuso il Gruppo E a punteggio pieno con tre vittorie su tre, l'Italia affronta il Tagikistan nei sedicesimi di finale dei Mondiali Under 17 2026. Gli Azzurrini di Daniele Franceschini si giocano l'accesso agli ottavi nella prima sfida a eliminazione diretta del torneo.</desc>
   </programme>
-  <programme start="20261130143000 +0200" stop="20261130161000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Copper: Slalom Gigante maschile - 2a manche</desc>
-  </programme>
-  <programme start="20261130161000 +0200" stop="20261130173000 +0200" channel="RaiSport.it">
-    <title lang="it">Ciclocross. Coppa del Mondo Tabor - Elite Donne</title>
-    <desc lang="it">Ciclocross. Coppa del Mondo Tabor - Elite Donne</desc>
+  <programme start="20261130162000 +0200" stop="20261130173000 +0200" channel="RaiSport.it">
+    <title lang="it">Ciclocross: Coppa del Mondo 2026-2027 - Tabor: Elite Donne</title>
+    <desc lang="it">Coppa del Mondo - Tabor: Elite Donne</desc>
   </programme>
   <programme start="20261130173000 +0200" stop="20261130190000 +0200" channel="RaiSport.it">
-    <title lang="it">Ciclocross. Coppa del Mondo Tabor - Elite Uomini</title>
-    <desc lang="it">Ciclocross. Coppa del Mondo Tabor - Elite Uomini</desc>
+    <title lang="it">Ciclocross: Coppa del Mondo 2026-2027 - Tabor: Elite Uomini</title>
+    <desc lang="it">Coppa del Mondo - Tabor: Elite Uomini</desc>
   </programme>
   <programme start="20261130190000 +0200" stop="20261130193000 +0200" channel="RaiSport.it">
     <title lang="it">Ciclocross. Monselice in Rosa Cross</title>
