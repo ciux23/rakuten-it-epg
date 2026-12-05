@@ -12,25 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261205030000 +0200" stop="20261205071900 +0200" channel="pluto_film_tv">
+  <programme start="20261205123000 +0200" stop="20261205150344 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261205071900 +0200" stop="20261205091500 +0200" channel="pluto_film_tv">
-    <title lang="it">Fuga da Pretoria</title>
-    <desc lang="it">Arrestati per aver partecipato ad operazioni segrete per conto dell'African National Congress di Nelson Mandela, due attivisti sudafricani cercano di inviare un messaggio al regime dell'apartheid e fuggire dalla famigerata prigione di Pretoria.</desc>
-  </programme>
-  <programme start="20261205091500 +0200" stop="20261205110144 +0200" channel="pluto_film_tv">
-    <title lang="it">Dead Heat</title>
-    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
-  </programme>
-  <programme start="20261205110144 +0200" stop="20261205132044 +0200" channel="pluto_film_tv">
-    <title lang="it">Verso il Sole</title>
-    <desc lang="it">Blue è un giovane navajo che sta scontando una duplice condanna ed è affetto da un tumore incurabile che non gli lascia scampo.</desc>
-  </programme>
-  <programme start="20261205132044 +0200" stop="20261205150344 +0200" channel="pluto_film_tv">
-    <title lang="it">Hard Night</title>
-    <desc lang="it">Basato sulla presunta storia vera dello sceneggiatore Jerry Stahl, con uno stipendio da $ 5.000 a settimana e l'abitudine di consumare $ 6.000 di cocaina a settimana.</desc>
   </programme>
   <programme start="20261205150344 +0200" stop="20261205172244 +0200" channel="pluto_film_tv">
     <title lang="it">Verso il Sole</title>
@@ -60,41 +44,53 @@
     <title lang="it">Kill Command</title>
     <desc lang="it">La società è diventata dipendente dalla tecnologia. Un'unità dell'esercito viene trasferita in un'isola, si aggrega anche Mills, una ragazza ibrido uomo-macchina. Un semplice allenamento si trasforma in una battaglia per la sopravvivenza.</desc>
   </programme>
-  <programme start="20261206030000 +0200" stop="20261206150000 +0200" channel="pluto_film_tv">
+  <programme start="20261206034425 +0200" stop="20261206062725 +0200" channel="pluto_film_tv">
+    <title lang="it">Una Moglie</title>
+    <desc lang="it">Mabel, donna emotivamente fragile che fatica a nascondere il suo alcolismo, è la moglie di Nick e madre di tre bambini. Bisognosa di attenzioni da parte di tutti, la donna si lascia andare ad atteggiamenti che creano frizioni nel nucleo familiare.</desc>
+  </programme>
+  <programme start="20261206062725 +0200" stop="20261206084225 +0200" channel="pluto_film_tv">
+    <title lang="it">The Diviners</title>
+    <desc lang="it">The Diviners narra la storia di Morag Gunn, un’orfana della regione delle praterie diventata poi una famosa scrittrice, e del suo bisogno di comprendere e riconciliarsi con il proprio passato.</desc>
+  </programme>
+  <programme start="20261206084225 +0200" stop="20261206103125 +0200" channel="pluto_film_tv">
+    <title lang="it">Stay - Nel Labirinto della Mente</title>
+    <desc lang="it">La storia thriller di uno psichiatra e dei suoi febbrili tentativi di impedire a un paziente introverso di suicidarsi. Ma quest'ultimo nasconde misteri inquietanti e surreali</desc>
+  </programme>
+  <programme start="20261206103125 +0200" stop="20261206120704 +0200" channel="pluto_film_tv">
+    <title lang="it">Destruction: Los Angeles</title>
+    <desc lang="it">Un'esplosione fatale e un improvviso terremoto sconvolgono Los Angeles, e il giornalista John Benson coglie l'occasione per coprire le ultime notizie sull'aumento dell'attività sismica.</desc>
+  </programme>
+  <programme start="20261206120704 +0200" stop="20261206133904 +0200" channel="pluto_film_tv">
+    <title lang="it">Davanti agli occhi</title>
+    <desc lang="it">All'approssimarsi dell'anniversario di una fatale sparatoria in un liceo, Diana è ossessionata dai ricordi della tragedia. Nonostante ciò è riuscita a mettere su una bella famiglia e una vita quasi idilliaca, che però minaccia di essere turbata.</desc>
+  </programme>
+  <programme start="20261206133904 +0200" stop="20261206151823 +0200" channel="pluto_film_tv">
+    <title lang="it">Alla scoperta di Charlie</title>
+    <desc lang="it">Dopo essere uscito da un istituto psichiatrico, un padre instabile cerca di convincere sua figlia che da qualche parte nei sobborghi è sepolto un tesoro. Tra equivoci e colpi di scena, questa improbabile avventura prende una piega sorprendente.</desc>
+  </programme>
+  <programme start="20261206151823 +0200" stop="20261206170723 +0200" channel="pluto_film_tv">
+    <title lang="it">Stay - Nel Labirinto della Mente</title>
+    <desc lang="it">La storia thriller di uno psichiatra e dei suoi febbrili tentativi di impedire a un paziente introverso di suicidarsi. Ma quest'ultimo nasconde misteri inquietanti e surreali</desc>
+  </programme>
+  <programme start="20261206170723 +0200" stop="20261206184723 +0200" channel="pluto_film_tv">
+    <title lang="it">La storia di Matthew Shepard</title>
+    <desc lang="it">Basato su una storia vera, la morte assurdamente violenta e crudele dello studente di college e gay dichiarato Matthew Shepard ha attratto l’attenzione di un’intera nazione.</desc>
+  </programme>
+  <programme start="20261206184723 +0200" stop="20261207003000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261206150000 +0200" stop="20261207030000 +0200" channel="pluto_film_tv">
+  <programme start="20261207003000 +0200" stop="20261207123000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261207030000 +0200" stop="20261207090000 +0200" channel="pluto_film_tv">
+  <programme start="20261207123000 +0200" stop="20261207183000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261205030000 +0200" stop="20261205063111 +0200" channel="pluto_film_azione">
+  <programme start="20261205123000 +0200" stop="20261205155656 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261205063111 +0200" stop="20261205081312 +0200" channel="pluto_film_azione">
-    <title lang="it">Elektra</title>
-    <desc lang="it">Elektra, l'eroina più sexy dei fumetti, sa uccidere anche solo con uno sguardo. Ma una missione la costringe a prendere una decisione fatale nella battaglia tra il bene e il male!</desc>
-  </programme>
-  <programme start="20261205081312 +0200" stop="20261205094712 +0200" channel="pluto_film_azione">
-    <title lang="it">Bad blood - Debito di sangue</title>
-    <desc lang="it">Hannah è bionda, carina e incastrata in una vita buia e sporca, fatta di droghe, spaccio e illegalità in tutte le sue declinazioni. Sulle sue spalle, grava la responsabilità dell'intera famiglia, coinvolta in affari illeciti e amori impossibili.</desc>
-  </programme>
-  <programme start="20261205094712 +0200" stop="20261205113112 +0200" channel="pluto_film_azione">
-    <title lang="it">Soldato di ventura</title>
-    <desc lang="it">Un mercenario viene ingaggiato per portare un professore in un'area desolata dove è precipitato un MIG russo, affinché il professore possa controllare l'aereo e portarlo via. Tuttavia, i russi non vogliono che nessuno metta le mani sull'aereo.</desc>
-  </programme>
-  <programme start="20261205113112 +0200" stop="20261205141012 +0200" channel="pluto_film_azione">
-    <title lang="it">T-34 Eroi D'Acciaio</title>
-    <desc lang="it">Nel 1944, un coraggioso gruppo di soldati russi riuscì a fuggire dalla prigionia tedesca in un leggendario carro armato T-34 semidistrutto. Erano tempi di coraggio indimenticabile, feroci combattimenti, amore e miracoli leggendari.</desc>
-  </programme>
-  <programme start="20261205141012 +0200" stop="20261205155656 +0200" channel="pluto_film_azione">
-    <title lang="it">Dead Heat</title>
-    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
   </programme>
   <programme start="20261205155656 +0200" stop="20261205174656 +0200" channel="pluto_film_azione">
     <title lang="it">Striscia Vincente</title>
@@ -124,65 +120,57 @@
     <title lang="it">Fury</title>
     <desc lang="it">Dopo venti anni di carcere, Foley ha chiuso con la vita da truffatore. L'incontro con Iris lo spinge a credere che cambiar vita sia possibile ma il suo passato ritorna in superficie.</desc>
   </programme>
-  <programme start="20261206030000 +0200" stop="20261206150000 +0200" channel="pluto_film_azione">
+  <programme start="20261206032406 +0200" stop="20261206061336 +0200" channel="pluto_film_azione">
+    <title lang="it">Vikings - L'invasione dei Franchi</title>
+    <desc lang="it">700 dc. I Franchi stanno provando a conquistare l'Europa. L'esercito di Carlo Martello uccide il re dei frisoni e getta in mare suo figlio Redbaldo. Sopravvissuto, farà ritorno con un'armata vichinga invincibile.</desc>
+  </programme>
+  <programme start="20261206061336 +0200" stop="20261206074836 +0200" channel="pluto_film_azione">
+    <title lang="it">Codice 51</title>
+    <desc lang="it">Uno specialista della chimica americano prevede grandi guadagni con una vendita di droga che capita una volta nella vita. Non tutto va come previsto e presto si ritrova invischiato in una rete di inganni.</desc>
+  </programme>
+  <programme start="20261206074836 +0200" stop="20261206092336 +0200" channel="pluto_film_azione">
+    <title lang="it">Lavalantula</title>
+    <desc lang="it">Una violenta eruzione vulcanica sulle montagne di Santa Monica dà vita a una serie di crateri da cui non esce solo lava incandescente, ma anche giganteschi ragni dotati della capacità di sputare fuoco.</desc>
+  </programme>
+  <programme start="20261206092336 +0200" stop="20261206111020 +0200" channel="pluto_film_azione">
+    <title lang="it">Dead Heat</title>
+    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
+  </programme>
+  <programme start="20261206111020 +0200" stop="20261206124703 +0200" channel="pluto_film_azione">
+    <title lang="it">Ladre per Caso</title>
+    <desc lang="it">L’introversa Carole e la ribelle Caroline hanno in comune una sola cosa: il padre Patrick, un ladro internazionale ricercato in tutto il mondo. Intenzionato a rubare uno «stradivari» da 15 milioni di euro, chiederà alle figlie di assisterlo nell’impresa.</desc>
+  </programme>
+  <programme start="20261206124703 +0200" stop="20261206142157 +0200" channel="pluto_film_azione">
+    <title lang="it">Legendary</title>
+    <desc lang="it">L'archeologo Travis Preston parte per la Cina in seguito ad alcune misteriorse segnalazioni di avvistamenti. L'obiettivo della missione è quello di dimostrare l'esistenza di una mostruosa creatura preistorica, che sta scatenando il panico.</desc>
+  </programme>
+  <programme start="20261206142157 +0200" stop="20261206160202 +0200" channel="pluto_film_azione">
+    <title lang="it">Jack Hunter e il tesoro perduto di Ugarit</title>
+    <desc lang="it">L'archeologo Jack Hunter intraprende un avventuroso viaggio in Siria alla ricerca del tesoro che suo padre cercò di trovare, rimanendo però ucciso. In compagnia di Nadia, l'uomo si trova ad affrontare un temibile nemico alleato con la mafia russa.</desc>
+  </programme>
+  <programme start="20261206160202 +0200" stop="20261206173621 +0200" channel="pluto_film_azione">
+    <title lang="it">Mega Quake 20.0</title>
+    <desc lang="it">Mentre un mega-terremoto minaccia San Francisco, alcune scosse di preavviso creano scompiglio in città. Una squadra d'élite di servizi di emergenza e di catastrofi converge sull'epicentro previsto, lavorando per salvare quante più vite possibili.</desc>
+  </programme>
+  <programme start="20261206173621 +0200" stop="20261206190854 +0200" channel="pluto_film_azione">
+    <title lang="it">Trading Paint - Oltre La Leggenda</title>
+    <desc lang="it">Cam, figlio di Sam Munroe (John Travolta), lascia la squadra del padre per correre con i rivali guidati da Linsky (Michael Madsen). Tra padre e figlio nasce una forte rivalità che si sfoga in una gara mozzafiato per il titolo di campione</desc>
+  </programme>
+  <programme start="20261206190854 +0200" stop="20261207003000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261206150000 +0200" stop="20261207030000 +0200" channel="pluto_film_azione">
+  <programme start="20261207003000 +0200" stop="20261207123000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261207030000 +0200" stop="20261207090000 +0200" channel="pluto_film_azione">
+  <programme start="20261207123000 +0200" stop="20261207183000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261205030000 +0200" stop="20261205071521 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261205123000 +0200" stop="20261205165754 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261205071521 +0200" stop="20261205081126 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Samo</title>
-    <desc lang="it">Quando la situazione sembra drammaticamente a favore dell’esercito avaro, a Grandevalle la popolazione si stringe attorno al suo nuovo eroe e combattere gli invasori barbari.</desc>
-  </programme>
-  <programme start="20261205081126 +0200" stop="20261205085518 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Contagio emotivo</title>
-    <desc lang="it">Arrivati in Zambia la squadra cerca i leopardi, l'unico animale mutato senza il vettore attivato dalla Reiding. Intanto Chloe viene rapita dalla Reiding e torturata per sapere dove è diretta la squadra ma viene salvata da Delavenne.</desc>
-  </programme>
-  <programme start="20261205085518 +0200" stop="20261205094026 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Il cucciolo</title>
-    <desc lang="it">La situazione precipita quando Jackson si fa male durante la missione del team in Zambia e si scopre che l'ospedale è invaso da animali mutati.</desc>
-  </programme>
-  <programme start="20261205094026 +0200" stop="20261205102454 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: La cura</title>
-    <desc lang="it">Chloe cerca di far luce sulla crescente minaccia rappresentata dagli animali. Jackson viene portato in ospedale e mentre sono lì Mitch lavora per creare una cura. Tuttavia, ci sono molti ostacoli che devono superare.</desc>
-  </programme>
-  <programme start="20261205102454 +0200" stop="20261205120354 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">The Lost Room: L'Occhio e l'Oggetto Primario</title>
-    <desc lang="it">In questo finale ad alta tensione di The Lost Room, Joe si serve di tutte le sue risorse e alleanze per trovare l'Oggetto Primario e salvare sua figlia.</desc>
-  </programme>
-  <programme start="20261205120354 +0200" stop="20261205125254 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Angelo oscuro, demone luminoso</title>
-    <desc lang="it">Uno slipstream catapulta l'Andromeda indietro nel tempo a poco prima della caduta del Commonwealth. L'equipaggio deve intervenire per proteggere la storia.</desc>
-  </programme>
-  <programme start="20261205125254 +0200" stop="20261205134154 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: I legami che accecano</title>
-    <desc lang="it">Dopo aver risposto a una chiamata di soccorso, l'equipaggio raccoglie il fratello di Beka, ora un Wayista, e il suo amico.</desc>
-  </programme>
-  <programme start="20261205134154 +0200" stop="20261205143054 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Le sponde del Lete</title>
-    <desc lang="it">Grazie a un buco nero Dylan riesce a comunicare con la sua ex compagna, 300 anni fa.</desc>
-  </programme>
-  <programme start="20261205143054 +0200" stop="20261205151954 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Una rosa nelle ceneri</title>
-    <desc lang="it">Dylan è prigioniero su un pianeta-prigione e deve trovare una via di fuga mentre l’equipaggio organizza il suo salvataggio.</desc>
-  </programme>
-  <programme start="20261205151954 +0200" stop="20261205160854 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Tutto l'oceano del grande Nettuno</title>
-    <desc lang="it">I Castaliani salgono a bordo dell'Andromeda per ultimare la costituzione del Nuovo Commonwealth. Quando il loro leader viene trovato morto, tutti i sospetti ricadono su Tyr.</desc>
-  </programme>
-  <programme start="20261205160854 +0200" stop="20261205165754 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Le perle che erano i suoi occhi</title>
-    <desc lang="it">Beka viene a sapere che l'ex socio in affari di suo padre è coinvolto nello spaccio di una droga  che da forte dipendenza chiamata Flash.</desc>
   </programme>
   <programme start="20261205165754 +0200" stop="20261205174654 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Andromeda: La matematica delle lacrime</title>
@@ -236,15 +224,87 @@
     <title lang="it">Mutant X: Io urlo con il corpo elettrico</title>
     <desc lang="it">Brennan viene catturato e cade sotto il controllo di Eckhart, ed è costretto a lavorare contro i Nuovi Mutanti.</desc>
   </programme>
-  <programme start="20261206030000 +0200" stop="20261206150000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261206031352 +0200" stop="20261206040252 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Roulette russa</title>
+    <desc lang="it">Mutant X viene in aiuto di un'adolescente Nuovo Mutante inseguita dai russi perché possiede il segreto di una nuova arma progettata contro i mutanti.</desc>
+  </programme>
+  <programme start="20261206040252 +0200" stop="20261206045152 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Pazza d'amore</title>
+    <desc lang="it">Shalimar si avvicina a un altro feral quando è "lussuria a prima vista", ma le cose si complicano quando il suo nuovo ragazzo cerca di trovare una cura per la sua condizione.</desc>
+  </programme>
+  <programme start="20261206045152 +0200" stop="20261206054052 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Kilohertz</title>
+    <desc lang="it">Un Nuovo Mutante viene rapito dalla sua famiglia, e Mutant X si mette in viaggio per recuperarlo e scoprire l'interesse di Eckhart per lui.</desc>
+  </programme>
+  <programme start="20261206054052 +0200" stop="20261206062952 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Il significato della morte</title>
+    <desc lang="it">Quando una piaga che colpisce solo i mutanti imperversa, Adam e Eckhart accettano di lavorare insieme per trovare una cura.</desc>
+  </programme>
+  <programme start="20261206062952 +0200" stop="20261206080852 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">The Lost Room: L'Occhio e l'Oggetto Primario</title>
+    <desc lang="it">In questo finale ad alta tensione di The Lost Room, Joe si serve di tutte le sue risorse e alleanze per trovare l'Oggetto Primario e salvare sua figlia.</desc>
+  </programme>
+  <programme start="20261206080852 +0200" stop="20261206085530 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Questa magnifica grande collina della speranza</title>
+    <desc lang="it">Jackson e il team fanno un ultimo tentativo per trovare una cura alla pandemia mondiale di animali, ma incontrano un ostacolo che potrebbe essere impenetrabile.</desc>
+  </programme>
+  <programme start="20261206085530 +0200" stop="20261206094020 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Il giorno della bestia</title>
+    <desc lang="it">In seguito al drammatico cambiamento nel comportamento violento degli animali, la squadra tenta di salvare Jamie e il leopardo il cui DNA potrebbe contenere la chiave per curare la crisi animale.</desc>
+  </programme>
+  <programme start="20261206094020 +0200" stop="20261206102509 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Caraquet</title>
+    <desc lang="it">La squadra scopre una scioccante mutazione che minaccia la vita di uno di loro.</desc>
+  </programme>
+  <programme start="20261206102509 +0200" stop="20261206111409 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Fusibile</title>
+    <desc lang="it">Eckhart cerca un mutante in grado di assorbire energia, con il quale Brennan si lega sentimentalmente.</desc>
+  </programme>
+  <programme start="20261206111409 +0200" stop="20261206120309 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: In presenza del nemico</title>
+    <desc lang="it">Jesse si innamora di un hacker di computer che Eckhart vuole "ingaggiare" per corrompere i canali di notizie del computer pubblico contro i Nuovi Mutanti... e a vantaggio della GSA.</desc>
+  </programme>
+  <programme start="20261206120309 +0200" stop="20261206125209 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Il crimine del nuovo secolo</title>
+    <desc lang="it">Un ragazzo che sta sviluppando nuove abilità mutanti è stato rapito e la squadra accetta di trovarlo per sua madre. Più tardi vengono a sapere che è stata lei a far rapire il figlio.</desc>
+  </programme>
+  <programme start="20261206125209 +0200" stop="20261206134109 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: L'ascesa della stella nera</title>
+    <desc lang="it">La squadra incontra alcune persone che cercano di introdursi in un laboratorio Genomex e scoprono che sono feral.</desc>
+  </programme>
+  <programme start="20261206134109 +0200" stop="20261206143009 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Musica di un tamburo distante</title>
+    <desc lang="it">Tyr fa un atterraggio di fortuna  con l'Eureka Maru su un pianeta nietzscheano e perde la memoria. Deve ricordarsi di quello che stava facendo prima che i Nietzscheani scoprano lui e la sua cassa di merci rubate.</desc>
+  </programme>
+  <programme start="20261206143009 +0200" stop="20261206151909 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Harper 2.0</title>
+    <desc lang="it">Dopo aver ricevuto il dono della conoscenza da un Perseide morente, Harper scopre che il Perseide era ricercato da un cacciatore di taglie, il quale ora ha spostato la sua attenzione su Harper.</desc>
+  </programme>
+  <programme start="20261206151909 +0200" stop="20261206160809 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Prospettiva forzata</title>
+    <desc lang="it">Dylan viene arrestato per aver assassinato un dittatore 300 anni fa.</desc>
+  </programme>
+  <programme start="20261206160809 +0200" stop="20261206165709 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: La somma delle parti</title>
+    <desc lang="it">L’Andromeda viene affondata da un drone del Consenso delle Parti, una mitica società meccanica. Nonostante si dimostri inizialmente amichevole, il drone tenta di costringere la nave a unirsi al Consenso.</desc>
+  </programme>
+  <programme start="20261206165709 +0200" stop="20261206174609 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Paura e disgusto nella Via Lattea</title>
+    <desc lang="it">Gerentex è tornato e chiede a Trance e Harper di aiutarlo nel suo nuovo piano: trovare Tarn-Vedra.</desc>
+  </programme>
+  <programme start="20261206174609 +0200" stop="20261206183554 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Rivelazione Seconda Parte</title>
+    <desc lang="it">I Cinque, guidati da Magnus, tentano di trovare il labirinto segreto nella città decimata di Bhalasaam. Una volta trovato, devono completare una serie di</desc>
+  </programme>
+  <programme start="20261206183554 +0200" stop="20261207003000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261206150000 +0200" stop="20261207030000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261207003000 +0200" stop="20261207123000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261207030000 +0200" stop="20261207090000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261207123000 +0200" stop="20261207183000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
