@@ -113,7 +113,7 @@
   </programme>
   <programme start="20261206140000 +0200" stop="20261206171500 +0200" channel="Rai1.it">
     <title lang="it">Domenica In - Puntata del 06/12/2026</title>
-    <desc lang="it">Mara Venier, la "signora della domenica", accoglie i protagonisti dell'attualità, i grandi nomi e i nuovi talenti dello spettacolo, per una domenica pomeriggio piena di allegria, ospiti, interviste, musica e storie di vita. </desc>
+    <desc lang="it">Mara Venier, la "signora della domenica", accoglie i protagonisti dell'attualità, i grandi nomi e i nuovi talenti dello spettacolo, per una domenica pomeriggio piena di allegria, ospiti, interviste, musica e storie di vita.  Ospiti della puntata: Ornella Muti, Loretta Goggi con la regista Antonia Liskova, Simona Ventura e Giovanni Terzi, Marco Masini,Gabriele Cirilli insieme al figlio Mattia. Per lo spazio dedicato all'attualità, Mara Venier e Tommaso Cerno commentano gli ultimi sviluppi del caso Garlasco insieme a Bruno Vespa, Rita Cavallaro, Ilenia Petracalvina e al magistrato Annalisa Imparato.  </desc>
   </programme>
   <programme start="20261206171500 +0200" stop="20261206171800 +0200" channel="Rai1.it">
     <title lang="it">TG 1</title>
@@ -123,7 +123,7 @@
   </programme>
   <programme start="20261206172000 +0200" stop="20261206184000 +0200" channel="Rai1.it">
     <title lang="it">Da noi...a ruota libera - Puntata del 06/12/2026</title>
-    <desc lang="it">Francesca Fialdini racconta la vita artistica e privata di personaggi celebri e non che hanno saputo imprimere un "giro di ruota" originale e positivo alla propria vita e a quella degli altri compiendo scelte coraggiose e anticonvenzionali. Un percorso di emozioni, ricordi, riflessioni, momenti d'ironia e leggerezza.</desc>
+    <desc lang="it">Francesca Fialdini racconta la vita artistica e privata di personaggi celebri e non che hanno saputo imprimere un "giro di ruota" originale e positivo alla propria vita e a quella degli altri compiendo scelte coraggiose e anticonvenzionali. Un percorso di emozioni, ricordi, riflessioni, momenti d'ironia e leggerezza. Tra gli ospiti: Ivan Zazzaroni, Flavio Insinna, Nanni Moretti e Jasmine Trinca.</desc>
   </programme>
   <programme start="20261206184000 +0200" stop="20261206200000 +0200" channel="Rai1.it">
     <title lang="it">L'Eredità weekend - Puntata del 06/12/2026</title>
@@ -1041,7 +1041,7 @@
   </programme>
   <programme start="20261207211500 +0200" stop="20261208000000 +0200" channel="Rai3.it">
     <title lang="it">Lo stato delle cose - Puntata del 07/12/2026</title>
-    <desc lang="it">Massimo Giletti racconta i fatti, gli eventi e le storie al centro del dibattito pubblico. </desc>
+    <desc lang="it">In apertura di puntata, il consueto appuntamento con Michele Santoro e il suo racconto dell'attualità politica italiana e internazionale. A seguire, spazio all'inchiesta  sul delitto di Garlasco con il racconto del terremoto che nei giorni scorsi ha scosso il Ris: sotto i riflettori gli uomini che eseguirono le analisi dopo il delitto di Chiara Poggi, in particolare il generale Luciano Garofano, allora a capo del Ris di Parma, e il tenente colonnello Alberto Marino, titolare delle analisi genetiche. Dopo il faccia a faccia con Giada Bocellari, storica avvocata di Alberto Stasi, se ne discute con gli altri ospiti in studio: l'avvocato di Stasi Antonio De Rensis e il vicedirettore de "La Verità" Francesco Borgonovo. Prosegue, inoltre, l'inchiesta sul suicidio dell'ex capo della Polizia Gianni De Gennaro e il depistaggio della strage di via d'Amelio con interviste esclusive ai protagonisti del caso e a una "gola profonda" che conosce molti segreti di Cosa Nostra. Ospiti: il magistrato Antonio Ingroia e i giornalisti Sandra Amurri, Tommaso Cerno, Giuseppe Pipitone.</desc>
   </programme>
   <programme start="20261208000000 +0200" stop="20261208010000 +0200" channel="Rai3.it">
     <title lang="it">TG3 Linea Notte</title>
@@ -1873,11 +1873,11 @@
     <title lang="it">Tatanka</title>
     <desc lang="it">Nei feudi della camorra, in una terra dilaniata da una guerra cruenta, la straordinaria avventura di un ragazzo che riesce a sfuggire ad un destino che sembra segnato. Ispirato alla vita del pugile Clemente Russo, che ne è anche protagonista.</desc>
   </programme>
-  <programme start="20261206140000 +0200" stop="20261206155500 +0200" channel="RaiMovie.it">
+  <programme start="20261206140000 +0200" stop="20261206155700 +0200" channel="RaiMovie.it">
     <title lang="it">L'immortale</title>
     <desc lang="it">L'ex criminale marsigliese Charly Matteï aveva deciso di cambiare vita e negli ultimi anni si era dedicato solo a sua moglie e ai suoi due bambini. Un giorno però viene crivellato da 22 pallottole in un parcheggio del vecchio porto. Inaspettatamente sopravvive e decide di prendersi la sua vendetta. </desc>
   </programme>
-  <programme start="20261206155500 +0200" stop="20261206174500 +0200" channel="RaiMovie.it">
+  <programme start="20261206155700 +0200" stop="20261206174500 +0200" channel="RaiMovie.it">
     <title lang="it">Pronti a morire</title>
     <desc lang="it">Nel Vecchio West, una pistolera in cerca di vendetta si iscrive a una gara di duelli gestita dal boss locale. Il predicatore Cort e il giovane Kid le tengono gli occhi addosso. Disponibile anche in lingua originale.</desc>
   </programme>
@@ -3218,46 +3218,48 @@
     <desc lang="it">Coppa del Mondo - Trondheim: 10+10 km Skiathlon femminile</desc>
   </programme>
   <programme start="20261206200000 +0200" stop="20261206205500 +0200" channel="RaiSport.it">
-    <title lang="it">Ippica. Gran Premio Allevatori Roma</title>
-    <desc lang="it">Ippica. Gran Premio Allevatori Roma</desc>
+    <title lang="it">Ippica: Gran Premio Allevatori 2026 - Gara maschile</title>
+    <desc lang="it">Gran Premio Allevatori - Gara maschile</desc>
   </programme>
   <programme start="20261206205500 +0200" stop="20261206220000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Beaver Creek: Slalom Gigante maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Beaver Creek: Slalom Gigante maschile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Beaver Creek: Slalom Gigante maschile (2a manche)</title>
+    <desc lang="it">A Beaver Creek va in scena la seconda manche dello slalom gigante maschile di Coppa del Mondo. Sulla Birds of Prey i migliori specialisti si giocano la vittoria dopo i distacchi maturati nella prima manche.</desc>
   </programme>
   <programme start="20261206220000 +0200" stop="20261206225500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci di Fondo. Coppa del Mondo Trondheim: 20 km Skiathlon maschile</title>
-    <desc lang="it">Sci di Fondo. Coppa del Mondo Trondheim: 20 km Skiathlon maschile</desc>
+    <title lang="it">Sci di Fondo: Coppa del Mondo 2026-2027 - Trondheim: 10+10 km Skiathlon maschile</title>
+    <desc lang="it">Coppa del Mondo - Trondheim: 10+10 km Skiathlon maschile</desc>
   </programme>
   <programme start="20261206225500 +0200" stop="20261207000000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci di Fondo. Coppa de Mondo Trondheim: 20 km Skiathlon femminile</title>
-    <desc lang="it">Sci di Fondo. Coppa de Mondo Trondheim: 20 km Skiathlon femminile</desc>
+    <title lang="it">Sci di Fondo: Coppa del Mondo 2026-2027 - Trondheim: 10+10 km Skiathlon femminile</title>
+    <desc lang="it">Coppa del Mondo - Trondheim: 10+10 km Skiathlon femminile</desc>
   </programme>
   <programme start="20261207000000 +0200" stop="20261207015500 +0200" channel="RaiSport.it">
-    <title lang="it">World Aquatics Pechino 2026: Camp. Mondiali Nuoto vasca corta 6a giornata: Batterie</title>
-    <desc lang="it">World Aquatics Pechino 2026: Camp. Mondiali Nuoto vasca corta 6a giornata: Batterie</desc>
+    <title lang="it">Mondiali Nuoto vasca corta 2026 - 6a giornata: Batterie</title>
+    <desc lang="it">A Pechino proseguono i Mondiali di nuoto in vasca corta 2026. Nella sessione mattutina della quinta giornata spazio alle batterie di qualificazione delle diverse specialità, in vista delle semifinali e delle finali.</desc>
   </programme>
   <programme start="20261207015500 +0200" stop="20261207034500 +0200" channel="RaiSport.it">
-    <title lang="it">Calcio Nazionale Femm.le - Playoff qualificazioni Mondiali Spareggio Ritorno: ITALIA - Finlandia</title>
-    <desc lang="it">Calcio Nazionale Femm.le - Playoff qualificazioni Mondiali Spareggio Ritorno: ITALIA - Finlandia</desc>
+    <title lang="it">Calcio: Qualificazioni Mondiali femminili 2027 - Spareggi: Italia - Finlandia (ritorno)</title>
+    <desc lang="it">A Taranto l'Italia affronta la Finlandia nella gara di ritorno degli spareggi per i Mondiali femminili 2027. Dopo l'1-0 conquistato a Helsinki grazie al gol di Di Guglielmo, alle Azzurre di Andrea Soncin basta anche un pareggio per staccare il pass per la fase finale in Brasile.</desc>
   </programme>
   <programme start="20261207034500 +0200" stop="20261207060000 +0200" channel="RaiSport.it">
-    <title lang="it">World Aquatics Pechino 2026: Camp. Mondiali Nuoto vasca corta 6a giornata: Finali</title>
-    <desc lang="it">World Aquatics Pechino 2026: Camp. Mondiali Nuoto vasca corta 6a giornata: Finali</desc>
+    <title lang="it">Mondiali di Nuoto vasca corta 2026 - 6a giornata: Finali</title>
+    <desc lang="it">Nella sesta e ultima giornata dei Mondiali di nuoto in vasca corta 2026, a Pechino si disputano le ultime semifinali e finali con l'assegnazione degli ultimi titoli iridati della rassegna.</desc>
   </programme>
   <programme start="20261207060000 +0200" stop="20261207075000 +0200" channel="RaiSport.it">
-    <title lang="it">Domenica Sportiva</title>
+    <title lang="it">Domenica Sportiva - Puntata del 06/12/2026</title>
+    <desc lang="it">Il racconto dell'attualità del calcio e degli altri sport attraverso immagini, dati, interviste ed opinioni. In studio ed in collegamento, i protagonisti raccontano i loro successi sportivi e personali.</desc>
   </programme>
   <programme start="20261207075000 +0200" stop="20261207083000 +0200" channel="RaiSport.it">
-    <title lang="it">Domenica Sportiva Extra</title>
+    <title lang="it">Domenica Sportiva Extratime - 06/12/2026</title>
+    <desc lang="it">Servizi, interviste ed approfondimenti a tutto campo, cronaca ed anticipazioni sugli eventi più importanti dello Sport e sul mondo dei Motori. </desc>
   </programme>
   <programme start="20261207083000 +0200" stop="20261207104500 +0200" channel="RaiSport.it">
-    <title lang="it">Pallavolo Femminile: Serie A1 Fineco 2026/27 12a giornata: Cuneo - Brescia</title>
-    <desc lang="it">Pallavolo Femminile: Serie A1 Fineco 2026/27 12a giornata: Cuneo - Brescia</desc>
+    <title lang="it">Pallavolo: Serie A1 Fineco 2026-2027 - 12a giornata: Granda Volley Cuneo - Banca Valsabbina Millenium Brescia</title>
+    <desc lang="it">Nella dodicesima giornata della Serie A1 Fineco 2026-2027, Granda Volley Cuneo e Banca Valsabbina Millenium Brescia si affrontano in una nuova sfida del massimo campionato italiano.</desc>
   </programme>
   <programme start="20261207104500 +0200" stop="20261207115000 +0200" channel="RaiSport.it">
-    <title lang="it">Snowboard. Coppa del Mondo Pechino: Big Air</title>
-    <desc lang="it">Snowboard. Coppa del Mondo Pechino: Big Air</desc>
+    <title lang="it">Snowboard: Coppa del Mondo 2026-2027 - Pechino: Big Air</title>
+    <desc lang="it">Coppa del Mondo - Pechino: Big Air</desc>
   </programme>
   <programme start="20261207115000 +0200" stop="20261207125000 +0200" channel="RaiSport.it">
     <title lang="it">Snowboard. Coppa del Mondo Mylin: Slalom Gigante Parallelo - gara 1</title>
