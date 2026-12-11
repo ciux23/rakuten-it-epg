@@ -12,45 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261210100000 +0200" stop="20261210145515 +0200" channel="pluto_film_tv">
+  <programme start="20261211033000 +0200" stop="20261211073555 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261210145515 +0200" stop="20261210170615 +0200" channel="pluto_film_tv">
-    <title lang="it">Family Business - Sono affari di famiglia</title>
-    <desc lang="it">Vito, suo padre Jessie e il figlio Adam gestiscono insieme un'azienda di carne all'ingrosso.</desc>
-  </programme>
-  <programme start="20261210170615 +0200" stop="20261210184415 +0200" channel="pluto_film_tv">
-    <title lang="it">Ercole a New York</title>
-    <desc lang="it">Bandito dal Monte Olimpo, Ercole (Arnold Schwarzenegger) viene mandato sulla Terra dove troverà il vero amore e comincerà una promettente carriera nel mondo del bodybuilding.</desc>
-  </programme>
-  <programme start="20261210184415 +0200" stop="20261210201915 +0200" channel="pluto_film_tv">
-    <title lang="it">L'ultima volta che mi sono suicidato</title>
-    <desc lang="it">Durante gli anni Quaranta, il poeta Neal Cassady sogna una vita felice mentre si trova in balia di due amori. Tuttavia, quando la sua ragazza Joan tenta il suicidio, l'uomo deve rivalutare tutto.</desc>
-  </programme>
-  <programme start="20261210201915 +0200" stop="20261210223015 +0200" channel="pluto_film_tv">
-    <title lang="it">Family Business - Sono affari di famiglia</title>
-    <desc lang="it">Vito, suo padre Jessie e il figlio Adam gestiscono insieme un'azienda di carne all'ingrosso.</desc>
-  </programme>
-  <programme start="20261210223015 +0200" stop="20261211002305 +0200" channel="pluto_film_tv">
-    <title lang="it">The Dead Zone</title>
-    <desc lang="it">(Christopher Walken) si sveglia da un coma di cinque anni e scopre di poter vedere gli eventi del futuro. Tuttavia, il suo nuovo dono trasforma le persone contro di lui e poi lo spinge in una missione per salvare vite umane.</desc>
-  </programme>
-  <programme start="20261211002305 +0200" stop="20261211020005 +0200" channel="pluto_film_tv">
-    <title lang="it">Shutter - Ombre dal passato</title>
-    <desc lang="it">Ben e Jane sono coinvolti in un incidente stradale in cui perde la vita una giovane donna il cui corpo è disperso. Dopo qualche giorno iniziano ad avvertire strane presenze.</desc>
-  </programme>
-  <programme start="20261211020005 +0200" stop="20261211035255 +0200" channel="pluto_film_tv">
-    <title lang="it">The Dead Zone</title>
-    <desc lang="it">(Christopher Walken) si sveglia da un coma di cinque anni e scopre di poter vedere gli eventi del futuro. Tuttavia, il suo nuovo dono trasforma le persone contro di lui e poi lo spinge in una missione per salvare vite umane.</desc>
-  </programme>
-  <programme start="20261211035255 +0200" stop="20261211054055 +0200" channel="pluto_film_tv">
-    <title lang="it">Miranda</title>
-    <desc lang="it">Nella campagna ferrarese negli anni Cinquanta Miranda, una donna avvenente e disponibile gestisce una locanda in attesa del ritorno del marito Gino, disperso in guerra. Nel frattempo la donna si concede numerose scappatelle.</desc>
-  </programme>
-  <programme start="20261211054055 +0200" stop="20261211073555 +0200" channel="pluto_film_tv">
-    <title lang="it">I Giochi Dei Grandi</title>
-    <desc lang="it">Un film sulla vita matrimoniale e i suoi problemi. Racconta della relazione di un uomo sposato con la moglie del suo migliore amico e di come la loro storia sconvolga il delicato equilibrio dei rapporti per culminare in uno scambio di coppie.</desc>
   </programme>
   <programme start="20261211073555 +0200" stop="20261211092955 +0200" channel="pluto_film_tv">
     <title lang="it">Racconti Romani</title>
@@ -68,57 +32,61 @@
     <title lang="it">Family Business - Sono affari di famiglia</title>
     <desc lang="it">Vito, suo padre Jessie e il figlio Adam gestiscono insieme un'azienda di carne all'ingrosso.</desc>
   </programme>
-  <programme start="20261211153244 +0200" stop="20261211220000 +0200" channel="pluto_film_tv">
+  <programme start="20261211153244 +0200" stop="20261211171644 +0200" channel="pluto_film_tv">
+    <title lang="it">Carpool</title>
+    <desc lang="it">Le cose vanno di male in peggio quando un maldestro truffatore dirotta un gruppo di ragazzini e il suo autista stressato.</desc>
+  </programme>
+  <programme start="20261211171644 +0200" stop="20261211190144 +0200" channel="pluto_film_tv">
+    <title lang="it">Piacere Dave</title>
+    <desc lang="it">Dave Ming Chang (Eddie Murphy) è proprio un pesce fuor d'acqua. Per forza: non è affatto un uomo, ma una nave spaziale fatta a immagine del suo capitano in miniatura.</desc>
+  </programme>
+  <programme start="20261211190144 +0200" stop="20261211204544 +0200" channel="pluto_film_tv">
+    <title lang="it">Carpool</title>
+    <desc lang="it">Le cose vanno di male in peggio quando un maldestro truffatore dirotta un gruppo di ragazzini e il suo autista stressato.</desc>
+  </programme>
+  <programme start="20261211204544 +0200" stop="20261211223044 +0200" channel="pluto_film_tv">
+    <title lang="it">Piacere Dave</title>
+    <desc lang="it">Dave Ming Chang (Eddie Murphy) è proprio un pesce fuor d'acqua. Per forza: non è affatto un uomo, ma una nave spaziale fatta a immagine del suo capitano in miniatura.</desc>
+  </programme>
+  <programme start="20261211223044 +0200" stop="20261212002921 +0200" channel="pluto_film_tv">
+    <title lang="it">Hamburger Hill - Collina 937</title>
+    <desc lang="it">Vietnam, 1969, collina 937, 10° giorno, il 70% dei soldati sono caduti. Quelli sono i fatti, questa la storia. Una descrizione cruda e drammatica di una delle più cruente battaglie della guerra più sanguinosa combattuta dall'America.</desc>
+  </programme>
+  <programme start="20261212002921 +0200" stop="20261212021013 +0200" channel="pluto_film_tv">
+    <title lang="it">Bundy: an American icon</title>
+    <desc lang="it">Ted Bundy è un giovane intraprendente. Il suo charme, il suo aspetto innocente e la sua intelligenza gli permettono di manipolare giovani donne fino a convincerle a salire sul suo furgone.</desc>
+  </programme>
+  <programme start="20261212021013 +0200" stop="20261212040850 +0200" channel="pluto_film_tv">
+    <title lang="it">Hamburger Hill - Collina 937</title>
+    <desc lang="it">Vietnam, 1969, collina 937, 10° giorno, il 70% dei soldati sono caduti. Quelli sono i fatti, questa la storia. Una descrizione cruda e drammatica di una delle più cruente battaglie della guerra più sanguinosa combattuta dall'America.</desc>
+  </programme>
+  <programme start="20261212040850 +0200" stop="20261212055950 +0200" channel="pluto_film_tv">
+    <title lang="it">Pazzi per fucili</title>
+    <desc lang="it">Una teenager da quattro soldi (Drew Barrymore) uccide il suo patrigno che commette violenzs sessuali, aiuta il suo amico di penna riformato e in prigione a venire liberato per buona condotta e se le da' a gambe.</desc>
+  </programme>
+  <programme start="20261212055950 +0200" stop="20261212074050 +0200" channel="pluto_film_tv">
+    <title lang="it">Fuga da Seattle</title>
+    <desc lang="it">Jack viene trovato a letto con la moglie di un noto malavitoso di Las Vegas che sguinzaglia i suoi scagnozzi affinché rompano i piedi al ragazzo. Jack convince l'amico Pilot a fuggire e si dirigono verso Seattle.</desc>
+  </programme>
+  <programme start="20261212074050 +0200" stop="20261212092450 +0200" channel="pluto_film_tv">
+    <title lang="it">Carpool</title>
+    <desc lang="it">Le cose vanno di male in peggio quando un maldestro truffatore dirotta un gruppo di ragazzini e il suo autista stressato.</desc>
+  </programme>
+  <programme start="20261212092450 +0200" stop="20261212153000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261211220000 +0200" stop="20261212100000 +0200" channel="pluto_film_tv">
+  <programme start="20261212153000 +0200" stop="20261213033000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261212100000 +0200" stop="20261212160000 +0200" channel="pluto_film_tv">
+  <programme start="20261213033000 +0200" stop="20261213093000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261210100000 +0200" stop="20261210131916 +0200" channel="pluto_film_azione">
+  <programme start="20261211033000 +0200" stop="20261211061049 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261210131916 +0200" stop="20261210150716 +0200" channel="pluto_film_azione">
-    <title lang="it">A prova di idiota</title>
-    <desc lang="it">Sam, Rob e Kevin (Ryan Reynolds) sono i fondatori di una banda che progetta rapine “a prova di idiota” senza commetterle davvero, fino a quando un gangster di nome Leo ricatta il trio per mettere a segno un vero colpo da un milione di dollari.</desc>
-  </programme>
-  <programme start="20261210150716 +0200" stop="20261210165016 +0200" channel="pluto_film_azione">
-    <title lang="it">Mega Shark Vs Kolossus</title>
-    <desc lang="it">Mentre sta cercando una nuova fonte di energia, la Russia risveglia involontariamente un gigantesco robot di nome Kolossus creato ai tempi della guerra fredda. Intanto dal fondo dell'oceano emerge un nuovo Mega Shark che minaccia la terra.</desc>
-  </programme>
-  <programme start="20261210165016 +0200" stop="20261210183337 +0200" channel="pluto_film_azione">
-    <title lang="it">Jack Hunter e la stella del paradiso</title>
-    <desc lang="it">L'avventuriero Jack Hunter insegue attraverso l'Europa Albert Littman, il suo nemico storico, cercando di contrastare i tentativi del rivale di impadronirsi di un pericoloso e misterioso oggetto.</desc>
-  </programme>
-  <programme start="20261210183337 +0200" stop="20261210203937 +0200" channel="pluto_film_azione">
-    <title lang="it">The Knight Of Shadows</title>
-    <desc lang="it">Pu Songling è un leggendario cacciatore di demoni a cui viene chiesto di indagare sulle sparizioni di alcune ragazze del villaggio. Quando scopre che i crimini sono stati commessi da delle entità malvagie, Pu Songling combatte contro i demoni.</desc>
-  </programme>
-  <programme start="20261210203937 +0200" stop="20261210223014 +0200" channel="pluto_film_azione">
-    <title lang="it">Crypto</title>
-    <desc lang="it">Martin, incaricato di indagare sul riciclaggio, viene mandato nella sua città natale, dove si trova tra legami familiari in crisi e un oscuro mondo di hacker, criptovalute e corruzione. Più si avvicina alla verità, più mette a rischio tutto ciò che ha.</desc>
-  </programme>
-  <programme start="20261210223014 +0200" stop="20261211001658 +0200" channel="pluto_film_azione">
-    <title lang="it">Dead Heat</title>
-    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
-  </programme>
-  <programme start="20261211001658 +0200" stop="20261211015734 +0200" channel="pluto_film_azione">
-    <title lang="it">Jimmy Bobo - Bullet to the Head</title>
-    <desc lang="it">Dopo aver assistito alla morte dei rispettivi partner, un assassino di New Orleans e un detective di Washington si alleano per abbattere il nemico comune.</desc>
-  </programme>
-  <programme start="20261211015734 +0200" stop="20261211035634 +0200" channel="pluto_film_azione">
-    <title lang="it">Il Corvo 3 - Salvation</title>
-    <desc lang="it">Alex Corvis (Eric Mabius), un uomo accusato e giustiziato per il brutale assassinio della fidanzata, ritorna nel mondo dei vivi assetato di vendetta.</desc>
-  </programme>
-  <programme start="20261211035634 +0200" stop="20261211061049 +0200" channel="pluto_film_azione">
-    <title lang="it">Fabricated City</title>
-    <desc lang="it">Kwon Yoo nella vita normale è un nullafacente, ma in quella virtuale è un leader. Quando verrà arrestato ingiustamente per omicidio, saranno i suoi amici conosciuti in rete, un gruppo chiamato Resurrection, a cercare di scagionarlo.</desc>
   </programme>
   <programme start="20261211061049 +0200" stop="20261211081049 +0200" channel="pluto_film_azione">
     <title lang="it">Lies We Tell</title>
@@ -140,101 +108,61 @@
     <title lang="it">Biker Boyz</title>
     <desc lang="it">Smoke, il "Re di Cali", è il campione di corse imbattuto e indiscusso. Il suo dominio e il suo titolo sono sfidati da Kid, un giovane prodigio delle corse, in una corsa finale in cui sopravviverà il più veloce.</desc>
   </programme>
-  <programme start="20261211151509 +0200" stop="20261211220000 +0200" channel="pluto_film_azione">
+  <programme start="20261211151509 +0200" stop="20261211170153 +0200" channel="pluto_film_azione">
+    <title lang="it">Dead Heat</title>
+    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
+  </programme>
+  <programme start="20261211170153 +0200" stop="20261211184813 +0200" channel="pluto_film_azione">
+    <title lang="it">Borning 2 - Corsa Tra I Ghiacci</title>
+    <desc lang="it">Dopo due anni di prigione per corse illegali, Roy vuole rifarsi e fare da modello a sua figlia Nina. Rifiuta di correre ancora, ma quando scopre che Nina gareggerà col fidanzato, cambia idea e si prepara a sfidare di nuovo la strada.</desc>
+  </programme>
+  <programme start="20261211184813 +0200" stop="20261211203813 +0200" channel="pluto_film_azione">
+    <title lang="it">Striscia Vincente</title>
+    <desc lang="it">Un padre di famiglia riesce a escogitare un sistema per vincere alla roulette grazie ad abili trucchi mentali e calcoli matematici.</desc>
+  </programme>
+  <programme start="20261211203813 +0200" stop="20261211223013 +0200" channel="pluto_film_azione">
+    <title lang="it">Furious Speed - Curve Pericolose</title>
+    <desc lang="it">Mikel, fidanzato con la ricca ereditiera di una famiglia di gioiellieri, non riesce a resistere al fascino della bella cameriera Ari che, dopo aver trascorso una notte di fuoco insieme, lo trascina nel mondo delle corse clandestine.</desc>
+  </programme>
+  <programme start="20261211223013 +0200" stop="20261212003813 +0200" channel="pluto_film_azione">
+    <title lang="it">Biker Boyz</title>
+    <desc lang="it">Smoke, il "Re di Cali", è il campione di corse imbattuto e indiscusso. Il suo dominio e il suo titolo sono sfidati da Kid, un giovane prodigio delle corse, in una corsa finale in cui sopravviverà il più veloce.</desc>
+  </programme>
+  <programme start="20261212003813 +0200" stop="20261212022613 +0200" channel="pluto_film_azione">
+    <title lang="it">Legacy</title>
+    <desc lang="it">Un padre e suo figlio adolescente, adottato, diventano prede di aggressori sconosciuti. Sono inaspettatamente uniti nella loro lotta per la sopravvivenza da uno sconosciuto che rivela una verità inquietante.</desc>
+  </programme>
+  <programme start="20261212022613 +0200" stop="20261212044148 +0200" channel="pluto_film_azione">
+    <title lang="it">Perdita Durango</title>
+    <desc lang="it">Al confine USA-Messico, Perdita Durango e Romeo, tra traffici illeciti e rapine, ricevono l’incarico di trasportare embrioni per la cosmesi a Las Vegas. La coppia complica tutto sequestrando due giovani per un sacrificio, inseguiti da un agente della DEA.</desc>
+  </programme>
+  <programme start="20261212044148 +0200" stop="20261212063448 +0200" channel="pluto_film_azione">
+    <title lang="it">Looking Glass - Oltre lo specchio</title>
+    <desc lang="it">Una coppia acquista un motel nel deserto, ma presto si rende conto che all'interno si verificano degli eventi strani e misteriosi.</desc>
+  </programme>
+  <programme start="20261212063448 +0200" stop="20261212083959 +0200" channel="pluto_film_azione">
+    <title lang="it">Ironclad</title>
+    <desc lang="it">Nell’Inghilterra del 1215 infuria la violenta guerra tra i baroni e il re Giovanni. I baroni difendono con tutti i mezzi a disposizione i castelli che hanno occupato, contando anche sull'aiuto delle truppe francesi.</desc>
+  </programme>
+  <programme start="20261212083959 +0200" stop="20261212104759 +0200" channel="pluto_film_azione">
+    <title lang="it">Biker Boyz</title>
+    <desc lang="it">Smoke, il "Re di Cali", è il campione di corse imbattuto e indiscusso. Il suo dominio e il suo titolo sono sfidati da Kid, un giovane prodigio delle corse, in una corsa finale in cui sopravviverà il più veloce.</desc>
+  </programme>
+  <programme start="20261212104759 +0200" stop="20261212153000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261211220000 +0200" stop="20261212100000 +0200" channel="pluto_film_azione">
+  <programme start="20261212153000 +0200" stop="20261213033000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261212100000 +0200" stop="20261212160000 +0200" channel="pluto_film_azione">
+  <programme start="20261213033000 +0200" stop="20261213093000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261210100000 +0200" stop="20261210142753 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261211033000 +0200" stop="20261211071723 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261210142753 +0200" stop="20261210151653 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Il passato buio</title>
-    <desc lang="it">Trance attraversa diversi scenari, cercando di trovarne uno in cui i suoi compagni non muoiono.</desc>
-  </programme>
-  <programme start="20261210151653 +0200" stop="20261210160553 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Rischia tutto</title>
-    <desc lang="it">Una nave Andromeda più potente esplode, probabilmente a causa di un sabotaggio, costringendo Dylan e il suo equipaggio a salvarla.</desc>
-  </programme>
-  <programme start="20261210160553 +0200" stop="20261210165453 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Il cavallo giusto</title>
-    <desc lang="it">Beka mette in pericolo i suoi compagni e l’intero pianeta quando un vecchio amore si ripresenta.</desc>
-  </programme>
-  <programme start="20261210165453 +0200" stop="20261210174353 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Cosa succede a un reverendo in ritardo?</title>
-    <desc lang="it">L'Andromeda riceve una richiesta d’aiuto da Rev Bam.</desc>
-  </programme>
-  <programme start="20261210174353 +0200" stop="20261210183335 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Rapina In Banca</title>
-    <desc lang="it">La squadra va in missione di routine per recuperare un Anormale e portarlo al sicuro. Ma la missione diventa tutt'altro che di routine quando sono costretti a mettere in scena una rapina in banca per proteggere il pubblico dai danni.</desc>
-  </programme>
-  <programme start="20261210183335 +0200" stop="20261210192225 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Scia Di Sangue</title>
-    <desc lang="it">La squadra riceve una criptica chiamata di soccorso che potrebbe provenire solo da una persona... Nikola Tesla.</desc>
-  </programme>
-  <programme start="20261210192225 +0200" stop="20261210201117 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Il Supereroe 2: La Freccia Spezzata</title>
-    <desc lang="it">Kate acquisisce abilità da supereroe quando un Anormale si attacca a lei per proteggerla.</desc>
-  </programme>
-  <programme start="20261210201117 +0200" stop="20261210210100 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Animus</title>
-    <desc lang="it">Will e Henry vanno nel Regno Unito per seguire l'avvistamento di un lupo mannaro e finiscono per scoprire un oscuro collegamento con il passato... e il futuro di Henry.</desc>
-  </programme>
-  <programme start="20261210210100 +0200" stop="20261210214818 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Pangaea</title>
-    <desc lang="it">Mitch e Jamie escogitano un piano per indebolire l'Obiettivo Noè una volta per tutte. La squadra si riunisce sull'Isola di Pangea dove vengono messi a punto gli ultimi pezzi della cura.</desc>
-  </programme>
-  <programme start="20261210214818 +0200" stop="20261210223458 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Clementine</title>
-    <desc lang="it">La squadra corre contro il tempo per trovare Clementine e vaccinarla prima che il gas TX raggiunga la popolazione.</desc>
-  </programme>
-  <programme start="20261210223458 +0200" stop="20261210232302 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Il nuovo ibrido</title>
-    <desc lang="it">Dieci anni dopo che gli animali sono stati curati, ma a costo di sterilizzare la popolazione umana, una nuova minaccia sorge sotto forma di “ibridi”.</desc>
-  </programme>
-  <programme start="20261210232302 +0200" stop="20261211001209 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Diaspora blu</title>
-    <desc lang="it">Jackson e Logan scoprono un collegamento tra gli attacchi ibridi avvenuti a Portland e New York. Mitch viene interrogato da una donna che afferma di essere sua figlia, mentre un nuovo sviluppo nella ricerca di Abraham mette in pericolo la sua famiglia.</desc>
-  </programme>
-  <programme start="20261211001209 +0200" stop="20261211010118 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Momenti perduti</title>
-    <desc lang="it">Abraham e Dariela valutano l'idea di stringere un accordo con la Reiden Global per motivi personali, mentre Jamie e Clementine eseguono un rischioso intervento chirurgico su Mitch.</desc>
-  </programme>
-  <programme start="20261211010118 +0200" stop="20261211015004 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Zoo: Il faro</title>
-    <desc lang="it">Abraham e Dariela si riuniscono alla squadra mentre cercano di impedire agli ibridi di conquistare New York City.</desc>
-  </programme>
-  <programme start="20261211015004 +0200" stop="20261211024546 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">The Blackout</title>
-    <desc lang="it">In un futuro lontano, un blackout spezza ogni comunicazione e getta una nazione nel caos. Isolamento e morte si diffondono senza spiegazioni. Mentre il mondo collassa, una squadra di eroi tenta di scoprire la verità e salvare ciò che resta dell’umanità.</desc>
-  </programme>
-  <programme start="20261211024546 +0200" stop="20261211034202 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">The Blackout</title>
-    <desc lang="it">In un futuro lontano, un blackout spezza ogni comunicazione e getta una nazione nel caos. Isolamento e morte si diffondono senza spiegazioni. Mentre il mondo collassa, una squadra di eroi tenta di scoprire la verità e salvare ciò che resta dell’umanità.</desc>
-  </programme>
-  <programme start="20261211034202 +0200" stop="20261211043923 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">The Blackout</title>
-    <desc lang="it">In un futuro lontano, un blackout spezza ogni comunicazione e getta una nazione nel caos. Isolamento e morte si diffondono senza spiegazioni. Mentre il mondo collassa, una squadra di eroi tenta di scoprire la verità e salvare ciò che resta dell’umanità.</desc>
-  </programme>
-  <programme start="20261211043923 +0200" stop="20261211053123 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Humans: Primo episodio</title>
-    <desc lang="it">Quando i Synths sono catturati da Hobb gli unici che possono salvarli sono gli Hawkin che, aiutati da Pete Drummond, minacciano di rivelare tutto alla stampa se i Synths non saranno rilasciati.</desc>
-  </programme>
-  <programme start="20261211053123 +0200" stop="20261211062423 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Humans: Secondo episodio</title>
-    <desc lang="it">Laura diventa sempre più sospettosa, sentendosi minacciata dalla presenza di Anita. Hobb tiene Fred prigioniero nella sua struttura ed il segreto di Leo è rivelato.</desc>
-  </programme>
-  <programme start="20261211062423 +0200" stop="20261211071723 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Humans: Terzo episodio</title>
-    <desc lang="it">Anita salva la vita di Toby; George cerca di liberarsi e Pete è arrabbiato per l’insabbiamento dell’omicidio avvenuto nel bordello. Niska si incontra con Leo e Max.</desc>
   </programme>
   <programme start="20261211071723 +0200" stop="20261211081023 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Humans: Quarto episodio</title>
@@ -276,15 +204,99 @@
     <title lang="it">Andromeda: Volta dei cieli</title>
     <desc lang="it">Dylan sente delle voci che lo chiamano a un pianeta di "fuoco e ghiaccio".</desc>
   </programme>
-  <programme start="20261211153125 +0200" stop="20261211220000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261211153125 +0200" stop="20261211162025 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: La voce profonda di mezzanotte</title>
+    <desc lang="it">Mentre è alla prese con due branchi di Nietzscheani, l'equipaggio cattura un nemico il quale sostiene che una mappa dello slipstream sia nelle mani del suo branco.</desc>
+  </programme>
+  <programme start="20261211162025 +0200" stop="20261211170925 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: L'illusione di Maestà</title>
+    <desc lang="it">Un errore durante l'uscita dallo slipstream catapulta l'Andromeda nel sistema Prolon. L’equipaggio salva una navicella d’emergenza dalla fine certa, ma il branco la rivuole indietro.</desc>
+  </programme>
+  <programme start="20261211170925 +0200" stop="20261211175825 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Crepuscolo degli idoli</title>
+    <desc lang="it">Mentre l'equipaggio è alla ricerca di una colonia perduta di Nietzscheani, scopre che un altro equipaggio li ha aiutati in segreto.</desc>
+  </programme>
+  <programme start="20261211175825 +0200" stop="20261211184718 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Violazione</title>
+    <desc lang="it">Magnus risponde a una chiamata anonima di aiuto in un edificio abbandonato.  Ma quando rimane intrappolata all'interno, scopre che chiunque abbia fatto la chiamata ha un'agenda molto diversa.</desc>
+  </programme>
+  <programme start="20261211184718 +0200" stop="20261211193659 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Per Il Re e Per La Patria</title>
+    <desc lang="it">Con Adam Worth sotto stretta sorveglianza al Santuario, Magnus rivela i turbolenti inizi che condivide con i Cinque.</desc>
+  </programme>
+  <programme start="20261211193659 +0200" stop="20261211202559 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Veglia</title>
+    <desc lang="it">Ignorando l'avvertimento di Magnus, Will accetta l'offerta di Adam Worth di mostrare loro come accedere alla Città nascosta.</desc>
+  </programme>
+  <programme start="20261211202559 +0200" stop="20261211211459 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Citta Sotterranea</title>
+    <desc lang="it">Magnus e la squadra si preparano per il viaggio, sperando di trovare l'ingresso alla città nascosta... e il padre di Magnus.</desc>
+  </programme>
+  <programme start="20261211211459 +0200" stop="20261211220406 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Diaspora blu</title>
+    <desc lang="it">Jackson e Logan scoprono un collegamento tra gli attacchi ibridi avvenuti a Portland e New York. Mitch viene interrogato da una donna che afferma di essere sua figlia, mentre un nuovo sviluppo nella ricerca di Abraham mette in pericolo la sua famiglia.</desc>
+  </programme>
+  <programme start="20261211220406 +0200" stop="20261211225315 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Momenti perduti</title>
+    <desc lang="it">Abraham e Dariela valutano l'idea di stringere un accordo con la Reiden Global per motivi personali, mentre Jamie e Clementine eseguono un rischioso intervento chirurgico su Mitch.</desc>
+  </programme>
+  <programme start="20261211225315 +0200" stop="20261211234201 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Il faro</title>
+    <desc lang="it">Abraham e Dariela si riuniscono alla squadra mentre cercano di impedire agli ibridi di conquistare New York City.</desc>
+  </programme>
+  <programme start="20261211234201 +0200" stop="20261212003105 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: I Gentiluomini</title>
+    <desc lang="it">Mentre Jamie è in arresto, riesce a manipolare Mitch e Logan affinché l'aiutino a dare la caccia ai pastori, membri di un gruppo segreto responsabile della sterilizzazione degli umani.</desc>
+  </programme>
+  <programme start="20261212003105 +0200" stop="20261212012010 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: Oz è Oz</title>
+    <desc lang="it">Mitch cerca di salvare Clementine dai suoi rapitori, e uno sguardo al passato della sorella di Jackson, Abigail, rivela le origini degli ibridi.</desc>
+  </programme>
+  <programme start="20261212012010 +0200" stop="20261212020905 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: L'ibrido fantasma</title>
+    <desc lang="it">La squadra parte per una missione di salvataggio per il figlio di Abe e Dariela, Isaac. Poi, alla ricerca di informazioni su un nuovo ibrido, Mitch e Jamie si recano in California, dove incontrano un volto familiare del loro passato.</desc>
+  </programme>
+  <programme start="20261212020905 +0200" stop="20261212030205 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Quinto episodio</title>
+    <desc lang="it">Leo manda Niska, inseguita da Karen, a casa di George. Tra i due inizia una strana amicizia; il segreto di Joe minaccia di distruggere la famiglia Hawkin quando Mattie scopre la verità.</desc>
+  </programme>
+  <programme start="20261212030205 +0200" stop="20261212035605 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Sesto episodio</title>
+    <desc lang="it">Mentre la famiglia Hawkin continua a disgregarsi, Laura fa una confessione che avrà gravi implicazioni per Anita, e Mattie si chiede se potrà mai perdonarla.</desc>
+  </programme>
+  <programme start="20261212035605 +0200" stop="20261212044905 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Settimo episodio</title>
+    <desc lang="it">Fred, Niska, e Mia si riuniscono presso gli Hawkin per salvare Max, ma la polizia è sulle loro tracce e sono costretti a fuggire ancora una volta.</desc>
+  </programme>
+  <programme start="20261212044905 +0200" stop="20261212054005 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Ottavo episodio</title>
+    <desc lang="it">Quando i Synths sono catturati da Hobb gli unici che possono salvarli sono gli Hawkin che, aiutati da Pete Drummond, minacciano di rivelare tutto alla stampa se i Synths non saranno rilasciati.</desc>
+  </programme>
+  <programme start="20261212054005 +0200" stop="20261212063305 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Primo episodio</title>
+    <desc lang="it">La famiglia Hawkin cerca di rimettersi in sesto, Niska si ritrova di fronte a una decisione fatale mentre si trova in fuga a Berlino.</desc>
+  </programme>
+  <programme start="20261212063305 +0200" stop="20261212072605 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Secondo episodio</title>
+    <desc lang="it">Karen e Pete scoprono dell'esistenza di un Synth speciale che stanno vendendo sul mercato nero.</desc>
+  </programme>
+  <programme start="20261212072605 +0200" stop="20261212081905 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Terzo episodio</title>
+    <desc lang="it">Athen arriva in Gran Bretagna per incontrare Hobb mentre comincia il controllo della coscienza di Niska per fare una diagnosi.</desc>
+  </programme>
+  <programme start="20261212081905 +0200" stop="20261212090809 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Zoo: I Gentiluomini</title>
+    <desc lang="it">Mentre Jamie è in arresto, riesce a manipolare Mitch e Logan affinché l'aiutino a dare la caccia ai pastori, membri di un gruppo segreto responsabile della sterilizzazione degli umani.</desc>
+  </programme>
+  <programme start="20261212090809 +0200" stop="20261212153000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261211220000 +0200" stop="20261212100000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261212153000 +0200" stop="20261213033000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261212100000 +0200" stop="20261212160000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261213033000 +0200" stop="20261213093000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
