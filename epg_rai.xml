@@ -75,10 +75,10 @@
     <title lang="it">UnoMattina in famiglia - Puntata del 12/12/2026</title>
     <desc lang="it">Il buongiorno di Monica Setta, Beppe Convertini e Ingrid Muccitelli che commentano con gli ospiti l'attualità e i fatti di cronaca più importanti della settimana.</desc>
   </programme>
-  <programme start="20261212085500 +0200" stop="20261212085500 +0200" channel="Rai1.it">
+  <programme start="20261212085500 +0200" stop="20261212085600 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
   </programme>
-  <programme start="20261212085500 +0200" stop="20261212090000 +0200" channel="Rai1.it">
+  <programme start="20261212085600 +0200" stop="20261212090000 +0200" channel="Rai1.it">
     <title lang="it">UnoMattina in famiglia - Puntata del 12/12/2026</title>
     <desc lang="it">Il buongiorno di Monica Setta, Beppe Convertini e Ingrid Muccitelli che commentano con gli ospiti l'attualità e i fatti di cronaca più importanti della settimana.</desc>
   </programme>
@@ -123,11 +123,11 @@
     <title lang="it">Passaggio a Nord-Ovest - Puntata del 12/12/2026</title>
     <desc lang="it">Un lungo viaggio alla scoperta di continenti lontani, di antiche civiltà e di spettacolari fenomeni naturali. Ancora una volta seguiamo l'essere umano e la sua capacità di adattarsi e di trasformare il mondo che lo circonda, e di dare vita, attraverso il proprio ingegno e la propria creatività, a meraviglie dell'arte e della scienza. Un programma di Alberto Angela. Con la collaborazione di Vito Lamberti ed Emilio Quinto.</desc>
   </programme>
-  <programme start="20261212161000 +0200" stop="20261212165300 +0200" channel="Rai1.it">
+  <programme start="20261212161000 +0200" stop="20261212165200 +0200" channel="Rai1.it">
     <title lang="it">A Sua immagine - Puntata del 12/12/2026</title>
     <desc lang="it">In occasione dell'incontro di Papa Leone XIV con i sacerdoti italiani, Lorena Bianchetti incontra don Francesco Fiorillo, della Fraternità del Monastero di San Magno di Fondi. Dal passato da dj alla scoperta della vocazione, il racconto di un percorso umano e spirituale che lo porta a dar vita a un luogo di preghiera, ascolto e accoglienza, con particolare attenzione ai giovani e alle famiglie che hanno vissuto la perdita di un figlio. Attraverso testimonianze e ricordi, emerge anche il suo legame con il mondo dell'arte e dello spettacolo e l'amicizia con Paolo Ruffini e Simone Cristicchi.</desc>
   </programme>
-  <programme start="20261212165300 +0200" stop="20261212165500 +0200" channel="Rai1.it">
+  <programme start="20261212165200 +0200" stop="20261212165500 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
   </programme>
   <programme start="20261212165500 +0200" stop="20261212170500 +0200" channel="Rai1.it">
@@ -273,8 +273,8 @@
     <title lang="it">TG1 Sera</title>
   </programme>
   <programme start="20261213234500 +0200" stop="20261214005500 +0200" channel="Rai1.it">
-    <title lang="it">Speciale Tg1 - Afghani anno zero: la metà cancellata - Puntata del 13/12/2026</title>
-    <desc lang="it">Settimanale del Tg1</desc>
+    <title lang="it">Speciale Tg1 - Afghane anno zero: la metà cancellata - Puntata del 13/12/2026</title>
+    <desc lang="it">A cinque anni dal ritorno al potere dei talebani, Speciale Tg1 racconta l'Afghanistan attraverso le voci delle donne. Il reportage dell'inviata Marina Sapia documenta la progressiva cancellazione dei diritti femminili, dalle restrizioni alla libertà di movimento al divieto di accesso all'istruzione superiore, raccogliendo testimonianze di privazioni, resistenza e speranze per il futuro. Il viaggio attraversa un Paese segnato da decenni di guerra, dalla minaccia del terrorismo e da una grave crisi umanitaria, aggravata dalla riduzione degli aiuti internazionali e dal rimpatrio di migliaia di persone dal Pakistan e dall'Iran. Tra loro, donne e bambine costrette a rinunciare alla possibilità di studiare. Tra passato e presente, il reportage traccia un bilancio dei vent'anni di intervento internazionale e si interroga sul futuro dell'Afghanistan, sulla gestione degli aiuti umanitari e sulle possibilità di dialogo con il regime talebano.</desc>
   </programme>
   <programme start="20261214005500 +0200" stop="20261214010000 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
@@ -385,6 +385,9 @@
   </programme>
   <programme start="20261214235500 +0200" stop="20261215000000 +0200" channel="Rai1.it">
     <title lang="it">TG1 Sera</title>
+  </programme>
+  <programme start="20261212000100 +0200" stop="20261212000200 +0200" channel="Rai2.it">
+    <title lang="it">Nuovo Evento</title>
   </programme>
   <programme start="20261212003500 +0200" stop="20261212004500 +0200" channel="Rai2.it">
     <title lang="it">Controtempo (mai) - ep1 - Max Maiorino</title>
@@ -599,8 +602,8 @@
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
   <programme start="20261213100000 +0200" stop="20261213104000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Val d'Isère: Slalom (1a manche)</title>
-    <desc lang="it">In diretta dalla Val d'Isère (FRA)</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Val d'Isère: Slalom maschile (1a manche)</title>
+    <desc lang="it">A Val d'Isère va in scena la prima manche dello slalom maschile di Coppa del Mondo. Sulla pista francese i migliori specialisti cercano subito un buon piazzamento in vista della seconda manche decisiva.</desc>
   </programme>
   <programme start="20261213104000 +0200" stop="20261213130000 +0200" channel="Rai2.it">
     <title lang="it">RaiSport Live Weekend del 13/12/2026</title>
@@ -622,22 +625,22 @@
   </programme>
   <programme start="20261213144500 +0200" stop="20261213164500 +0200" channel="Rai2.it">
     <title lang="it">Domenica Sportiva Pomeriggio del 13/12/2026</title>
-    <desc lang="it">Supervisione Massimo Proietto Conducono Gianluca Semprini, Francesca Spaziani Testa A cura di Alessandro Antinelli Produttore esecutivo Marco Benucci </desc>
-  </programme>
-  <programme start="20261213155000 +0200" stop="20261213175500 +0200" channel="Rai2.it">
-    <title lang="it">Calcio: Mondiali U17 2026 - Finale: Spagna - Italia</title>
-    <desc lang="it">Calcio: Mondiali U17 2026 - Finale: Spagna - Italia</desc>
+    <desc lang="it">Il racconto dell'attualità del calcio e degli altri sport attraverso immagini, dati, interviste e opinioni. In studio e in collegamento, i protagonisti raccontano i loro successi sportivi e personali.  </desc>
   </programme>
   <programme start="20261213164500 +0200" stop="20261213165000 +0200" channel="Rai2.it">
     <title lang="it">TG2 L.I.S.</title>
+  </programme>
+  <programme start="20261213164500 +0200" stop="20261213190000 +0200" channel="Rai2.it">
+    <title lang="it">Calcio: Mondiali U17 2026 - Finale: Spagna - Italia</title>
+    <desc lang="it">A Doha, Spagna e Italia si affrontano nella finale dei Mondiali Under 17 2026. Gli Azzurrini di Daniele Franceschini, alla prima finale iridata della loro storia, cercano il titolo contro una Spagna che punta anch'essa al primo successo mondiale di categoria.</desc>
   </programme>
   <programme start="20261213165000 +0200" stop="20261213190000 +0200" channel="Rai2.it">
     <title lang="it">Spagna - Italia</title>
     <desc lang="it">SPORT. - Calcio.  Finale Campionato Mondiale U17 Qatar In diretta da Doha (QAT) Telecronaca di Gianluigi Zamponi Commento tecnico di Simone Tiribocchi in studio Francesca Spaziani Testa e Roberto Rambaudi</desc>
   </programme>
   <programme start="20261213190000 +0200" stop="20261213203000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Beaver Creek: Super G</title>
-    <desc lang="it">In diretta da Beaver Creek (USA) </desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - Beaver Creek: Super G femminile</title>
+    <desc lang="it">A Beaver Creek va in scena il Super-G femminile di Coppa del Mondo. Sulla Birds of Prey le specialiste della velocità si sfidano in una prova tecnica e spettacolare, dove precisione e scorrevolezza possono fare la differenza.</desc>
   </programme>
   <programme start="20261213203000 +0200" stop="20261213210000 +0200" channel="Rai2.it">
     <title lang="it">TG2 20.30</title>
@@ -885,8 +888,8 @@
     <desc lang="it">Venti minuti di "surrogato televisivo". La tv smontata, rimontata e messa a nudo attraverso il montaggio per svelare cosa il video e i suoi protagonisti di tutti i giorni ci dicono in realtà.</desc>
   </programme>
   <programme start="20261212201500 +0200" stop="20261212213000 +0200" channel="Rai3.it">
-    <title lang="it">L'Elefante - Puntata del 12/12/2026</title>
-    <desc lang="it">Peter Gomez affronta i temi dell'attualità politica, della giustizia e delle trasformazioni della democrazia insieme all'ex presidente della Camera Luciano Violante e al giornalista Pino Corrias. Ad arricchire il confronto, il contributo del nuovo compagno di viaggio Alessandro Sansoni, le storie dal territorio di Chiara Francini e le incursioni ironiche di Dario Vergassola.</desc>
+    <title lang="it">L'Elefante - Il potere e i compromessi della politica - Puntata del 12/12/2026</title>
+    <desc lang="it">Principi o compromessi? Peter Gomez e Andrea Scanzi analizzano le contraddizioni del Campo Largo e l'avanzata delle destre europee. Chiara Francini entra nel Politecnico occupato di Torino per raccontare le battaglie di una nuova generazione. Con Luciano Violante e Pino Corrias, Gomez affronta i nodi irrisolti della Seconda Repubblica: le stragi di mafia, il caso De Gennaro e i retroscena del berlusconismo. Con Tonia Mastrobuoni e Anna Falcone, analizza l'ascesa dell'estrema destra tedesca e le divisioni sulla guerra in Ucraina. In studio debutta Alessandro Sansoni, nuovo compagno di viaggio di Gomez, mentre Dario Vergassola mette alla berlina i paradossi della politica italiana.</desc>
   </programme>
   <programme start="20261212213000 +0200" stop="20261212235500 +0200" channel="Rai3.it">
     <title lang="it">Mappe corsare - Cristoforo Colombo. Il salto verso l'ignoto 12/12/2026</title>
@@ -907,15 +910,19 @@
     <title lang="it">Appuntamento al cinema</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.</desc>
   </programme>
-  <programme start="20261213003500 +0200" stop="20261213005000 +0200" channel="Rai3.it">
+  <programme start="20261213003500 +0200" stop="20261213004000 +0200" channel="Rai3.it">
     <title lang="it">Fuori Orario. Cose (mai) viste</title>
     <desc lang="it">"L'ideale è riuscire ad arrivare su un set con la freschezza di una rosa e l'agilità di un vero cacciatore di fronte alla sua preda. Per poter salutare la bellezza del mondo, evidentemente. E la bellezza del mondo, lo sappiamo, è la bellezza del cinema". (João César Monteiro, 1991). A partire dal 12 dicembre "Fuori Orario" presenta la seconda parte della retrospettiva completa dei film di uno dei più originali cineasti della sua generazione. Di Ghezzi Baglivi Esposito Fina Francia Luciani Turigliatto presenta LA BELLEZZA DEL MONDO, LA BELLEZZA DEL CINEMA. Retrospettiva completa di João César Monteiro, seconda parte (1) di Simona Fina e Roberto Turigliatto</desc>
   </programme>
-  <programme start="20261213005000 +0200" stop="20261213033500 +0200" channel="Rai3.it">
+  <programme start="20261213004000 +0200" stop="20261213032000 +0200" channel="Rai3.it">
     <title lang="it">La commedia di Dio</title>
     <desc lang="it">La commedia di Dio è il secondo film della geniale trilogia di João De Deus, il personaggio interpretato dallo stesso regista, João de Deus è  il responsabile del "Paraíso do Gelado" dove ha inventato il gelato "Paraíso, specialità della casa e delizia dei clienti.  Edonista impenitente ma metodico, dedica le ore di ozio a collezionare peli pubici femminili in un prezioso album dal titolo "Livro dos Pensamentos", accompagnandoli a citazioni erudite. Incontra la giovane Joaninha, e allestisce a con lei studiati cerimoniali ludici, balletti di erotismo comico, coreografico e musicale.</desc>
   </programme>
-  <programme start="20261213033500 +0200" stop="20261213060000 +0200" channel="Rai3.it">
+  <programme start="20261213032000 +0200" stop="20261213034000 +0200" channel="Rai3.it">
+    <title lang="it">Fuori Orario. Cose (mai) viste</title>
+    <desc lang="it">"L'ideale è riuscire ad arrivare su un set con la freschezza di una rosa e l'agilità di un vero cacciatore di fronte alla sua preda. Per poter salutare la bellezza del mondo, evidentemente. E la bellezza del mondo, lo sappiamo, è la bellezza del cinema". (João César Monteiro, 1991). A partire dal 12 dicembre "Fuori Orario" presenta la seconda parte della retrospettiva completa dei film di uno dei più originali cineasti della sua generazione. Di Ghezzi Baglivi Esposito Fina Francia Luciani Turigliatto presenta LA BELLEZZA DEL MONDO, LA BELLEZZA DEL CINEMA. Retrospettiva completa di João César Monteiro, seconda parte (1) di Simona Fina e Roberto Turigliatto</desc>
+  </programme>
+  <programme start="20261213034000 +0200" stop="20261213060000 +0200" channel="Rai3.it">
     <title lang="it">Le nozze di Dio</title>
     <desc lang="it">Tra sacro e profano, trasgressione e redenzione, si concludono le avventure del personaggio interpretato dallo stesso regista, in una dimensione ora più favolistica e cosmica, dalle derive picaresche, tra ossessioni erotiche e dialoghi amorosi. João de Deus è un vagabondo espulso dalla società quando in un parco solitario incontra un misterioso "inviato di Dio", che gli consegna una valigia piena di denaro e poi scompare.  Grazie al tesoro ricevuto João si trova improvvisamente ricco e conduce una vita oziosa e raffinata, in un sontuoso palazzo, la "Quinta do Paraíso". Ma ben presto vede girare la ruota della fortuna e finisce di nuovo in prigione... Dietro le sbarre riceve la visita di Joana, in una sublime citazione di Pickpocket.  </desc>
   </programme>
@@ -939,11 +946,11 @@
     <title lang="it">O anche no - Puntata del 13/12/2026</title>
     <desc lang="it">Paola Severini Melograni conduce il talk di infotainment dedicato all'inclusione e alla solidarietà che racconta attraverso i protagonisti le loro storie, attese, difficoltà e conquiste.</desc>
   </programme>
-  <programme start="20261213110500 +0200" stop="20261213113000 +0200" channel="Rai3.it">
+  <programme start="20261213110500 +0200" stop="20261213112500 +0200" channel="Rai3.it">
     <title lang="it">TGR Estovest</title>
     <desc lang="it">Direttore Roberto Pacchetti. Vicedirettrice Ines Maggiolini. A cura della TGR Friuli-Venezia Giulia e Puglia</desc>
   </programme>
-  <programme start="20261213113000 +0200" stop="20261213120000 +0200" channel="Rai3.it">
+  <programme start="20261213112500 +0200" stop="20261213120000 +0200" channel="Rai3.it">
     <title lang="it">TGR Mediterraneo</title>
     <desc lang="it">Direttore Roberto Pacchetti. Vicedirettore Roberto Gueli. A cura della TGR Sicilia</desc>
   </programme>
@@ -1026,11 +1033,11 @@
     <title lang="it">Ricordi della casa gialla</title>
     <desc lang="it">Sottotitolo: Una commedia lusitana. Capolavoro assoluto, coi dialoghi più ammirabili mai scritti, premiato al Festival di Venezia, "Ricordi della casa gialla" è il primo film col personaggio di João De Deus (interpretato dallo stesso regista), il primo tassello del grande trittico completato da "La commedia di Dio" (1995) e "Lo sposalizio di Dio" (1998). Un uomo marginale di mezza età, magrissimo e "burlesque", miserabile ma anche nobile, spende le sue giornate tra la vecchia pensione in cui vive e la Lisbona popolare di Alfama, magnificamente filmata. Edonista impenitente ma metodico, ossessionato dalla musica e dalle fanciulle, amico della prostituta Mimì, cerca di sedurre la giovane clarinettista, figlia della proprietaria. Considerato maniaco e criminale finirà  in commissariato e poi all'ospedale psichiatrico, la "casa dei morti", prima di "risorgere" nel finale nelle vesti di Nosferatu.</desc>
   </programme>
-  <programme start="20261214050000 +0200" stop="20261214053000 +0200" channel="Rai3.it">
+  <programme start="20261214050000 +0200" stop="20261214052400 +0200" channel="Rai3.it">
     <title lang="it">Chi aspetta le scarpe del defunto muore scalzo</title>
     <desc lang="it">Le deambulazioni nella città di Lisbona di due amici senza soldi che cominciano a chiedere l'elemosina di porta in porta. Un giorno capita loro tra le mani un pacco contenente le scarpe di un morto. Stanchi di camminare per la città elaborano un piano che li condurrà a traversie amorose e criminali</desc>
   </programme>
-  <programme start="20261214053000 +0200" stop="20261214060000 +0200" channel="Rai3.it">
+  <programme start="20261214052400 +0200" stop="20261214060000 +0200" channel="Rai3.it">
     <title lang="it">Fuori Orario. Cose (mai) viste</title>
     <desc lang="it">"L'ideale è riuscire ad arrivare su un set con la freschezza di una rosa e l'agilità di un vero cacciatore di fronte alla sua preda. Per poter salutare la bellezza del mondo, evidentemente. E la bellezza del mondo, lo sappiamo, è la bellezza del cinema". (João César Monteiro, 1991) Di Ghezzi Baglivi Esposito Fina Francia Luciani Turigliatto presenta LA BELLEZZA DEL MONDO, LA BELLEZZA DEL CINEMA. Retrospettiva completa di João César Monteiro, seconda parte (2) di Simona Fina e Roberto Turigliatto</desc>
   </programme>
@@ -1680,7 +1687,7 @@
   </programme>
   <programme start="20261213154800 +0200" stop="20261213174700 +0200" channel="Rai5.it">
     <title lang="it">Genesis. One Night With Orchestra</title>
-    <desc lang="it">Questa performance presenta la fedele trasposizione dello spettacolo che sta avendo un successo mondiale riproponendo la musica dei Genesis con le partiture originali della London Simphony Orchestra. Lo spettacolo è stato condotto da una band straordinaria che vede la presenza di un ex Genesis Nick D'Virgilio alla batteria e Martin Levac alla voce e batteria, che ha suonato insieme a strumentisti e ad un'orchestra di 70 elementi e un coro di 30. </desc>
+    <desc lang="it">La fedele trasposizione di uno spettacolo di successo mondiale che celebra la musica dei Genesis con le partiture originali della London Symphony Orchestra. Protagonisti una band straordinaria, con l'ex Genesis Nick D'Virgilio alla batteria e Martin Levac alla voce e batteria, accompagnati da un'orchestra di 70 elementi e un coro di 30 voci.</desc>
   </programme>
   <programme start="20261213174700 +0200" stop="20261213202600 +0200" channel="Rai5.it">
     <title lang="it">Splendida Cornice - Puntata del 10/12/2026</title>
@@ -1766,19 +1773,19 @@
     <title lang="it">Geo - Puntata del 07/12/2026</title>
     <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo".</desc>
   </programme>
-  <programme start="20261214132100 +0200" stop="20261214134600 +0200" channel="Rai5.it">
+  <programme start="20261214132100 +0200" stop="20261214134700 +0200" channel="Rai5.it">
     <title lang="it">Centenari del Cilento - 13/12/2019 </title>
     <desc lang="it">Viaggio nel Cilento, l'area meridionale della Campania, in provincia di Salerno: un paesaggio unico tra mare e montagne. Pochi sanno che è una delle regioni del mondo in cui la gente vive più a lungo e proprio qui abbiamo raccolto le testimonianze di alcuni ultracentenari. Quale il segreto della loro longevità? Di Ludovica Scandurra</desc>
   </programme>
-  <programme start="20261214134600 +0200" stop="20261214141500 +0200" channel="Rai5.it">
+  <programme start="20261214134700 +0200" stop="20261214141600 +0200" channel="Rai5.it">
     <title lang="it">Pascoli senza confini - Geo - 27/12/2022</title>
     <desc lang="it">Sull'Altopiano della Lessinia, tra le montagne che dominano il lago di Garda, antichi pascoli e sentieri raccontano una terra attraversata nei secoli da confini e conflitti. Oggi sono gli animali e le persone a muoversi liberamente in questo paesaggio, dove natura e storia convivono tra malghe, boschi e testimonianze.</desc>
   </programme>
-  <programme start="20261214141500 +0200" stop="20261214150600 +0200" channel="Rai5.it">
+  <programme start="20261214141600 +0200" stop="20261214150700 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Oltre Manila: il volto nascosto delle Filippine - 03/07/2025</title>
     <desc lang="it">Spesso note per la loro natura estrema e le pagine nere della cronaca internazionale, le Filippine sono molto più di un luogo colpito da tifoni, terremoti e conflitti. Partiamo dalle vie caotiche dei mercati di Manila, la capitale, fino alla modernissima Bonifacio Global City: ci muoviamo tra passato e futuro, tra fede e globalizzazione. E poi Happyland, una delle baraccopoli più povere del Paese: lì la miseria convive con una straordinaria dignità e capacità di adattamento. Proseguiamo il viaggio verso sud, sull'isola di Basilan, simbolo della complessa storia di separatismi e violenza armata. Ma Basilan oggi prova a risorgere, e ce lo dimostrano i suoi abitanti, ex combattenti e portavoce di una nuova pace, che ci accompagnano alla scoperta di un'isola finalmente pronta ad accogliere. Infine, nel nord dell'isola di Luzon, ci avventuriamo tra le grotte sacre di Sagada e le celebri bare sospese di Echo Valley. Qui, scopriamo quanto il sovraffollamento turistico rischia di rovinare piccoli angoli di paradiso, ignorandone altri.</desc>
   </programme>
-  <programme start="20261214150600 +0200" stop="20261214150900 +0200" channel="Rai5.it">
+  <programme start="20261214150700 +0200" stop="20261214150900 +0200" channel="Rai5.it">
     <title lang="it">Evolution - Il viaggio di Darwin Puntata</title>
     <desc lang="it">Evolution - Il viaggio di Darwin Puntata 61 Prima Visione RAI - RUBRICA - In questa puntata "Paradisi da salvare - Ep.14: Yakushima, la foresta incantata" e "La Caccia - Ep.06: Cogli l'attimo" -  2026 ITA</desc>
   </programme>
@@ -2474,9 +2481,13 @@
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261212163000 +0200" stop="20261212170000 +0200" channel="RaiNews24.it">
+  <programme start="20261212163000 +0200" stop="20261212165000 +0200" channel="RaiNews24.it">
     <title lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIA</title>
     <desc lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIAL ROOM - , - ,</desc>
+  </programme>
+  <programme start="20261212165000 +0200" stop="20261212170000 +0200" channel="RaiNews24.it">
+    <title lang="it">Altri Mondi - Puntata del 12/12/2026</title>
+    <desc lang="it">In questa puntata: "Oscar del videogioco, tutti i premi e gli annunci più importanti" a cura di Fabrizia Malgieri, "Guns of Eschaton" la recensione di Dario Marchetti, "Se l'AI 'slop' invade anche i videogiochi" a cura di Lorenzo Fantoni, "Speedrun" a cura di Alberto Alessi.</desc>
   </programme>
   <programme start="20261212170000 +0200" stop="20261212173000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
@@ -3130,47 +3141,47 @@
     <title lang="it">Freestyle: Coppa del Mondo 2026-2027 - Val Thorens: Skicross (gara 2)</title>
     <desc lang="it">Coppa del Mondo - Val Thorens: Skicross (gara 2)</desc>
   </programme>
-  <programme start="20261212060000 +0200" stop="20261212070000 +0200" channel="RaiSport.it">
+  <programme start="20261212060000 +0200" stop="20261212065500 +0200" channel="RaiSport.it">
     <title lang="it">Passaggi del 11/12/2026</title>
     <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere.</desc>
   </programme>
-  <programme start="20261212070000 +0200" stop="20261212082000 +0200" channel="RaiSport.it">
+  <programme start="20261212065500 +0200" stop="20261212082000 +0200" channel="RaiSport.it">
     <title lang="it">Freestyle: Coppa del Mondo 2026-2027 - Val Thorens: Skicross (gara 1)</title>
     <desc lang="it">A Val Thorens prende il via la Coppa del Mondo 2026-2027 di skicross. Nella prima gara della tappa francese uomini e donne si sfidano nelle batterie a eliminazione diretta fino alle finali.</desc>
   </programme>
-  <programme start="20261212082000 +0200" stop="20261212083000 +0200" channel="RaiSport.it">
+  <programme start="20261212082000 +0200" stop="20261212082500 +0200" channel="RaiSport.it">
     <title lang="it">Memory</title>
     <desc lang="it">Memory</desc>
   </programme>
-  <programme start="20261212083000 +0200" stop="20261212091500 +0200" channel="RaiSport.it">
+  <programme start="20261212082500 +0200" stop="20261212091500 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di Figura - Grand Prix Final 2026: Programma Corto Donne</title>
     <desc lang="it">Pattinaggio di Figura: Finale ISU Grand Prix Chongqing 2026 Programma Corto Femminile</desc>
   </programme>
-  <programme start="20261212091500 +0200" stop="20261212100500 +0200" channel="RaiSport.it">
+  <programme start="20261212091500 +0200" stop="20261212101500 +0200" channel="RaiSport.it">
     <title lang="it">Combinata nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: 2a giornata (gara 1)</title>
     <desc lang="it">In Val di Fiemme prende il via l'Individual Gundersen maschile di Coppa del Mondo di combinata nordica. Sul trampolino lungo gli atleti affrontano la prova di salto che determina distacchi e ordine di partenza per la successiva gara di sci di fondo.</desc>
   </programme>
-  <programme start="20261212100500 +0200" stop="20261212104500 +0200" channel="RaiSport.it">
+  <programme start="20261212101500 +0200" stop="20261212104500 +0200" channel="RaiSport.it">
     <title lang="it">Ippica: Gran Premio Allevatori 2026 - Gara maschile</title>
     <desc lang="it">Gran Premio Allevatori</desc>
   </programme>
-  <programme start="20261212104500 +0200" stop="20261212120500 +0200" channel="RaiSport.it">
+  <programme start="20261212104500 +0200" stop="20261212120000 +0200" channel="RaiSport.it">
     <title lang="it">Snowboard: Coppa del Mondo 2026-2027 - Snowboard Cross - gara 1</title>
     <desc lang="it">A Cervinia prende il via la Coppa del Mondo 2026-2027 di snowboard cross. Nella prima gara stagionale uomini e donne si sfidano nelle batterie a eliminazione diretta fino alle finali per i primi punti della classifica generale.</desc>
   </programme>
-  <programme start="20261212120500 +0200" stop="20261212130000 +0200" channel="RaiSport.it">
+  <programme start="20261212120000 +0200" stop="20261212125500 +0200" channel="RaiSport.it">
     <title lang="it">Judo - European Open Roma 2026</title>
     <desc lang="it">Riviviamo l'European Open di judo di Roma 2026, con alcuni dei migliori judoka europei impegnati nelle diverse categorie di peso e una numerosa rappresentanza italiana protagonista sul tatami.</desc>
   </programme>
-  <programme start="20261212130000 +0200" stop="20261212141500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val d'Isere: Slalom Gigante maschile (2a manche)</title>
+  <programme start="20261212125500 +0200" stop="20261212141000 +0200" channel="RaiSport.it">
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val d'Isere: Slalom Gigante (2a manche)</title>
     <desc lang="it">A Val d'Isère va in scena la seconda manche dello slalom gigante maschile di Coppa del Mondo. Sulla pista francese i migliori specialisti si giocano la vittoria dopo i distacchi maturati nella prima manche.</desc>
   </programme>
-  <programme start="20261212141500 +0200" stop="20261212142000 +0200" channel="RaiSport.it">
+  <programme start="20261212141000 +0200" stop="20261212141500 +0200" channel="RaiSport.it">
     <title lang="it">Gli Imperdibili</title>
     <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
   </programme>
-  <programme start="20261212142000 +0200" stop="20261212145000 +0200" channel="RaiSport.it">
+  <programme start="20261212141500 +0200" stop="20261212145000 +0200" channel="RaiSport.it">
     <title lang="it">Combinata nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: 2a giornata (gara 2)</title>
     <desc lang="it">L'Individual Gundersen maschile si conclude con la prova di sci di fondo sui 10 km. Gli atleti partono con i distacchi determinati dal salto del mattino e si giocano la vittoria sulle piste della Val di Fiemme.</desc>
   </programme>
@@ -3202,11 +3213,15 @@
     <title lang="it">Pattinaggio di figura - Gran Prix Final 2026: Libero Donne</title>
     <desc lang="it">Finale Grand Prix: Coppie - prog. Libero</desc>
   </programme>
-  <programme start="20261213002500 +0200" stop="20261213033000 +0200" channel="RaiSport.it">
+  <programme start="20261213002500 +0200" stop="20261213013500 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di figura - Gran Prix Final 2026: Libero Donne</title>
-    <desc lang="it">Pattinaggio di Figura. Finale Grand Prix Chongqing: Donne - prog. Libero</desc>
+    <desc lang="it">Programma Libero Donne</desc>
   </programme>
-  <programme start="20261213033000 +0200" stop="20261213060000 +0200" channel="RaiSport.it">
+  <programme start="20261213013500 +0200" stop="20261213034000 +0200" channel="RaiSport.it">
+    <title lang="it">Pattinaggio di figura - Gran Prix Final 2026: Gala</title>
+    <desc lang="it">Gala Exhibition</desc>
+  </programme>
+  <programme start="20261213034000 +0200" stop="20261213060000 +0200" channel="RaiSport.it">
     <title lang="it">Pallavolo: Serie A1 Fineco 2026-2027 - 14a giornata: Chieri - Scandicci</title>
     <desc lang="it">Nella quattordicesima giornata della Serie A1 Fineco 2026-2027, Reale Mutua Fenera Chieri e Savino Del Bene Scandicci si affrontano in una nuova sfida del massimo campionato italiano.</desc>
   </programme>
@@ -3215,24 +3230,24 @@
     <desc lang="it">La storica rubrica Rai che mostra tutti i gol e le azioni salienti degli anticipi di campionato di Serie A. </desc>
   </programme>
   <programme start="20261213070000 +0200" stop="20261213073000 +0200" channel="RaiSport.it">
-    <title lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Fondo - gara 2 - NOTIZIARIO</title>
-    <desc lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Fondo - gara 2 - NOTIZIARIO</desc>
+    <title lang="it">Combinata Nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: Individual Compact maschile - Fondo</title>
+    <desc lang="it">L'Individual Compact maschile si conclude con la prova di sci di fondo sui 7,5 km. Gli atleti partono con i distacchi stabiliti dalla prova di salto del mattino e si giocano la vittoria sulle piste della Val di Fiemme.</desc>
   </programme>
   <programme start="20261213073000 +0200" stop="20261213091500 +0200" channel="RaiSport.it">
-    <title lang="it">Freestyle. Coppa del Mondo Breckenridge: Slopestyle</title>
-    <desc lang="it">Freestyle. Coppa del Mondo Breckenridge: Slopestyle</desc>
+    <title lang="it">Freestyle: Coppa del Mondo 2026-2027 - Breckenridge: Slopestyle</title>
+    <desc lang="it">A Breckenridge va in scena lo Slopestyle di Coppa del Mondo. Uomini e donne affrontano rails e grandi salti nel primo appuntamento stagionale della specialità, con i migliori qualificati in lotta per il podio.</desc>
   </programme>
   <programme start="20261213091500 +0200" stop="20261213095500 +0200" channel="RaiSport.it">
-    <title lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Salto con gli sci - gara 3 (Squadre miste)</title>
-    <desc lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Salto con gli sci - gara 3 (Squadre miste)</desc>
+    <title lang="it">Combinata nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: Team Event misto - Salto</title>
+    <desc lang="it">In Val di Fiemme prende il via la gara a squadre miste di Coppa del Mondo di combinata nordica. Sul trampolino HS141 di Predazzo, due uomini e due donne per ogni nazionale affrontano la prova di salto che determina i distacchi per la successiva staffetta di fondo.</desc>
   </programme>
-  <programme start="20261213095500 +0200" stop="20261213130000 +0200" channel="RaiSport.it">
-    <title lang="it">Atletica. Europei Cross Belgrado - 1a parte</title>
-    <desc lang="it">Atletica. Europei Cross Belgrado - 1a parte</desc>
+  <programme start="20261213095500 +0200" stop="20261213125500 +0200" channel="RaiSport.it">
+    <title lang="it">Atletica - Europei di Cross 2026</title>
+    <desc lang="it">A Belgrado va in scena l'edizione 2026 degli Europei di Cross. Sul percorso del Friendship Park i migliori specialisti continentali si sfidano nelle gare U20, U23 e senior, oltre alla staffetta mista, per i titoli europei individuali e a squadre.</desc>
   </programme>
-  <programme start="20261213130000 +0200" stop="20261213142000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Val d'Isere: Slalom maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Val d'Isere: Slalom maschile - 2a manche</desc>
+  <programme start="20261213125500 +0200" stop="20261213142000 +0200" channel="RaiSport.it">
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val d'Isere: Slalom (2a manche)</title>
+    <desc lang="it">A Val d'Isère va in scena la seconda manche dello slalom maschile di Coppa del Mondo. I migliori specialisti si giocano la vittoria dopo i distacchi maturati nella prima manche.</desc>
   </programme>
   <programme start="20261213142000 +0200" stop="20261213163000 +0200" channel="RaiSport.it">
     <title lang="it">Rugby. Serie A Elite maschile: Viadana-Padova - 6a g.ta</title>
@@ -3258,17 +3273,13 @@
     <title lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Fondo - gara 3 (Squadre miste)</title>
     <desc lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Fondo - gara 3 (Squadre miste)</desc>
   </programme>
-  <programme start="20261213231500 +0200" stop="20261214004500 +0200" channel="RaiSport.it">
+  <programme start="20261213231500 +0200" stop="20261214005000 +0200" channel="RaiSport.it">
     <title lang="it">Snowboard. Coppa del Mondo Cervinia: Snowboard Cross - gara 2</title>
     <desc lang="it">Snowboard. Coppa del Mondo Cervinia: Snowboard Cross - gara 2</desc>
   </programme>
-  <programme start="20261214004500 +0200" stop="20261214054500 +0200" channel="RaiSport.it">
-    <title lang="it">Pugilato.</title>
-    <desc lang="it">Pugilato.</desc>
-  </programme>
-  <programme start="20261214054500 +0200" stop="20261214060000 +0200" channel="RaiSport.it">
-    <title lang="it">Memory</title>
-    <desc lang="it">Memory - Rai Sport</desc>
+  <programme start="20261214005000 +0200" stop="20261214060000 +0200" channel="RaiSport.it">
+    <title lang="it">Pugilato. Campionati Italiani Assoluti E</title>
+    <desc lang="it">Pugilato. Campionati Italiani Assoluti Elite M/F</desc>
   </programme>
   <programme start="20261214060000 +0200" stop="20261214063000 +0200" channel="RaiSport.it">
     <title lang="it">Combinata Nordica. Coppa del Mondo Val di Fiemme: Salto con gli sci - gara 3 (Squadre miste)</title>
@@ -3290,11 +3301,11 @@
     <title lang="it">Snowboard. Coppa del Mondo Secret Garden: Halfpipe</title>
     <desc lang="it">Snowboard. Coppa del Mondo Secret Garden: Halfpipe</desc>
   </programme>
-  <programme start="20261214120000 +0200" stop="20261214130000 +0200" channel="RaiSport.it">
+  <programme start="20261214120000 +0200" stop="20261214125500 +0200" channel="RaiSport.it">
     <title lang="it">Freestyle. Coppa del Mondo Secret Garden: Halfpipe</title>
     <desc lang="it">Freestyle. Coppa del Mondo Secret Garden: Halfpipe</desc>
   </programme>
-  <programme start="20261214130000 +0200" stop="20261214140000 +0200" channel="RaiSport.it">
+  <programme start="20261214125500 +0200" stop="20261214140000 +0200" channel="RaiSport.it">
     <title lang="it">Sci di Fondo. Coppa del Mondo Davos: Sprint - t. Libera</title>
     <desc lang="it">Sci di Fondo. Coppa del Mondo Davos: Sprint - t. Libera</desc>
   </programme>
@@ -3310,11 +3321,11 @@
     <title lang="it">Ciclocross. Coppa del Mondo Glasgow - Elite Donne</title>
     <desc lang="it">Ciclocross. Coppa del Mondo Glasgow - Elite Donne</desc>
   </programme>
-  <programme start="20261214173000 +0200" stop="20261214190000 +0200" channel="RaiSport.it">
+  <programme start="20261214173000 +0200" stop="20261214190500 +0200" channel="RaiSport.it">
     <title lang="it">Ciclocross. Coppa del Mondo Glasgow - Elite Uomini</title>
     <desc lang="it">Ciclocross. Coppa del Mondo Glasgow - Elite Uomini</desc>
   </programme>
-  <programme start="20261214190000 +0200" stop="20261214193000 +0200" channel="RaiSport.it">
+  <programme start="20261214190500 +0200" stop="20261214193000 +0200" channel="RaiSport.it">
     <title lang="it">Ciclocross. 11 Ciclocross del Brenta San Pietro in Gu</title>
     <desc lang="it">Ciclocross. 11 Ciclocross del Brenta San Pietro in Gu</desc>
   </programme>
@@ -3322,19 +3333,19 @@
     <title lang="it">BordoCampo</title>
     <desc lang="it">Settimanale dedicato interamente alla cadetteria: sintesi, gol, interviste e analisi approfondite sui protagonisti del torneo di Serie B. </desc>
   </programme>
-  <programme start="20261214203000 +0200" stop="20261214223500 +0200" channel="RaiSport.it">
+  <programme start="20261214203000 +0200" stop="20261214224500 +0200" channel="RaiSport.it">
     <title lang="it">Calcio. Serie C Sky Wifi: Latina-Livorno - 18a g.ta</title>
     <desc lang="it">Calcio. Serie C Sky Wifi: Latina-Livorno - 18a g.ta</desc>
   </programme>
-  <programme start="20261214223500 +0200" stop="20261214225000 +0200" channel="RaiSport.it">
+  <programme start="20261214224500 +0200" stop="20261214225500 +0200" channel="RaiSport.it">
     <title lang="it">BordoCampo</title>
     <desc lang="it">Settimanale dedicato interamente alla cadetteria: sintesi, gol, interviste e analisi approfondite sui protagonisti del torneo di Serie B. </desc>
   </programme>
-  <programme start="20261214225000 +0200" stop="20261214235000 +0200" channel="RaiSport.it">
+  <programme start="20261214225500 +0200" stop="20261214235500 +0200" channel="RaiSport.it">
     <title lang="it">Freestyle. Coppa del Mondo Ruka: Moguls femminile</title>
     <desc lang="it">Freestyle. Coppa del Mondo Ruka: Moguls femminile</desc>
   </programme>
-  <programme start="20261214235000 +0200" stop="20261215005000 +0200" channel="RaiSport.it">
+  <programme start="20261214235500 +0200" stop="20261215005500 +0200" channel="RaiSport.it">
     <title lang="it">Freestyle. Coppa del Mondo Ruka: Moguls maschile</title>
     <desc lang="it">Freestyle. Coppa del Mondo Ruka: Moguls maschile</desc>
   </programme>
@@ -3381,7 +3392,7 @@
   </programme>
   <programme start="20261212120000 +0200" stop="20261212133000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">RADIO2 IN FORMA</title>
-    <desc lang="it">Con Francesca Parisella, la collaborazione di Emanuele Castrucci e la partecipazione di Alessandro Circiello. "Colpo di Coda" con Alessandra Zavoli. Regia di Leonardo Carioti. A cura di Luca Bona.</desc>
+    <desc lang="it">Come gestire i farmaci che abbiamo in casa. Quando usare il paracetamolo e come gestire una cura con il cortisone? Meglio un farmaco di marca o il generico? A rispondere la Prof.ssa Annalisa Capuano.  Con Francesca Parisella, la collaborazione di Emanuele Castrucci e la partecipazione di Alessandro Circiello. "Colpo di Coda" con Alessandra Zavoli. Regia di Leonardo Carioti. A cura di Luca Bona.</desc>
   </programme>
   <programme start="20261212133000 +0200" stop="20261212134500 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">GR 2</title>
@@ -3456,7 +3467,7 @@
   </programme>
   <programme start="20261213120000 +0200" stop="20261213133000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">RADIO2 IN FORMA</title>
-    <desc lang="it">Con Francesca Parisella, la collaborazione di Emanuele Castrucci e la partecipazione di Alessandro Circiello. Regia di Leonardo Carioti. A cura di Luca Bona.</desc>
+    <desc lang="it">Quando la perdita di capelli è fisiologica e quando è spia di un problema? Con il Prof. Alfredo Rossi approfondiamo le terapie e le tecniche in uso per il trapianto di capelli e con il Prof. Alessandro Palmieri sfatiamo i falsi miti sulla sessualità maschile.  Con Francesca Parisella, la collaborazione di Emanuele Castrucci e la partecipazione di Alessandro Circiello. Regia di Leonardo Carioti. A cura di Luca Bona.</desc>
   </programme>
   <programme start="20261213133000 +0200" stop="20261213134500 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">GR 2</title>
