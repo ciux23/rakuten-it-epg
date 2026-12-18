@@ -128,7 +128,7 @@
   </programme>
   <programme start="20261218203500 +0200" stop="20261218233500 +0200" channel="Rai1.it">
     <title lang="it">Affari tuoi - Nella buona e nella cattiva sorte - Puntata del 18/12/2026</title>
-    <desc lang="it">Protagonista della serata sarà una coppia di promessi sposi, pronta a mettersi in gioco. Al loro fianco amici e parenti che, per l'occasione, prenderanno il posto dei tradizionali concorrenti. Il meccanismo di Affari Tuoi si arricchisce di momenti di spettacolo, ospiti vip d'eccezione e intrattenimento musicale. Conduce Stefano De Martino.</desc>
+    <desc lang="it">Protagonista della serata è una coppia di promessi sposi, pronta a mettersi in gioco. Al loro fianco amici e parenti che, per l'occasione, prenderanno il posto dei tradizionali concorrenti. Il meccanismo di Affari Tuoi si arricchisce di momenti di spettacolo, ospiti vip d'eccezione e intrattenimento musicale. </desc>
   </programme>
   <programme start="20261218233500 +0200" stop="20261218234000 +0200" channel="Rai1.it">
     <title lang="it">TG1 Sera</title>
@@ -155,12 +155,8 @@
   <programme start="20261219040500 +0200" stop="20261219060000 +0200" channel="Rai1.it">
     <title lang="it">RaiNews24</title>
   </programme>
-  <programme start="20261219060000 +0200" stop="20261219065500 +0200" channel="Rai1.it">
+  <programme start="20261219060000 +0200" stop="20261219070000 +0200" channel="Rai1.it">
     <title lang="it">RaiNews24</title>
-  </programme>
-  <programme start="20261219065500 +0200" stop="20261219070000 +0200" channel="Rai1.it">
-    <title lang="it">Gli imperdibili</title>
-    <desc lang="it">RUBRICA - Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI.. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni  </desc>
   </programme>
   <programme start="20261219070000 +0200" stop="20261219070500 +0200" channel="Rai1.it">
     <title lang="it">TG 1</title>
@@ -175,11 +171,7 @@
     <title lang="it">Tg1 Dialogo</title>
     <desc lang="it">Racconti di integrazione sociale, di fratellanza, di solidarietà, attraverso percorsi religiosi e interculturali. A cura di Mario Prignano con il commento di padre Enzo Fortunato.</desc>
   </programme>
-  <programme start="20261219083500 +0200" stop="20261219085400 +0200" channel="Rai1.it">
-    <title lang="it">UnoMattina in famiglia per Telethon - Puntata del 19/12/2026</title>
-    <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare. Conducono Monica Setta, Ingrid Muccitelli, Beppe Convertini.</desc>
-  </programme>
-  <programme start="20261219085400 +0200" stop="20261219090000 +0200" channel="Rai1.it">
+  <programme start="20261219083500 +0200" stop="20261219090000 +0200" channel="Rai1.it">
     <title lang="it">UnoMattina in famiglia per Telethon - Puntata del 19/12/2026</title>
     <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare. Conducono Monica Setta, Ingrid Muccitelli, Beppe Convertini.</desc>
   </programme>
@@ -434,7 +426,7 @@
     <title lang="it">TG2 Flash</title>
   </programme>
   <programme start="20261218102000 +0200" stop="20261218115000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Super G</title>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Super G (gara 1)</title>
     <desc lang="it">A St. Moritz va in scena il Super-G femminile di Coppa del Mondo. Sulla pista svizzera le migliori specialiste della velocità si sfidano in una prova dove precisione, traiettorie e scorrevolezza possono fare la differenza.</desc>
   </programme>
   <programme start="20261218115000 +0200" stop="20261218130000 +0200" channel="Rai2.it">
@@ -595,24 +587,20 @@
     <title lang="it">Meteo 2</title>
   </programme>
   <programme start="20261219093000 +0200" stop="20261219102000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
+    <title lang="it">RaiSport Live Weekend del 19/12/2026</title>
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
   <programme start="20261219102000 +0200" stop="20261219110000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - St. Moritz (SUI): Super G femminile</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta da St. Moritz (SUI) Telecronaca Maurizio Fanelli Commento tecnico Karoline Pichler In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Super G femminile (gara 2)</title>
+    <desc lang="it">A St. Moritz va in scena il secondo Super-G femminile della tappa di Coppa del Mondo. Sulla pista svizzera le migliori specialiste della velocità tornano a sfidarsi, con Sofia Goggia e le altre protagoniste del circuito a caccia di un nuovo risultato di prestigio.</desc>
   </programme>
   <programme start="20261219110000 +0200" stop="20261219115000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
+    <title lang="it">RaiSport Live Weekend del 19/12/2026</title>
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
   <programme start="20261219115000 +0200" stop="20261219120000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena (ITA): Discesa maschile</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta dalla Val Gardena (ITA) Telecronaca Davide Labate Commento tecnico Alberto Schieppati In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
-  </programme>
-  <programme start="20261219120000 +0200" stop="20261219130000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
-    <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena: Discesa maschile (1a parte)</title>
+    <desc lang="it">In Val Gardena va in scena la discesa libera maschile di Coppa del Mondo. Sulla celebre Saslong i migliori velocisti del circuito si sfidano in una delle prove più spettacolari della stagione, tra salti, curve veloci e passaggi tecnici.</desc>
   </programme>
   <programme start="20261219130000 +0200" stop="20261219133000 +0200" channel="Rai2.it">
     <title lang="it">TG2 GIORNO</title>
@@ -936,7 +924,7 @@
   </programme>
   <programme start="20261218203500 +0200" stop="20261218205000 +0200" channel="Rai3.it">
     <title lang="it">Il cavallo e la torre - Puntata del 18/12/2026</title>
-    <desc lang="it">Marco Damilano racconta il fatto del giorno in 10 minuti: la politica, i poteri e le persone dei nostri tempi.</desc>
+    <desc lang="it">Sono arrivati a pochi metri dalla salvezza, si sono schiantati contro gli scogli a Lampedusa, di nuovo i lenzuoli sulla spiaggia, i corpi dei bambini. Marco Damilano racconta il naufragio e riflette sul significato di quanto avvenuto con Nello Scavo, giornalista di Avvenire, e Giorgia Linardi, portavoce di Sea-Watch. Edoardo Purgatori legge una delle poesie di Tesfalidet Tesfom, il migrante eritreo morto il giorno dopo il suo sbarco a Pozzallo del 12 marzo. In chiusura il pensiero di Mauro Biani. </desc>
   </programme>
   <programme start="20261218205000 +0200" stop="20261218212000 +0200" channel="Rai3.it">
     <title lang="it">Un posto al sole - Puntata del 18/12/2026 EP7095</title>
@@ -1175,7 +1163,7 @@
   </programme>
   <programme start="20261220210000 +0200" stop="20261220231500 +0200" channel="Rai3.it">
     <title lang="it">Report - Puntata del 20/12/2026</title>
-    <desc lang="it">Il programma che ha fatto la storia nell'ambito del giornalismo investigativo in tv. La squadra di Report ancora una volta in prima fila con inchieste e approfondimenti su politica, economia e società.</desc>
+    <desc lang="it">L'impatto ambientale delle estrazioni petrolifere in Basilicata: Report indaga sulla contaminazione del sottosuolo nell'area del giacimento di Tempa Rossa, tra sistemi di monitoraggio e responsabilità da accertare. L'inchiesta torna poi a occuparsi della Dicembre, la società attraverso cui John Elkann controlla l'impero di famiglia, ricostruendo le vicende giudiziarie che potrebbero mettere in discussione gli assetti societari della holding Exor. Nuovi documenti e testimonianze sul Garante della privacy, tra le indagini della procura di Roma, i retroscena della sanzione a Report e gli interrogativi sulle decisioni dell'Autorità. Infine, a partire dalla morte di Gianni De Gennaro, un viaggio attraverso oltre trent'anni di storia italiana, tra protagonisti dell'antimafia, rivalità istituzionali e intrecci di potere.</desc>
   </programme>
   <programme start="20261220231500 +0200" stop="20261221000500 +0200" channel="Rai3.it">
     <title lang="it">Allegro ma non troppo - Puntata del 20/12/2026</title>
@@ -3269,8 +3257,8 @@
     <desc lang="it">Memory - Rai Sport</desc>
   </programme>
   <programme start="20261219130000 +0200" stop="20261219133000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena: Discesa maschile (2a parte)</title>
+    <desc lang="it">Prosegue la discesa libera maschile di Coppa del Mondo. Sulla celebre Saslong i migliori velocisti del circuito si sfidano in una delle prove più spettacolari della stagione, tra salti, curve veloci e passaggi tecnici.</desc>
   </programme>
   <programme start="20261219133000 +0200" stop="20261219142000 +0200" channel="RaiSport.it">
     <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (1a manche)</title>
@@ -3280,16 +3268,16 @@
     <title lang="it">Gli Imperdibili</title>
   </programme>
   <programme start="20261219142500 +0200" stop="20261219150000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (1a manche)</title>
-    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 femminile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Discesa femminile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche della gara femminile di Coppa del Mondo di bob. Sul tracciato dello Sliding Centre le atlete cercano subito una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261219150000 +0200" stop="20261219155500 +0200" channel="RaiSport.it">
     <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (2a manche)</title>
     <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261219155500 +0200" stop="20261219170000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (2a manche)</title>
-    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 femminile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Discesa femminile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche della gara femminile di Coppa del Mondo di bob. Dopo i distacchi maturati nella prima discesa, le atlete si giocano la vittoria sul tracciato dello Sliding Centre.</desc>
   </programme>
   <programme start="20261219170000 +0200" stop="20261219180000 +0200" channel="RaiSport.it">
     <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Mixed Team</title>

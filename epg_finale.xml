@@ -275,7 +275,7 @@
   </programme>
   <programme start="20261218203500 +0200" stop="20261218233500 +0200" channel="Rai1.it">
     <title lang="it">Affari tuoi - Nella buona e nella cattiva sorte - Puntata del 18/12/2026</title>
-    <desc lang="it">Protagonista della serata sarà una coppia di promessi sposi, pronta a mettersi in gioco. Al loro fianco amici e parenti che, per l'occasione, prenderanno il posto dei tradizionali concorrenti. Il meccanismo di Affari Tuoi si arricchisce di momenti di spettacolo, ospiti vip d'eccezione e intrattenimento musicale. Conduce Stefano De Martino.</desc>
+    <desc lang="it">Protagonista della serata è una coppia di promessi sposi, pronta a mettersi in gioco. Al loro fianco amici e parenti che, per l'occasione, prenderanno il posto dei tradizionali concorrenti. Il meccanismo di Affari Tuoi si arricchisce di momenti di spettacolo, ospiti vip d'eccezione e intrattenimento musicale. </desc>
   </programme>
   <programme start="20261218233500 +0200" stop="20261218234000 +0200" channel="Rai1.it">
     <title lang="it">TG1 Sera</title>
@@ -302,12 +302,8 @@
   <programme start="20261219040500 +0200" stop="20261219060000 +0200" channel="Rai1.it">
     <title lang="it">RaiNews24</title>
   </programme>
-  <programme start="20261219060000 +0200" stop="20261219065500 +0200" channel="Rai1.it">
+  <programme start="20261219060000 +0200" stop="20261219070000 +0200" channel="Rai1.it">
     <title lang="it">RaiNews24</title>
-  </programme>
-  <programme start="20261219065500 +0200" stop="20261219070000 +0200" channel="Rai1.it">
-    <title lang="it">Gli imperdibili</title>
-    <desc lang="it">RUBRICA - Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI.. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni  </desc>
   </programme>
   <programme start="20261219070000 +0200" stop="20261219070500 +0200" channel="Rai1.it">
     <title lang="it">TG 1</title>
@@ -322,11 +318,7 @@
     <title lang="it">Tg1 Dialogo</title>
     <desc lang="it">Racconti di integrazione sociale, di fratellanza, di solidarietà, attraverso percorsi religiosi e interculturali. A cura di Mario Prignano con il commento di padre Enzo Fortunato.</desc>
   </programme>
-  <programme start="20261219083500 +0200" stop="20261219085400 +0200" channel="Rai1.it">
-    <title lang="it">UnoMattina in famiglia per Telethon - Puntata del 19/12/2026</title>
-    <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare. Conducono Monica Setta, Ingrid Muccitelli, Beppe Convertini.</desc>
-  </programme>
-  <programme start="20261219085400 +0200" stop="20261219090000 +0200" channel="Rai1.it">
+  <programme start="20261219083500 +0200" stop="20261219090000 +0200" channel="Rai1.it">
     <title lang="it">UnoMattina in famiglia per Telethon - Puntata del 19/12/2026</title>
     <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare. Conducono Monica Setta, Ingrid Muccitelli, Beppe Convertini.</desc>
   </programme>
@@ -581,7 +573,7 @@
     <title lang="it">TG2 Flash</title>
   </programme>
   <programme start="20261218102000 +0200" stop="20261218115000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Super G</title>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Super G (gara 1)</title>
     <desc lang="it">A St. Moritz va in scena il Super-G femminile di Coppa del Mondo. Sulla pista svizzera le migliori specialiste della velocità si sfidano in una prova dove precisione, traiettorie e scorrevolezza possono fare la differenza.</desc>
   </programme>
   <programme start="20261218115000 +0200" stop="20261218130000 +0200" channel="Rai2.it">
@@ -742,24 +734,20 @@
     <title lang="it">Meteo 2</title>
   </programme>
   <programme start="20261219093000 +0200" stop="20261219102000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
+    <title lang="it">RaiSport Live Weekend del 19/12/2026</title>
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
   <programme start="20261219102000 +0200" stop="20261219110000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - St. Moritz (SUI): Super G femminile</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta da St. Moritz (SUI) Telecronaca Maurizio Fanelli Commento tecnico Karoline Pichler In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Super G femminile (gara 2)</title>
+    <desc lang="it">A St. Moritz va in scena il secondo Super-G femminile della tappa di Coppa del Mondo. Sulla pista svizzera le migliori specialiste della velocità tornano a sfidarsi, con Sofia Goggia e le altre protagoniste del circuito a caccia di un nuovo risultato di prestigio.</desc>
   </programme>
   <programme start="20261219110000 +0200" stop="20261219115000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
+    <title lang="it">RaiSport Live Weekend del 19/12/2026</title>
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
   <programme start="20261219115000 +0200" stop="20261219120000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena (ITA): Discesa maschile</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta dalla Val Gardena (ITA) Telecronaca Davide Labate Commento tecnico Alberto Schieppati In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
-  </programme>
-  <programme start="20261219120000 +0200" stop="20261219130000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
-    <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena: Discesa maschile (1a parte)</title>
+    <desc lang="it">In Val Gardena va in scena la discesa libera maschile di Coppa del Mondo. Sulla celebre Saslong i migliori velocisti del circuito si sfidano in una delle prove più spettacolari della stagione, tra salti, curve veloci e passaggi tecnici.</desc>
   </programme>
   <programme start="20261219130000 +0200" stop="20261219133000 +0200" channel="Rai2.it">
     <title lang="it">TG2 GIORNO</title>
@@ -1083,7 +1071,7 @@
   </programme>
   <programme start="20261218203500 +0200" stop="20261218205000 +0200" channel="Rai3.it">
     <title lang="it">Il cavallo e la torre - Puntata del 18/12/2026</title>
-    <desc lang="it">Marco Damilano racconta il fatto del giorno in 10 minuti: la politica, i poteri e le persone dei nostri tempi.</desc>
+    <desc lang="it">Sono arrivati a pochi metri dalla salvezza, si sono schiantati contro gli scogli a Lampedusa, di nuovo i lenzuoli sulla spiaggia, i corpi dei bambini. Marco Damilano racconta il naufragio e riflette sul significato di quanto avvenuto con Nello Scavo, giornalista di Avvenire, e Giorgia Linardi, portavoce di Sea-Watch. Edoardo Purgatori legge una delle poesie di Tesfalidet Tesfom, il migrante eritreo morto il giorno dopo il suo sbarco a Pozzallo del 12 marzo. In chiusura il pensiero di Mauro Biani. </desc>
   </programme>
   <programme start="20261218205000 +0200" stop="20261218212000 +0200" channel="Rai3.it">
     <title lang="it">Un posto al sole - Puntata del 18/12/2026 EP7095</title>
@@ -1322,7 +1310,7 @@
   </programme>
   <programme start="20261220210000 +0200" stop="20261220231500 +0200" channel="Rai3.it">
     <title lang="it">Report - Puntata del 20/12/2026</title>
-    <desc lang="it">Il programma che ha fatto la storia nell'ambito del giornalismo investigativo in tv. La squadra di Report ancora una volta in prima fila con inchieste e approfondimenti su politica, economia e società.</desc>
+    <desc lang="it">L'impatto ambientale delle estrazioni petrolifere in Basilicata: Report indaga sulla contaminazione del sottosuolo nell'area del giacimento di Tempa Rossa, tra sistemi di monitoraggio e responsabilità da accertare. L'inchiesta torna poi a occuparsi della Dicembre, la società attraverso cui John Elkann controlla l'impero di famiglia, ricostruendo le vicende giudiziarie che potrebbero mettere in discussione gli assetti societari della holding Exor. Nuovi documenti e testimonianze sul Garante della privacy, tra le indagini della procura di Roma, i retroscena della sanzione a Report e gli interrogativi sulle decisioni dell'Autorità. Infine, a partire dalla morte di Gianni De Gennaro, un viaggio attraverso oltre trent'anni di storia italiana, tra protagonisti dell'antimafia, rivalità istituzionali e intrecci di potere.</desc>
   </programme>
   <programme start="20261220231500 +0200" stop="20261221000500 +0200" channel="Rai3.it">
     <title lang="it">Allegro ma non troppo - Puntata del 20/12/2026</title>
@@ -3416,8 +3404,8 @@
     <desc lang="it">Memory - Rai Sport</desc>
   </programme>
   <programme start="20261219130000 +0200" stop="20261219133000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena: Discesa maschile (2a parte)</title>
+    <desc lang="it">Prosegue la discesa libera maschile di Coppa del Mondo. Sulla celebre Saslong i migliori velocisti del circuito si sfidano in una delle prove più spettacolari della stagione, tra salti, curve veloci e passaggi tecnici.</desc>
   </programme>
   <programme start="20261219133000 +0200" stop="20261219142000 +0200" channel="RaiSport.it">
     <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (1a manche)</title>
@@ -3427,16 +3415,16 @@
     <title lang="it">Gli Imperdibili</title>
   </programme>
   <programme start="20261219142500 +0200" stop="20261219150000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (1a manche)</title>
-    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 femminile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Discesa femminile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche della gara femminile di Coppa del Mondo di bob. Sul tracciato dello Sliding Centre le atlete cercano subito una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261219150000 +0200" stop="20261219155500 +0200" channel="RaiSport.it">
     <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (2a manche)</title>
     <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261219155500 +0200" stop="20261219170000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (2a manche)</title>
-    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 femminile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Discesa femminile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche della gara femminile di Coppa del Mondo di bob. Dopo i distacchi maturati nella prima discesa, le atlete si giocano la vittoria sul tracciato dello Sliding Centre.</desc>
   </programme>
   <programme start="20261219170000 +0200" stop="20261219180000 +0200" channel="RaiSport.it">
     <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Mixed Team</title>
@@ -5237,25 +5225,9 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Crash</title>
     <desc lang="it">Peter continua a esprimere le sue perplessità riguardo al trasferimento del padre di Christine a casa loro; Anthony presenta Ben allo zio spacciatore; e l'indagine di Axel sull'omicidio di un uomo lo conduce a una gang nota come K-Town Killas.</desc>
   </programme>
-  <programme start="20261218103000 +0200" stop="20261218131240 +0200" channel="pluto_film_tv">
+  <programme start="20261218160000 +0200" stop="20261218204326 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218131240 +0200" stop="20261218151140 +0200" channel="pluto_film_tv">
-    <title lang="it">Draft Day</title>
-    <desc lang="it">Dopo aver concluso uno scambio importante, il Manager Generale Sonny Weaver Jr. (Kevin Costner) è il primo a poter scegliere. Deve attenersi al piano concordato per la scelta o fidarsi del proprio istinto e rischiare di perdere tutto?</desc>
-  </programme>
-  <programme start="20261218151140 +0200" stop="20261218165826 +0200" channel="pluto_film_tv">
-    <title lang="it">An Acceptable Loss - Decisione Estrema</title>
-    <desc lang="it">Elizabeth Lamm insegna all’università e possiede degli scritti sugli eventi di sicurezza nazionale che l’hanno vista coinvolta quando lavorava al Pentagono; la vicepresidente americana le aveva dato ordini indicibili che la tormentano tutt'ora.</desc>
-  </programme>
-  <programme start="20261218165826 +0200" stop="20261218184226 +0200" channel="pluto_film_tv">
-    <title lang="it">Stressati</title>
-    <desc lang="it">Marco e  Dado sono amici dai tempi del liceo e lavorano nella redazione di un giornale satirico. Dado ha successo con le donne mentre Marco ha molti problemi, fin quando non arrivano Adele e Maria a cambiare le loro vite.</desc>
-  </programme>
-  <programme start="20261218184226 +0200" stop="20261218204326 +0200" channel="pluto_film_tv">
-    <title lang="it">Il diario dell'amore</title>
-    <desc lang="it">Dopo la morte di sua moglie, Henry si propone di aiutare un adolescente a costruire una zattera.</desc>
   </programme>
   <programme start="20261218204326 +0200" stop="20261218223026 +0200" channel="pluto_film_tv">
     <title lang="it">Il richiamo del grande nord</title>
@@ -5297,33 +5269,33 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Verso il Sole</title>
     <desc lang="it">Blue è un giovane navajo che sta scontando una duplice condanna ed è affetto da un tumore incurabile che non gli lascia scampo.</desc>
   </programme>
-  <programme start="20261219162302 +0200" stop="20261219223000 +0200" channel="pluto_film_tv">
+  <programme start="20261219162302 +0200" stop="20261219175702 +0200" channel="pluto_film_tv">
+    <title lang="it">Company Man - Una Spia Per Caso</title>
+    <desc lang="it">Per evitare la moglie petulante, un insegnante si finge agente segreto della CIA e viene reclutato per rovesciare la dittatura di Fidel Castro a Cuba.</desc>
+  </programme>
+  <programme start="20261219175702 +0200" stop="20261219201111 +0200" channel="pluto_film_tv">
+    <title lang="it">Istruzioni non incluse</title>
+    <desc lang="it">Valentin è un playboy di Acapulco. Un giorno sulla sua porta viene lasciata una bambina e l'uomo decide di crescerla come fosse sua, cambiando così stile di vita ed arrivando a conquistare Hollywood come stuntman.</desc>
+  </programme>
+  <programme start="20261219201111 +0200" stop="20261219223011 +0200" channel="pluto_film_tv">
+    <title lang="it">Verso il Sole</title>
+    <desc lang="it">Blue è un giovane navajo che sta scontando una duplice condanna ed è affetto da un tumore incurabile che non gli lascia scampo.</desc>
+  </programme>
+  <programme start="20261219223011 +0200" stop="20261220040000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261219223000 +0200" stop="20261220103000 +0200" channel="pluto_film_tv">
+  <programme start="20261220040000 +0200" stop="20261220160000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261220103000 +0200" stop="20261220163000 +0200" channel="pluto_film_tv">
+  <programme start="20261220160000 +0200" stop="20261220220000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261218103000 +0200" stop="20261218143512 +0200" channel="pluto_film_azione">
+  <programme start="20261218160000 +0200" stop="20261218204756 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218143512 +0200" stop="20261218162212 +0200" channel="pluto_film_azione">
-    <title lang="it">Abduction</title>
-    <desc lang="it">Un confuso uomo esce da una fontana del parco in Vietnam senza ricordare chi sia o da dove venga. Mentre vaga per la città, mettendo insieme indizi sul suo passato, viene inseguito senza sosta da figure misteriosamente pericolose.</desc>
-  </programme>
-  <programme start="20261218162212 +0200" stop="20261218180856 +0200" channel="pluto_film_azione">
-    <title lang="it">Dead Heat</title>
-    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
-  </programme>
-  <programme start="20261218180856 +0200" stop="20261218204756 +0200" channel="pluto_film_azione">
-    <title lang="it">T-34 Eroi D'Acciaio</title>
-    <desc lang="it">Nel 1944, un coraggioso gruppo di soldati russi riuscì a fuggire dalla prigionia tedesca in un leggendario carro armato T-34 semidistrutto. Erano tempi di coraggio indimenticabile, feroci combattimenti, amore e miracoli leggendari.</desc>
   </programme>
   <programme start="20261218204756 +0200" stop="20261218223002 +0200" channel="pluto_film_azione">
     <title lang="it">Borning</title>
@@ -5373,53 +5345,33 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Avengers Grimm</title>
     <desc lang="it">Quando Tremotino, malvagio del regno delle fiabe, distrugge lo Specchio magico ed entra nel mondo degli esseri umani, le principesse Cenerentola, Bella Addormentata, Biancaneve e Raperonzolo lo inseguono per batterlo e salvare l'umanità dalla schiavitù.</desc>
   </programme>
-  <programme start="20261219172239 +0200" stop="20261219223000 +0200" channel="pluto_film_azione">
+  <programme start="20261219172239 +0200" stop="20261219185818 +0200" channel="pluto_film_azione">
+    <title lang="it">Destruction: Los Angeles</title>
+    <desc lang="it">Un'esplosione fatale e un improvviso terremoto sconvolgono Los Angeles, e il giornalista John Benson coglie l'occasione per coprire le ultime notizie sull'aumento dell'attività sismica.</desc>
+  </programme>
+  <programme start="20261219185818 +0200" stop="20261219204855 +0200" channel="pluto_film_azione">
+    <title lang="it">Crypto</title>
+    <desc lang="it">Martin, incaricato di indagare sul riciclaggio, viene mandato nella sua città natale, dove si trova tra legami familiari in crisi e un oscuro mondo di hacker, criptovalute e corruzione. Più si avvicina alla verità, più mette a rischio tutto ciò che ha.</desc>
+  </programme>
+  <programme start="20261219204855 +0200" stop="20261219223034 +0200" channel="pluto_film_azione">
+    <title lang="it">Fatal Instinct</title>
+    <desc lang="it">Il fratello di un ispettore di polizia figura fra i principali sospettati di una serie di omicidi a Los Angeles.</desc>
+  </programme>
+  <programme start="20261219223034 +0200" stop="20261220040000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261219223000 +0200" stop="20261220103000 +0200" channel="pluto_film_azione">
+  <programme start="20261220040000 +0200" stop="20261220160000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261220103000 +0200" stop="20261220163000 +0200" channel="pluto_film_azione">
+  <programme start="20261220160000 +0200" stop="20261220220000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261218103000 +0200" stop="20261218142426 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261218160000 +0200" stop="20261218205924 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218142426 +0200" stop="20261218151326 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Così bruciano le terre selvagge</title>
-    <desc lang="it">Viene scoperto un cristallo in grado di far tornare l'Andromeda alla sua vecchia potenza, ma per ottenerlo Dylan deve lavorare per il proprietario della miniera.</desc>
-  </programme>
-  <programme start="20261218151326 +0200" stop="20261218160226 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Quello che sarà non è stato</title>
-    <desc lang="it">Vengono scoperti su Seefra dei tunnel tramite cui è possibile raggiungere altri otto pianeti di Seefra.</desc>
-  </programme>
-  <programme start="20261218160226 +0200" stop="20261218165126 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: La prova</title>
-    <desc lang="it">Dopo che un anziano viene ucciso, Beka, Rhade e Harper vengono sospettati e messi sotto processo.</desc>
-  </programme>
-  <programme start="20261218165126 +0200" stop="20261218174026 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Attraverso il vetro oscuro</title>
-    <desc lang="it">Rhade guida i ribelli nella battaglia contro il capo militare di Seefra-5.</desc>
-  </programme>
-  <programme start="20261218174026 +0200" stop="20261218183012 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Mai Fidarsi</title>
-    <desc lang="it">Magnus e la squadra del Santuario tentano di catturare una creatura rara e mortale - il tutto sotto l'occhio vigile di una troupe di un TG locale.</desc>
-  </programme>
-  <programme start="20261218183012 +0200" stop="20261218191956 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: La Rivelazione Prima Parte</title>
-    <desc lang="it">Gli anormali in regioni remote sono sottoposti a un agente biologico aereo che li costringe a lanciare una violenta serie di omicidi. Riconoscendo il lavoro della Cabala, Magnus e Druitt riuniscono i Cinque per la prima volta in oltre un secolo.</desc>
-  </programme>
-  <programme start="20261218191956 +0200" stop="20261218200941 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: La Rivelazione Seconda Parte</title>
-    <desc lang="it">I Cinque, guidati da Magnus, tentano di trovare il labirinto segreto nella città decimata di Bhalasaam. Una volta trovato, devono completare una serie di</desc>
-  </programme>
-  <programme start="20261218200941 +0200" stop="20261218205924 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Il Sangue Della Stripe Prima Parte</title>
-    <desc lang="it">In una disperata ricerca per trovare sua figlia, Magnus ottiene dei file top secret che le danno indizi sul catastrofico piano della Cabala per la Rete dei Santuari...e sul ruolo devastante di Ashley in esso.</desc>
   </programme>
   <programme start="20261218205924 +0200" stop="20261218214924 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Sanctuary: Il Sangue Della Stripe Seconda Parte</title>
@@ -5513,61 +5465,45 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Andromeda: Il passato è prolisso</title>
     <desc lang="it">Harper scopre un programma in grado di distruggere otto dei pianeti Seefra, uccidendo milioni di persone.</desc>
   </programme>
-  <programme start="20261219162302 +0200" stop="20261219223000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261219162302 +0200" stop="20261219171202 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Gli opposti dell'attrazione</title>
+    <desc lang="it">Mentre Harper cerca un modo per salvare Seefra, una spia s’infiltra a bordo dell’Andromeda e attacca Beka.</desc>
+  </programme>
+  <programme start="20261219171202 +0200" stop="20261219180102 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Luce salvatrice da un sole nero</title>
+    <desc lang="it">Viene fatto un tentativo per riparare il sole lampeggiante di Seefra, ma Trance viene sostituito da un alter ego.</desc>
+  </programme>
+  <programme start="20261219180102 +0200" stop="20261219185102 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Notte Della Terra</title>
+    <desc lang="it">La dottoressa Helen Magnus si sveglia per trovare il Santuario in rovina e l'intera città decimata, senza alcun ricordo di come sia avvenuta la devastazione.</desc>
+  </programme>
+  <programme start="20261219185102 +0200" stop="20261219193951 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Il Mostro In Noi</title>
+    <desc lang="it">La dott.ssa Magnus lotta per salvare la vita di uno dei ricercatori del Santuario che è stato attaccato da un Anormale addomesticato. Henry cerca di capire cosa, o chi, abbia causato la reazione così violenta dell'Anormale.</desc>
+  </programme>
+  <programme start="20261219193951 +0200" stop="20261219202951 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Triade</title>
+    <desc lang="it">Will si mette contro i capi della Rete dei Santuari per difendere Magnus che è accusata di un omicidio. Ma mentre le prove si accumulano contro di lei, anche Will ha difficoltà a trovare un modo per difendere in modo convincente la sua innocenza.</desc>
+  </programme>
+  <programme start="20261219202951 +0200" stop="20261219211844 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: S.O.S In Alto Mare</title>
+    <desc lang="it">Magnus e Will si schiantano con il loro elicottero in un pozzo petrolifero abbandonato nel Golfo del Messico insieme a una creatura marina arrabbiata... senza via di fuga.</desc>
+  </programme>
+  <programme start="20261219211844 +0200" stop="20261219220738 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Fuoco Purificatore</title>
+    <desc lang="it">Magnus si riunisce con un vecchio amico, Jimmy che sta aiutando a trasportare un prezioso Anormale al Santuario. Ma l'Anormale attira l'attenzione di una pericolosa folla, mandando Jimmy a nascondersi, e Kate insieme a lui.</desc>
+  </programme>
+  <programme start="20261219220738 +0200" stop="20261220040000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261219223000 +0200" stop="20261220103000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261220040000 +0200" stop="20261220160000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261220103000 +0200" stop="20261220163000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261220160000 +0200" stop="20261220220000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218142213 +0000" stop="20261218153129 +0000" channel="redbull_tv">
-    <title lang="it">SNOW: Legend Has It – Decades of Epic Moments</title>
-    <desc lang="it">The mythology of extraordinary ski and snowboard events Teton Gravity Research captured over three decades.</desc>
-  </programme>
-  <programme start="20261218153129 +0000" stop="20261218155424 +0000" channel="redbull_tv">
-    <title lang="it">SNOWBOARDING: Brothers McMorris – Three Disciplines</title>
-    <desc lang="it">Canadian snowboard bros Mark and Craig McMorris meet their childhood hero, Eero Ettala, in Finland.</desc>
-  </programme>
-  <programme start="20261218155424 +0000" stop="20261218165550 +0000" channel="redbull_tv">
-    <title lang="it">SNOWBOARDING: Anna Gasser – The Spark Within</title>
-    <desc lang="it">A two-time Olympic gold medallist and World Champion, lands the hardest tricks that changed the sport forever!</desc>
-  </programme>
-  <programme start="20261218165550 +0000" stop="20261218171730 +0000" channel="redbull_tv">
-    <title lang="it">SNOWBOARDING: The Obstacle Course – Sébastien Toutant</title>
-    <desc lang="it">Snowboarding legend Seb Toots returns to the snow for one of his most technical and challenging runs.</desc>
-  </programme>
-  <programme start="20261218171730 +0000" stop="20261218173315 +0000" channel="redbull_tv">
-    <title lang="it">SNOW: Nadine Wallner: Now or Never – Making of a Pro</title>
-    <desc lang="it">Hear the story of Nadine Wallner's rise to freeride world champion and how a bad leg break changed her focus.</desc>
-  </programme>
-  <programme start="20261218173315 +0000" stop="20261218175915 +0000" channel="redbull_tv">
-    <title lang="it">ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc lang="it">Tony Hawk and influential figures like Jason Paul and Pasha Petkuns tell the story of competitive freerunning.</desc>
-  </programme>
-  <programme start="20261218175915 +0000" stop="20261218182515 +0000" channel="redbull_tv">
-    <title lang="it">ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc lang="it">Hear top stars like share what drives them to dive and take the world’s oldest extreme sport to new heights.</desc>
-  </programme>
-  <programme start="20261218182515 +0000" stop="20261218185115 +0000" channel="redbull_tv">
-    <title lang="it">ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc lang="it">Three athletes from three different backgrounds use freestyle football to showcase their athleticism.</desc>
-  </programme>
-  <programme start="20261218185115 +0000" stop="20261218191751 +0000" channel="redbull_tv">
-    <title lang="it">ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc lang="it">Explore the evolution of kiteboarding and see how events like Red Bull King of the Air push its progression.</desc>
-  </programme>
-  <programme start="20261218191751 +0000" stop="20261218194351 +0000" channel="redbull_tv">
-    <title lang="it">ACTION: Pushing Progression – Innovating Extreme Sports</title>
-    <desc lang="it">Learn how Red Bull Red Bull Rampage and Formation have pushed the boundaries of progression in freeride MTB.</desc>
-  </programme>
-  <programme start="20261218194351 +0000" stop="20261218200133 +0000" channel="redbull_tv">
-    <title lang="it">ACTION: Ultimate Rush – The Peak of Action Sports</title>
-    <desc lang="it">Markus Eder and film director Christoph Thoresen reflect on two special years of creating their masterpiece.</desc>
   </programme>
   <programme start="20261218200133 +0000" stop="20261218203117 +0000" channel="redbull_tv">
     <title lang="it">ACTION: Human Pinball – Pasha Petkuns Becomes the Ball</title>
@@ -5605,79 +5541,59 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">CLIMBING: Reel Rock – Pure Thrills and Defying Limits</title>
     <desc lang="it">A barefoot boulderer takes on a tough roof crack, showing unique skill and style in every bold move.</desc>
   </programme>
-  <programme start="20261218144205 +0000" stop="20261218150633 +0000" channel="redbull_bike">
-    <title lang="it">Nepal</title>
-    <desc lang="it">Rob Warner e il professionista di downhill Olly Wilkins affrontano la catena montuosa più alta del mondo partendo dalle pendici dell’Himalaya, in Nepal.</desc>
+  <programme start="20261218232228 +0000" stop="20261218235400 +0000" channel="redbull_tv">
+    <title lang="it">CLIMBING: Reel Rock – Pure Thrills and Defying Limits</title>
+    <desc lang="it">A deeply personal journey to conquer a notoriously difficult, all-gear route known for its serious risk.</desc>
   </programme>
-  <programme start="20261218150633 +0000" stop="20261218151845 +0000" channel="redbull_bike">
-    <title lang="it">Recap show – Nové Město</title>
-    <desc lang="it">Watch a full recap of the cross-country action from Nové Město, which saw Rebecca McConnell take three wins from three, while Tom Pidcock left it late to secure his second victory of the season.</desc>
+  <programme start="20261218235400 +0000" stop="20261219002000 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Red Bull athletes go freerunning in an airport, build a skatepark in the forest and ice climb Niagra Falls.</desc>
   </programme>
-  <programme start="20261218151845 +0000" stop="20261218161045 +0000" channel="redbull_bike">
-    <title lang="it">Le highlights di Whistler</title>
-    <desc lang="it">Resta al passo con tutto quello che è successo a Whistler negli eventi di slalom, pump track, downhill e slopestyle.</desc>
+  <programme start="20261219002000 +0000" stop="20261219004600 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Red Bull athletes break records with space jumps, massive skydives and the world’s biggest BMX loop!</desc>
   </programme>
-  <programme start="20261218161045 +0000" stop="20261218161658 +0000" channel="redbull_bike">
-    <title lang="it">Wee day out</title>
-    <desc lang="it">Guarda Danny MacAskill in azione nella Scozia rurale, mentre si gode un giro semplice e divertente su piste meno battute.</desc>
+  <programme start="20261219004600 +0000" stop="20261219011236 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Red Bull athletes ride on a shipping container, race the Streif at night and enduro ride on a volcano.</desc>
   </programme>
-  <programme start="20261218161658 +0000" stop="20261218164236 +0000" channel="redbull_bike">
-    <title lang="it">Asa Vermette's Ascent</title>
-    <desc lang="it">One of mountain biking’s most exciting young riders, Asa Vermette, has secured a Junior world title. Follow his journey as he faces downhill’s toughest race in his debut Red Bull Hardline season.</desc>
+  <programme start="20261219011236 +0000" stop="20261219013836 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Flying a plane through a tunnel, a wingsuit flight over a volcano and a record-breaking ghost town truck jump.</desc>
   </programme>
-  <programme start="20261218164236 +0000" stop="20261218165710 +0000" channel="redbull_bike">
-    <title lang="it">Si ricomincia</title>
-    <desc lang="it">Kate Courtney, Loïc Bruni e Finn Iles parlano delle sfide di una stagione 2020 diversa dal solito.</desc>
+  <programme start="20261219013836 +0000" stop="20261219020436 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Red Bull athletes do it all—snowboard deserts, race on ice, race soapboxes and skydive with motocross bikes.</desc>
   </programme>
-  <programme start="20261218165710 +0000" stop="20261218173355 +0000" channel="redbull_bike">
-    <title lang="it">Brandon Semenuk – Steps to the Top </title>
-    <desc lang="it">Canadian MTB prodigy Brandon Semenuk secured a fourth Red Bull Rampage win in 2021, cementing his name as one of the all-time greats in mountain biking. This is how he and his team made it happen.</desc>
+  <programme start="20261219020436 +0000" stop="20261219023036 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Red Bull athletes try freethrowing against robots, wingsuit flights, wakeboarding and dirtbike barrel racing.</desc>
   </programme>
-  <programme start="20261218173355 +0000" stop="20261218175637 +0000" channel="redbull_bike">
-    <title lang="it">The Road Back: Brook MacDonald</title>
-    <desc lang="it">Witness the recovery of top New Zealand mountain biker Brook MacDonald after a devastating accident jeopardised his chances of competing again.</desc>
+  <programme start="20261219023036 +0000" stop="20261219025712 +0000" channel="redbull_tv">
+    <title lang="it">ACTION: For Reals – Legendary Red Bull Moments</title>
+    <desc lang="it">Red Bull athletes go high speed skating, skateboarding, Everest BASE jumping and diving with crocodiles.</desc>
   </programme>
-  <programme start="20261218175637 +0000" stop="20261218182316 +0000" channel="redbull_bike">
-    <title lang="it">Progression</title>
-    <desc lang="it">Nel 2021, otto atlete di mountain bike si sono riunite per far progredire ed evolvere lo sport del freeride femminile. Queste donne si sono recate su una montagna a Virgin, nello Utah, per prendere parte alla Red Bull Formation, per creare e poi guidare linee dall'alto verso il basso su una ripida sezione di montagna. Questo film racconta la storia di quel camp, dove la collaborazione e il sostegno piuttosto che la competizione erano i principi che hanno spinto le protagoniste a dare il massimo.</desc>
+  <programme start="20261219025712 +0000" stop="20261219040140 +0000" channel="redbull_tv">
+    <title lang="it">ADVENTURE: Snowmads: A Foreign Native – Fabian Lentsch</title>
+    <desc lang="it">Freerider Fabian Lentsch immerses himself in local culture on a road trip in Iran with his Snowmads truck.</desc>
   </programme>
-  <programme start="20261218182316 +0000" stop="20261218183604 +0000" channel="redbull_bike">
-    <title lang="it">Instinct vs science</title>
-    <desc lang="it">The best MTB riders race on instinct. Why? Because understanding the science of speed doesn't always help them know when to go fast and when to slow down. They have to work it out themselves.</desc>
+  <programme start="20261219040140 +0000" stop="20261219044439 +0000" channel="redbull_tv">
+    <title lang="it">SNOWBOARDING: Fleeting Time – Storm Chasing with Pros</title>
+    <desc lang="it">Ben Ferguson and a crew of professional snowboarders document two winters of chasing storms.</desc>
   </programme>
-  <programme start="20261218183604 +0000" stop="20261218185139 +0000" channel="redbull_bike">
-    <title lang="it">Norwegian freeride with Brage Vestavik</title>
-    <desc lang="it">Crafting unique lines in northern Europe, Norway's Brage Vestavik has made a name for himself as the toughest freerider on the scene. Have his ancestral roots created a new breed of mountain biker?</desc>
-  </programme>
-  <programme start="20261218185139 +0000" stop="20261218190651 +0000" channel="redbull_bike">
-    <title lang="it">Erik Fedko checks out Emil Johansson's home spots</title>
-    <desc lang="it">Following success at the 2020 Crankworx Rotorua, mountain biker Erik Fedko makes the long journey from New Zealand to Sweden to check out some of fellow rider Emil Johansson's favourite spots to ride.</desc>
-  </programme>
-  <programme start="20261218190651 +0000" stop="20261218192740 +0000" channel="redbull_bike">
-    <title lang="it">Ora o mai più</title>
-    <desc lang="it">Con le poche gare della stagione 2020, la pressione per gareggiare al meglio è immensa.</desc>
-  </programme>
-  <programme start="20261218192740 +0000" stop="20261218193448 +0000" channel="redbull_bike">
-    <title lang="it">Harriet Burbidge-Smith – Australian style</title>
-    <desc lang="it">Enjoy just the sound of tyres on dirt as Australian freeride mountain biker Harriet Burbidge-Smith puts it down at gravity-focused Maydena Bike Park near her home in Tasmania.</desc>
-  </programme>
-  <programme start="20261218193448 +0000" stop="20261218195842 +0000" channel="redbull_bike">
-    <title lang="it">Colombia</title>
-    <desc lang="it">Rob Warner e Finn Iles in Colombia in cerca dei più selvaggi trail del Sud America.</desc>
-  </programme>
-  <programme start="20261218195842 +0000" stop="20261218201053 +0000" channel="redbull_bike">
-    <title lang="it">Recap show – Nové Město</title>
-    <desc lang="it">Watch a full recap of the cross-country action from Nové Město, which saw Rebecca McConnell take three wins from three, while Tom Pidcock left it late to secure his second victory of the season.</desc>
+  <programme start="20261219044439 +0000" stop="20261219051848 +0000" channel="redbull_tv">
+    <title lang="it">SNOWBOARDING: Method Movie 3 – True to the Core</title>
+    <desc lang="it">The final film of the Method Movie trilogy is a visually stunning snowboarding romp in the pow.</desc>
   </programme>
   <programme start="20261218201053 +0000" stop="20261218213440 +0000" channel="redbull_bike">
     <title lang="it">The Engine Inside</title>
     <desc lang="it">Six people from different worlds dedicate their lives to a simple, age-old machine: the bicycle. Facing overwhelming challenges, their stories reveal the power within us to build a better world.</desc>
   </programme>
-  <programme start="20261218213440 +0000" stop="20261218215559 +0000" channel="redbull_bike">
+  <programme start="20261218213440 +0000" stop="20261218215558 +0000" channel="redbull_bike">
     <title lang="it">Bas Keep: More Walls</title>
     <desc lang="it">In questo seguito del suo progetto "Walls", la stella della BMX Sebastian Keep affronta ostacoli e rampe in un paesaggio urbano tipicamente british.</desc>
   </programme>
-  <programme start="20261218215559 +0000" stop="20261218220758 +0000" channel="redbull_bike">
+  <programme start="20261218215558 +0000" stop="20261218220758 +0000" channel="redbull_bike">
     <title lang="it">Skill vs luck</title>
     <desc lang="it">Which gets a rider better results – having the support of a factory team behind them or going it alone? Top MTB riders like Kate Courtney, Loïc Bruni and Finn Iles share their experiences.</desc>
   </programme>
@@ -5685,47 +5601,71 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Si ricomincia</title>
     <desc lang="it">Kate Courtney, Loïc Bruni e Finn Iles parlano delle sfide di una stagione 2020 diversa dal solito.</desc>
   </programme>
-  <programme start="20261218132232 +0000" stop="20261218150109 +0000" channel="redbull_adventure">
-    <title lang="it">Valley Uprising</title>
-    <desc lang="it">Valley Uprising is the riveting, unforgettable tale of the bold rock climbing tradition in Yosemite National Park: half a century of struggle against the laws of gravity -- and the laws of the land.</desc>
+  <programme start="20261218222232 +0000" stop="20261218232639 +0000" channel="redbull_bike">
+    <title lang="it">Emerald Storm</title>
+    <desc lang="it">Across four decades and five generations, watch the evolution of Irish MTB, from casual rides with friends to fierce battles on the world’s biggest stage: the UCI Downhill World Cup.</desc>
   </programme>
-  <programme start="20261218150109 +0000" stop="20261218151757 +0000" channel="redbull_adventure">
-    <title lang="it">Beneath the Ice</title>
-    <desc lang="it">Will Gadd utilizza la sua conoscenza e le sue ineguagliabili abilità di scalatore su ghiaccio per condurre una spedizione scientifica in un territorio precedentemente inesplorato tra le calotte polari della Groenlandia.</desc>
+  <programme start="20261218232639 +0000" stop="20261218234440 +0000" channel="redbull_bike">
+    <title lang="it">EMIL – Every Mystery I've Lived: The Next Chapter</title>
+    <desc lang="it">Ancora combattendo per tenere il passo con la sua malattia autoimmune, vediamo come si comporta il campione di slopestyle MTB Emil Johansson mentre cerca di riconquistare il suo titolo nel 2020.</desc>
   </programme>
-  <programme start="20261218151757 +0000" stop="20261218154120 +0000" channel="redbull_adventure">
-    <title lang="it">United States of Joe's</title>
-    <desc lang="it">Un gruppo di scalatori scopre i boulder di arenaria e lancia la rivoluzione americana del bouldering.</desc>
+  <programme start="20261218234440 +0000" stop="20261218235054 +0000" channel="redbull_bike">
+    <title lang="it">Wee day out</title>
+    <desc lang="it">Guarda Danny MacAskill in azione nella Scozia rurale, mentre si gode un giro semplice e divertente su piste meno battute.</desc>
   </programme>
-  <programme start="20261218154120 +0000" stop="20261218160103 +0000" channel="redbull_adventure">
-    <title lang="it">The Filer Creek Expedition</title>
-    <desc lang="it">Ed Muggridge and his crew of intrepid kayakers seek out a first descent of Filer Creek – a 66km stretch of river that takes them from British Columbia's alpine coast mountains to the Pacific Ocean.</desc>
+  <programme start="20261218235054 +0000" stop="20261219000331 +0000" channel="redbull_bike">
+    <title lang="it">Winning strategies</title>
+    <desc lang="it">When there's more to gain than there is to miss, MTB riders can race like they've got nothing to lose. Here they talk about how having a winning strategy can make all the difference.</desc>
   </programme>
-  <programme start="20261218160103 +0000" stop="20261218164603 +0000" channel="redbull_adventure">
-    <title lang="it">The Last Ascent</title>
-    <desc lang="it">6 anni fa, Will Gadd affrontò per la prima volta i pinnacoli ghiacciati del Kilimanjaro. Ora che il ghiaccio sta iniziando a sciogliersi rapidamente, ha deciso di tornare sulla vetta per un'ultima scalata.</desc>
+  <programme start="20261219000331 +0000" stop="20261219000938 +0000" channel="redbull_bike">
+    <title lang="it">La ragazza più veloce del villaggio</title>
+    <desc lang="it">La storia ispiratrice di Khothalang Leuta, che sta rompendo i confini nel ciclismo e influenzando una generazione dal pump track nella sua città natale di Roma nel Lesotho, in Sud Africa.</desc>
   </programme>
-  <programme start="20261218164603 +0000" stop="20261218170919 +0000" channel="redbull_adventure">
-    <title lang="it">The high road - Scalata al successo parte 1</title>
-    <desc lang="it">Segui le incredibili scalate di Nina Williams verso l'Olimpo della disciplina.</desc>
+  <programme start="20261219000938 +0000" stop="20261219003332 +0000" channel="redbull_bike">
+    <title lang="it">Colombia</title>
+    <desc lang="it">Rob Warner e Finn Iles in Colombia in cerca dei più selvaggi trail del Sud America.</desc>
   </programme>
-  <programme start="20261218170919 +0000" stop="20261218180144 +0000" channel="redbull_adventure">
-    <title lang="it">Best moments from Copenhagen</title>
-    <desc lang="it">Do look down! These are the best moments from the third event of the 2022 Red Bull Cliff Diving World Series in Copenhagen, Denmark, so you can catch every detail of the top dives.</desc>
+  <programme start="20261219003332 +0000" stop="20261219011017 +0000" channel="redbull_bike">
+    <title lang="it">Brandon Semenuk – Steps to the Top </title>
+    <desc lang="it">Canadian MTB prodigy Brandon Semenuk secured a fourth Red Bull Rampage win in 2021, cementing his name as one of the all-time greats in mountain biking. This is how he and his team made it happen.</desc>
   </programme>
-  <programme start="20261218180144 +0000" stop="20261218182045 +0000" channel="redbull_adventure">
-    <title lang="it">The high road - Scalata al successo parte 2</title>
-    <desc lang="it">Nina Williams prova un'incredibile impresa: un boulder di 15 metri chiamato Too Big to Flail.</desc>
+  <programme start="20261219011017 +0000" stop="20261219012301 +0000" channel="redbull_bike">
+    <title lang="it">Underdogs e overdogs</title>
+    <desc lang="it">I top rider di MTB Kate Courtney e Loïc Bruni ricordano alcuni degli alti e bassi della loro carriera in mountain bike. Le star americane dell'XCO e francesi della DH raccontano come hanno reagito loro e il mondo intero.</desc>
   </programme>
-  <programme start="20261218182045 +0000" stop="20261218195922 +0000" channel="redbull_adventure">
-    <title lang="it">Valley Uprising</title>
-    <desc lang="it">Valley Uprising is the riveting, unforgettable tale of the bold rock climbing tradition in Yosemite National Park: half a century of struggle against the laws of gravity -- and the laws of the land.</desc>
+  <programme start="20261219012301 +0000" stop="20261219014542 +0000" channel="redbull_bike">
+    <title lang="it">The Road Back: Brook MacDonald</title>
+    <desc lang="it">Witness the recovery of top New Zealand mountain biker Brook MacDonald after a devastating accident jeopardised his chances of competing again.</desc>
   </programme>
-  <programme start="20261218195922 +0000" stop="20261218202024 +0000" channel="redbull_adventure">
-    <title lang="it">Fairy Flight </title>
-    <desc lang="it">Frenchman Valentin Delluc drops from the iconic hot air balloons of magical Cappadocia in Turkey for a speedflying adventure filled with action. </desc>
+  <programme start="20261219014542 +0000" stop="20261219020036 +0000" channel="redbull_bike">
+    <title lang="it">It's all about the drama</title>
+    <desc lang="it">MTB riders Kate Courtney, Finn Iles, Loïc Bruni and more look back at past editions of Fast Life, remember the good times, as well as the some of their toughest moments.</desc>
   </programme>
-  <programme start="20261218202024 +0000" stop="20261218204535 +0000" channel="redbull_adventure">
+  <programme start="20261219020036 +0000" stop="20261219021247 +0000" channel="redbull_bike">
+    <title lang="it">Recap show – Nové Město</title>
+    <desc lang="it">Watch a full recap of the cross-country action from Nové Město, which saw Rebecca McConnell take three wins from three, while Tom Pidcock left it late to secure his second victory of the season.</desc>
+  </programme>
+  <programme start="20261219021247 +0000" stop="20261219023642 +0000" channel="redbull_bike">
+    <title lang="it">New Zealand</title>
+    <desc lang="it">Rob Warner and slopestyle genius Matt Jones make their way through New Zealand’s South Island trails. The two take on the country's longest and most remote single track.</desc>
+  </programme>
+  <programme start="20261219023642 +0000" stop="20261219030108 +0000" channel="redbull_bike">
+    <title lang="it">Kenya</title>
+    <desc lang="it">Rob Warner e il professionista del freeride Matt Jones si recano in Kenya, dove esplorano una delle montagne più alte dell’Africa e fanno incontri ravvicinati con la fauna locale.</desc>
+  </programme>
+  <programme start="20261219030108 +0000" stop="20261219031910 +0000" channel="redbull_bike">
+    <title lang="it">EMIL – Every Mystery I've Lived: The Next Chapter</title>
+    <desc lang="it">Ancora combattendo per tenere il passo con la sua malattia autoimmune, vediamo come si comporta il campione di slopestyle MTB Emil Johansson mentre cerca di riconquistare il suo titolo nel 2020.</desc>
+  </programme>
+  <programme start="20261219031910 +0000" stop="20261219034028 +0000" channel="redbull_bike">
+    <title lang="it">Bas Keep: More Walls</title>
+    <desc lang="it">In questo seguito del suo progetto "Walls", la stella della BMX Sebastian Keep affronta ostacoli e rampe in un paesaggio urbano tipicamente british.</desc>
+  </programme>
+  <programme start="20261219034028 +0000" stop="20261219040438 +0000" channel="redbull_bike">
+    <title lang="it">Lesotho</title>
+    <desc lang="it">Rob Warner con il freerider Matt Jones a Lesotho in Africa</desc>
+  </programme>
+  <programme start="20261218202023 +0000" stop="20261218204535 +0000" channel="redbull_adventure">
     <title lang="it">The Nose speed record parte 2</title>
     <desc lang="it">Alex Honnold sa il fatto suo e punta alla perfezione, ma per Tommy Caldwell lo speed climbing è un mondo del tutto nuovo.</desc>
   </programme>
@@ -5737,15 +5677,15 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Beneath the Ice</title>
     <desc lang="it">Will Gadd utilizza la sua conoscenza e le sue ineguagliabili abilità di scalatore su ghiaccio per condurre una spedizione scientifica in un territorio precedentemente inesplorato tra le calotte polari della Groenlandia.</desc>
   </programme>
-  <programme start="20261218212321 +0000" stop="20261218214935 +0000" channel="redbull_adventure">
+  <programme start="20261218212321 +0000" stop="20261218214934 +0000" channel="redbull_adventure">
     <title lang="it">The Nose speed record parte 3</title>
     <desc lang="it">Dopo settimane di allenamento e qualche errore di troppo, Alex Honnold e Tommy Caldwell provano a infrangere il record.</desc>
   </programme>
-  <programme start="20261218214935 +0000" stop="20261218223435 +0000" channel="redbull_adventure">
+  <programme start="20261218214934 +0000" stop="20261218223434 +0000" channel="redbull_adventure">
     <title lang="it">The Last Ascent</title>
     <desc lang="it">6 anni fa, Will Gadd affrontò per la prima volta i pinnacoli ghiacciati del Kilimanjaro. Ora che il ghiaccio sta iniziando a sciogliersi rapidamente, ha deciso di tornare sulla vetta per un'ultima scalata.</desc>
   </programme>
-  <programme start="20261218223435 +0000" stop="20261218225336 +0000" channel="redbull_adventure">
+  <programme start="20261218223434 +0000" stop="20261218225336 +0000" channel="redbull_adventure">
     <title lang="it">The high road - Scalata al successo parte 2</title>
     <desc lang="it">Nina Williams prova un'incredibile impresa: un boulder di 15 metri chiamato Too Big to Flail.</desc>
   </programme>
@@ -5753,11 +5693,11 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">L'esperimento in VR</title>
     <desc lang="it">Alex Honnold, Nico Hojac e il team affrontano le dolomiti</desc>
   </programme>
-  <programme start="20261218231147 +0000" stop="20261219000413 +0000" channel="redbull_adventure">
+  <programme start="20261218231147 +0000" stop="20261219000412 +0000" channel="redbull_adventure">
     <title lang="it">Best moments from Copenhagen</title>
     <desc lang="it">Do look down! These are the best moments from the third event of the 2022 Red Bull Cliff Diving World Series in Copenhagen, Denmark, so you can catch every detail of the top dives.</desc>
   </programme>
-  <programme start="20261219000413 +0000" stop="20261219002514 +0000" channel="redbull_adventure">
+  <programme start="20261219000412 +0000" stop="20261219002514 +0000" channel="redbull_adventure">
     <title lang="it">Fairy Flight </title>
     <desc lang="it">Frenchman Valentin Delluc drops from the iconic hot air balloons of magical Cappadocia in Turkey for a speedflying adventure filled with action. </desc>
   </programme>
@@ -5765,45 +5705,45 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Filming free solo on Les Drus in France</title>
     <desc lang="it">Climbing icon Alex Honnold and alpinist extraordinaire Nic Hojac head to the Mont Blanc Massif, hoping to climb on Les Drus and some legendary faces in one of the European adventure hotspots.</desc>
   </programme>
-  <programme start="20261218144201 +0000" stop="20261218145700 +0000" channel="redbull_motorsports">
-    <title lang="it">Chi si ferma finisce secondo</title>
-    <desc lang="it">Riuscirà Tom Vialle ad essere all'altezza della sfida e a diventare il leader di KTM nella MX2?</desc>
+  <programme start="20261219004845 +0000" stop="20261219010853 +0000" channel="redbull_adventure">
+    <title lang="it">All You Need is a Ball</title>
+    <desc lang="it">Learn how the world’s best freestyle footballers, like Red Bull Street Style World Final 2022 winner Caitlyn Schrepfer, have pushed the sport forward and are paving the way for a new generation.</desc>
   </programme>
-  <programme start="20261218145700 +0000" stop="20261218154900 +0000" channel="redbull_motorsports">
-    <title lang="it">Hare Scramble</title>
-    <desc lang="it">Con il Gigante di Ferro che si crogiola in condizioni meteo quasi perfette, 500 piloti di Hard Enduro schizzano dalla linea di partenza. Il percorso nella miniera austriaca è la sfida di Hard Enduro più insidiosa dell’anno, con solo il tre per cento dei corridori che hanno concluso la gara.</desc>
+  <programme start="20261219010853 +0000" stop="20261219012835 +0000" channel="redbull_adventure">
+    <title lang="it">The Filer Creek Expedition</title>
+    <desc lang="it">Ed Muggridge and his crew of intrepid kayakers seek out a first descent of Filer Creek – a 66km stretch of river that takes them from British Columbia's alpine coast mountains to the Pacific Ocean.</desc>
   </programme>
-  <programme start="20261218154900 +0000" stop="20261218160002 +0000" channel="redbull_motorsports">
-    <title lang="it">Race to Miami</title>
-    <desc lang="it">New York City, the Florida Everglades and Miami.  Watch Oracle Red Bull Racing’s wild journey to get to the brand new Miami Grand Prix circuit.</desc>
+  <programme start="20261219012835 +0000" stop="20261219014122 +0000" channel="redbull_adventure">
+    <title lang="it">Jason Paul’s Wild Ride</title>
+    <desc lang="it">Join pro freerunners Jason Paul, Silke Sollfrank and Krystian Kowalewski at Tripsdrill theme park in Cleebronn, Germany, as they plan and execute a run in and around the famous Mammut roller coaster.</desc>
   </programme>
-  <programme start="20261218160002 +0000" stop="20261218171514 +0000" channel="redbull_motorsports">
-    <title lang="it">Mint 400</title>
-    <desc lang="it">La Mint 400 torna a ruggire nel deserto del Nevada per la 48esima volta e la gara di quest’anno è la più emozionante di sempre. Guarda i migliori piloti di off-road lanciati sui loro Unlimited Trick Truck da 800 cavalli attraverso 650 chilometri di percorso durissimo.</desc>
+  <programme start="20261219014122 +0000" stop="20261219014636 +0000" channel="redbull_adventure">
+    <title lang="it">Wild freerun</title>
+    <desc lang="it">Freerunner Krystian Kowalewski explores Rudawy Landscape Park in his home country of Poland. Trees and rock formations make a perfect parkour playground for him to show off his skills.</desc>
   </programme>
-  <programme start="20261218171514 +0000" stop="20261218173222 +0000" channel="redbull_motorsports">
-    <title lang="it">Brotherly love at Red Bud</title>
-    <desc lang="it">While Jett's race hits a snag, Hunter scoops the red plate – the Lawrence brothers compete at the RedBud track in Michigan as the 250 Pro Motocross battle hits mid-season.</desc>
+  <programme start="20261219014636 +0000" stop="20261219021250 +0000" channel="redbull_adventure">
+    <title lang="it">The Nose speed record parte 3</title>
+    <desc lang="it">Dopo settimane di allenamento e qualche errore di troppo, Alex Honnold e Tommy Caldwell provano a infrangere il record.</desc>
   </programme>
-  <programme start="20261218173222 +0000" stop="20261218174245 +0000" channel="redbull_motorsports">
-    <title lang="it">In giro per il mondo</title>
-    <desc lang="it">Negli ultimi anni il mondo del motocross ha visto una crescita esponenziale dei campionati, passati dall'essere disputati quasi tutti in Europa a più di 20 gare distribuite tra 16 paesi in ogni angolo del globo. I costi in termini fisici ed economici sono immensi: ce ne parlano piloti e manager.</desc>
+  <programme start="20261219021250 +0000" stop="20261219023605 +0000" channel="redbull_adventure">
+    <title lang="it">The high road - Scalata al successo parte 1</title>
+    <desc lang="it">Segui le incredibili scalate di Nina Williams verso l'Olimpo della disciplina.</desc>
   </programme>
-  <programme start="20261218174245 +0000" stop="20261218181359 +0000" channel="redbull_motorsports">
-    <title lang="it">In the Wings</title>
-    <desc lang="it">Thrust into the Formula One spotlight during a chaotic Dutch GP, driver Liam Lawson fights to prove himself while simultaneously contending for the Super Formula Japan titles.</desc>
+  <programme start="20261219023605 +0000" stop="20261219041443 +0000" channel="redbull_adventure">
+    <title lang="it">Valley Uprising</title>
+    <desc lang="it">Valley Uprising is the riveting, unforgettable tale of the bold rock climbing tradition in Yosemite National Park: half a century of struggle against the laws of gravity -- and the laws of the land.</desc>
   </programme>
-  <programme start="20261218181359 +0000" stop="20261218185813 +0000" channel="redbull_motorsports">
-    <title lang="it">Erzbergrodeo Red Bull Hare Scramble</title>
-    <desc lang="it">The jewel in the crown of the Erzbergrodeo weekend's proceedings is Red Bull Hare Scramble, with 500 riders clawing their way out of the bottom of a quarry to try to conquer the Iron Mountain.</desc>
+  <programme start="20261219041443 +0000" stop="20261219043814 +0000" channel="redbull_adventure">
+    <title lang="it">Filming free solo on Les Drus in France</title>
+    <desc lang="it">Climbing icon Alex Honnold and alpinist extraordinaire Nic Hojac head to the Mont Blanc Massif, hoping to climb on Les Drus and some legendary faces in one of the European adventure hotspots.</desc>
   </programme>
-  <programme start="20261218185813 +0000" stop="20261218200140 +0000" channel="redbull_motorsports">
-    <title lang="it">Crandon</title>
-    <desc lang="it">I migliori piloti professionisti di ogni classe competono per la Coppa del Mondo off-road sul leggendario percorso breve di Crandon International Raceway nel Wisconsin, Stati Uniti.</desc>
+  <programme start="20261219043814 +0000" stop="20261219045915 +0000" channel="redbull_adventure">
+    <title lang="it">Fairy Flight </title>
+    <desc lang="it">Frenchman Valentin Delluc drops from the iconic hot air balloons of magical Cappadocia in Turkey for a speedflying adventure filled with action. </desc>
   </programme>
-  <programme start="20261218200140 +0000" stop="20261218201411 +0000" channel="redbull_motorsports">
-    <title lang="it">La vista dalla cima</title>
-    <desc lang="it">Tony Cairoli è il rider di maggior successo del campionato, ma il tempo non è dalla sua, visto che dovrà sfidare atleti con 10 anni in meno di lui. Riuscirà ancora a competere ai livelli top di sempre?</desc>
+  <programme start="20261219045915 +0000" stop="20261219051642 +0000" channel="redbull_adventure">
+    <title lang="it">One Day, 4061m &amp; 4478m</title>
+    <desc lang="it">In una sfida di alpinismo unica nel suo genere, l'ultrarunner Fernanda Maciel cerca di aggiudicarsi il record di scalata sul Gran Paradiso, seguito subito dopo dalla sua nemesi: il Cervino. Tutto in sole 24 ore.</desc>
   </programme>
   <programme start="20261218201411 +0000" stop="20261218202901 +0000" channel="redbull_motorsports">
     <title lang="it">Silk Way Rally</title>
@@ -5813,117 +5753,157 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Mint 400</title>
     <desc lang="it">La Great American Off-Road Race si svolge nel deserto fuori da Las Vegas, Nevada, negli Stati Uniti. L’evento è aperto a truck fuoristrada di tutti i tipi, ma ognuno deve completare tre giri di 200 km (125 miglia) il più velocemente possibile.</desc>
   </programme>
-  <programme start="20261218212805 +0000" stop="20261218222241 +0000" channel="redbull_motorsports">
+  <programme start="20261218212805 +0000" stop="20261218222240 +0000" channel="redbull_motorsports">
     <title lang="it">The Tactician: A Cody Webb Story</title>
     <desc lang="it">Cody Webb, America's greatest Hard Enduro athlete, has dedicated his life to mastering obstacles on two wheels that to any average person would be deemed implausible. How does he do it?</desc>
   </programme>
-  <programme start="20261218222241 +0000" stop="20261218224011 +0000" channel="redbull_motorsports">
+  <programme start="20261218222240 +0000" stop="20261218224010 +0000" channel="redbull_motorsports">
     <title lang="it">Rallye du Maroc</title>
     <desc lang="it">The five desert stages of the 2021 Rallye du Maroc gave us a full season’s worth of cross-country drama in cars and on bikes. Now the dust has settled, see who came out on top of a monumental tussle.</desc>
   </programme>
-  <programme start="20261218224011 +0000" stop="20261218230118 +0000" channel="redbull_motorsports">
+  <programme start="20261218224010 +0000" stop="20261218230118 +0000" channel="redbull_motorsports">
     <title lang="it">Motocross of Nations has arrived</title>
     <desc lang="it">Top American and European riders compete at Motocross of Nations. The sandy track of the Assen TT Circuit in the Netherlands gives the Europeans an advantage, but will it be enough for victory?</desc>
   </programme>
-  <programme start="20261218230118 +0000" stop="20261218231704 +0000" channel="redbull_motorsports">
+  <programme start="20261218230118 +0000" stop="20261218231703 +0000" channel="redbull_motorsports">
     <title lang="it">The next generation</title>
     <desc lang="it">Nine-time world champion Antonio Cairoli is one of the top MX riders of his generation, but several up-and-coming riders are poised to make it big. Can Tony win a 10th title before he's overtaken?</desc>
   </programme>
-  <programme start="20261218231704 +0000" stop="20261219000108 +0000" channel="redbull_motorsports">
+  <programme start="20261218231703 +0000" stop="20261219000108 +0000" channel="redbull_motorsports">
     <title lang="it">Red Bull Drift Masters</title>
     <desc lang="it">There was just a single stop in the Drift Masters 2020 season. Relive the full-throttle action as the drivers descended on Latvia to drift it out to be crowned the 'King of Riga'.</desc>
   </programme>
-  <programme start="20261219000108 +0000" stop="20261219001732 +0000" channel="redbull_motorsports">
+  <programme start="20261219000108 +0000" stop="20261219001731 +0000" channel="redbull_motorsports">
     <title lang="it">Taking on a brand new race</title>
     <desc lang="it">Manuel Lettenbichler and Paul Bolton make their way to Abetone, Italy, for the Abestone Hard Enduro race. This race is brand new for the riders, and the excitement is real!</desc>
   </programme>
-  <programme start="20261219001732 +0000" stop="20261219010932 +0000" channel="redbull_motorsports">
+  <programme start="20261219001731 +0000" stop="20261219010931 +0000" channel="redbull_motorsports">
     <title lang="it">Romaniacs</title>
     <desc lang="it">Entrando nella quarta giornata con un vantaggio di cinque minuti sul campione in carica Graham Jarvis, lo sfidante Jonny Walker spinge al massimo fin da subito. Spera di distruggere le speranze di Jarvis di conquistare una quinta vittoria in uno dei più difficili eventi di Hard Enduro del mondo.</desc>
   </programme>
-  <programme start="20261219010932 +0000" stop="20261219020136 +0000" channel="redbull_motorsports">
+  <programme start="20261219010931 +0000" stop="20261219020136 +0000" channel="redbull_motorsports">
     <title lang="it">Straight Rhythm</title>
     <desc lang="it">La pressione è alta quando 32 corridori d’élite si affrontano testa a testa sulla sezione ritmica lunga 800 metri di pista "srotolata": niente curve, niente giri, solo pista dritta irta di ostacoli. Su un percorso così breve, la vittoria è determinata da millimetri e secondi.</desc>
   </programme>
-  <programme start="20261218144915 +0000" stop="20261218145137 +0000" channel="redbull_action_reel">
-    <title lang="it">The Soul Flyers</title>
-    <desc lang="it">Above the Alps, the Soul Flyers, Fred Fugen and Vince Reffet, make history by BASE jumping from a mountain, catching a Pilatus plane in their wingsuits, then flying right through the aircraft's door!</desc>
+  <programme start="20261219020136 +0000" stop="20261219021228 +0000" channel="redbull_motorsports">
+    <title lang="it">Tony's driving force</title>
+    <desc lang="it">Tony Cairoli talks about the bond between Tony and his late father Benedetto, the driving force behind Tony's career. Tony passes on his wisdom to young rider Jorge Prado who recently joined the team.</desc>
   </programme>
-  <programme start="20261218145137 +0000" stop="20261218145404 +0000" channel="redbull_action_reel">
-    <title lang="it">Martin Söderström and Emil Johansson</title>
-    <desc lang="it">Pro MTB slopestyle legend Martin Söderström and FMB world champion Emil Johansson come together to ride one of their favourite destinations: Järvsö, Sweden.</desc>
+  <programme start="20261219021228 +0000" stop="20261219023450 +0000" channel="redbull_motorsports">
+    <title lang="it">Revving it up for HERO Challenge</title>
+    <desc lang="it">Manuel Lettenbichler and Paul Bolton are in Poland for HERO Challenge. Ahead of the event they check out the track, show us around the location and get impressions of two-stroke from other riders.</desc>
   </programme>
-  <programme start="20261218145404 +0000" stop="20261218145658 +0000" channel="redbull_action_reel">
-    <title lang="it">Emil Johansson in Nuova Zelanda</title>
-    <desc lang="it">Non soddisfatto di aver vinto al primo round il titolo di Slopestyle World Champs 2020 a Rotorua, la star svedese dello slopestyle, Emil Johansson, ha girato un edit in bike park con la troupe locale, Hunt Cinema.</desc>
+  <programme start="20261219023450 +0000" stop="20261219025257 +0000" channel="redbull_motorsports">
+    <title lang="it">The Motocross of Nations</title>
+    <desc lang="it">Jett and Hunter team up on the track representing Team Australia at the Motocross of Nations at Red Bud, where Jett makes his professional debut on the factory Honda CRF450.</desc>
   </programme>
-  <programme start="20261218145658 +0000" stop="20261218145857 +0000" channel="redbull_action_reel">
-    <title lang="it">GP Ice Race </title>
-    <desc lang="it">Guarda Max Verstappen in azione con il suo bolide F1, munito di speciali pneumatici chiodati Pirelli, su un tracciato ghiacciato unico nel suo genere. A fargli compagnia c'è la stella dell'ice speedway Franky Zorn.</desc>
+  <programme start="20261219025257 +0000" stop="20261219030522 +0000" channel="redbull_motorsports">
+    <title lang="it">Lasciare il segno</title>
+    <desc lang="it">Rene Hofer è il primo austriaco a rappresentare uno dei team di maggior successo dei MX World Champs.</desc>
   </programme>
-  <programme start="20261218145857 +0000" stop="20261218150203 +0000" channel="redbull_action_reel">
-    <title lang="it">Brandon Semenuk – Velocità della luce</title>
-    <desc lang="it">La troupe di Revel Co. si dirige verso la valle di Hakuba, in Giappone, insieme al regista Clay Porter, in una terra solitamente riservata a sciatori e snowboarder. Cosa ne pensa Brandon Semenuk dello sporco giapponese?</desc>
+  <programme start="20261219030522 +0000" stop="20261219032133 +0000" channel="redbull_motorsports">
+    <title lang="it">Wanting the win</title>
+    <desc lang="it">Toni Cairoli feels the pressure as he prepares to race in his home country. With Tim Gaiser's homeland right over the border in Slovenia he also wants the win at the Trentino race.</desc>
   </programme>
-  <programme start="20261218150203 +0000" stop="20261218150452 +0000" channel="redbull_action_reel">
-    <title lang="it">Cherry blossoms</title>
-    <desc lang="it">The blossom-laden, tree-lined streets of Taipei and Kaohsiung in Taiwan provided skateboarder Simon Stricker with an irresistible playground to shred.</desc>
+  <programme start="20261219032133 +0000" stop="20261219033225 +0000" channel="redbull_motorsports">
+    <title lang="it">The guy out front</title>
+    <desc lang="it">Jeffrey Herlings has passed Antonio Cairoli on the track this year, but is he prepared for the pressure of being the sport's public ambassador, which brings with it a new set of mental challenges?</desc>
   </programme>
-  <programme start="20261218150452 +0000" stop="20261218150743 +0000" channel="redbull_action_reel">
-    <title lang="it">Breaking in the elements</title>
-    <desc lang="it">It’s a battle of the elements as Red Bull BC One All Stars Menno, dancing in water, and Lil G, dancing while on fire, stage the most visually stunning dance-off.</desc>
+  <programme start="20261219033225 +0000" stop="20261219041629 +0000" channel="redbull_motorsports">
+    <title lang="it">Red Bull Hare Scramble</title>
+    <desc lang="it">The Erzbergrodeo Red Bull Hare Scramble is the toughest single-day Hard Enduro race in the world. Relive some of the most iconic moments from the history of the Iron Giant.</desc>
   </programme>
-  <programme start="20261218150743 +0000" stop="20261218151418 +0000" channel="redbull_action_reel">
-    <title lang="it">Skate highlights</title>
-    <desc lang="it">Watch skateboarding highlights from Ryan Sheckler, Margie Didal, Jamie Foy, Gustavo Ribeiro, Zion Wright, Torey Pudwill, Leticia Bufoni and Felipe Gustavo during Red Bull's Drop In Euro Tour in 2022.</desc>
+  <programme start="20261219041629 +0000" stop="20261219052404 +0000" channel="redbull_motorsports">
+    <title lang="it">Crandon World Cup</title>
+    <desc lang="it">More than 50,000 fans gather in Crandon, Wisconsin, to cheer for their favourite drivers as they race on the longest and the fastest short-course track for Crandon World Championship Off-Road Races.</desc>
   </programme>
-  <programme start="20261218151418 +0000" stop="20261218151624 +0000" channel="redbull_action_reel">
-    <title lang="it">Freerunning illusions</title>
-    <desc lang="it">Life as a freerunner means the whole world is your playground... or is it just one big illusion? Jason Paul and Pasha Petkuns play mind tricks as they defy gravity with their freerunning illusions.</desc>
+  <programme start="20261219052404 +0000" stop="20261219053428 +0000" channel="redbull_motorsports">
+    <title lang="it">In giro per il mondo</title>
+    <desc lang="it">Negli ultimi anni il mondo del motocross ha visto una crescita esponenziale dei campionati, passati dall'essere disputati quasi tutti in Europa a più di 20 gare distribuite tra 16 paesi in ogni angolo del globo. I costi in termini fisici ed economici sono immensi: ce ne parlano piloti e manager.</desc>
   </programme>
-  <programme start="20261218151624 +0000" stop="20261218152306 +0000" channel="redbull_action_reel">
-    <title lang="it">From sim to reality</title>
-    <desc lang="it">Max Verstappen gets sucked into his simulator and needs to clear different levels to get ready for the Belgium GP in Spa-Francorchamps.</desc>
+  <programme start="20261219053428 +0000" stop="20261219054918 +0000" channel="redbull_motorsports">
+    <title lang="it">Silk Way Rally</title>
+    <desc lang="it">Russian trucking giants KAMAZ debuted a new look machine at the Silk Way Rally as Red Bull KTM Factory Racing got back to winning ways. There was also a last-minute course correction to deal with.</desc>
   </programme>
-  <programme start="20261218152306 +0000" stop="20261218152530 +0000" channel="redbull_action_reel">
-    <title lang="it">Matt Jones</title>
-    <desc lang="it">Per diventare uno dei migliori rider di MTB slopestyle al mondo bisogna dedicarsi all'allenamento nelle giuste condizioni. Entra nella base segreta di Matt Jones per scoprire cosa serve per battere i migliori.</desc>
+  <programme start="20261218202300 +0000" stop="20261218202640 +0000" channel="redbull_action_reel">
+    <title lang="it">Last call for Mr Paul</title>
+    <desc lang="it">Molte persone corrono in aeroporto quando sono in ritardo per il loro volo. Il freerunner professionista Jason Paul lo fa in modo un po’ diverso e lungo il percorso vede parti dell’aeroporto che la maggior parte dei passeggeri non nota mai.</desc>
   </programme>
-  <programme start="20261218152530 +0000" stop="20261218152847 +0000" channel="redbull_action_reel">
-    <title lang="it">Keys to the track</title>
-    <desc lang="it">To Travis Pastrana, Alexander Rossi and Gregg Duffy, plunging winter temps just mean they won't be bothered as they let themselves into Indianapolis Motor Speedway for a day of high-octane fun.</desc>
+  <programme start="20261218202640 +0000" stop="20261218203137 +0000" channel="redbull_action_reel">
+    <title lang="it">First sessions = INSANE</title>
+    <desc lang="it">It's competition warm-up at Red Bull Imagination 2022 and the riders are already sending it to the moon. If this is practice, imagine what the competition holds.</desc>
   </programme>
-  <programme start="20261218152847 +0000" stop="20261218153212 +0000" channel="redbull_action_reel">
-    <title lang="it">Wakeskate reflection</title>
-    <desc lang="it">South African wakeskater Matti Buys invited one of the most influential pioneers of the sport, USA’s Brian Grubb, to South Africa to hit some of the most prominent spots around Durban.</desc>
+  <programme start="20261218203137 +0000" stop="20261218203427 +0000" channel="redbull_action_reel">
+    <title lang="it">Kolohe Andino</title>
+    <desc lang="it">Filmer Jacob Vanderwork brings us his best Kolohe Andino clips from their work together over the winter. Watch as Andino tears through the Hawaiian barrels.</desc>
   </programme>
-  <programme start="20261218153212 +0000" stop="20261218153732 +0000" channel="redbull_action_reel">
-    <title lang="it">Benny Milam’s snowmobile session with Levi LaVallee</title>
-    <desc lang="it">With some creativity Benny Milam and Levi LaVallee turn a field and a few bales of hay into the perfect setup for a one-of-a-kind tow-in snowboarding session in Minnesota, USA.</desc>
-  </programme>
-  <programme start="20261218153732 +0000" stop="20261218154100 +0000" channel="redbull_action_reel">
-    <title lang="it">Realm con Brandon Semenuk</title>
-    <desc lang="it">I contributi di Brandon Semenuk al mondo della mountain bike sono in continua evoluzione. Dai podi dei concorsi agli edit, le sue abilità e visioni su una bicicletta siedono in un regno tutto loro.</desc>
-  </programme>
-  <programme start="20261218154100 +0000" stop="20261218154507 +0000" channel="redbull_action_reel">
-    <title lang="it">Freerunner's guide to the Sydney Opera House</title>
-    <desc lang="it">Watch Dominic Di Tommaso freerun on the roof of the Sydney Opera House – all the way to tip of the sails. (Activities performed in a controlled environment under the supervision of professionals.)</desc>
-  </programme>
-  <programme start="20261218154507 +0000" stop="20261218154727 +0000" channel="redbull_action_reel">
-    <title lang="it">Dancing in the lights</title>
-    <desc lang="it">Welcome 2019 with a dance on the roofs of Mumbai, India. Combining outstanding dance skills with fireworks, the celebratory performance is beautiful and electrifying.</desc>
-  </programme>
-  <programme start="20261218154727 +0000" stop="20261218155110 +0000" channel="redbull_action_reel">
-    <title lang="it">Jack Robinson</title>
-    <desc lang="it">Filmer Kim Feast showcases Western Australia's most promising young surfer, Jack Robinson, in this high-action edit full of huge airs and even bigger barrels.</desc>
-  </programme>
-  <programme start="20261218155110 +0000" stop="20261218155518 +0000" channel="redbull_action_reel">
+  <programme start="20261218203427 +0000" stop="20261218203835 +0000" channel="redbull_action_reel">
     <title lang="it">Rhine Line</title>
     <desc lang="it">Prepare to witness not one, not two, but three world firsts. Freestyle motocross rider Luc Ackermann turns the Rhenus logistics stockyard in Duisburg, Germany into his personal FMX playground.</desc>
   </programme>
-  <programme start="20261218155518 +0000" stop="20261218160053 +0000" channel="redbull_action_reel">
-    <title lang="it">Duct Out</title>
-    <desc lang="it">Stuck in the notorious LA traffic, freeride motocrossers Tyler Bereman and Robbie Maddison escape the gridlock by parking their truck, hopping on their dirt bikes and ripping through the city.</desc>
+  <programme start="20261218203835 +0000" stop="20261218204010 +0000" channel="redbull_action_reel">
+    <title lang="it">Action from Fabio Wibmer's latest project</title>
+    <desc lang="it">Take a look at the action in Wibmer's Law as Fabio Wibmer takes situations that look dicey and turns them into outstanding tricks.</desc>
+  </programme>
+  <programme start="20261218204010 +0000" stop="20261218204516 +0000" channel="redbull_action_reel">
+    <title lang="it">Dropping in on Dubai</title>
+    <desc lang="it">Nonostante la paura dell’altezza, Kriss Kyle salta in sella alla sua bici BMX da un elicottero al tetto dell’hotel Burj Al Arab Jumeirah, a Dubai. Poi si aggira come se si trovasse in un bike park creato apposta per lui.</desc>
+  </programme>
+  <programme start="20261218204516 +0000" stop="20261218205408 +0000" channel="redbull_action_reel">
+    <title lang="it">Una monoposto di F1 vs l'Outback australiano</title>
+    <desc lang="it">Oracle Red Bull Racing ha mandato Daniel Ricciardo in Australia per conoscere il circuito di Albert Park. Il team può contare su alcuni dei migliori esperti di motorsport del Paese per affinare la strategia.</desc>
+  </programme>
+  <programme start="20261218205408 +0000" stop="20261218205917 +0000" channel="redbull_action_reel">
+    <title lang="it">Follow Fabio</title>
+    <desc lang="it">Follow trials bike ace Fabio Wibmer with a racing drone to capture him shredding some iconic German landmarks, like Cologne Cathedral, Hamburg’s Speicherstadt and the Government District in Berlin.</desc>
+  </programme>
+  <programme start="20261218205917 +0000" stop="20261218210127 +0000" channel="redbull_action_reel">
+    <title lang="it">Wake Crane</title>
+    <desc lang="it">Three top wakeboarders – Dominik Gührs, Felix Georgii and Dominik Hernler – rip around a custom wakeboard park built from a crane and a bunch of cargo containers in the port of Pula, Croatia.</desc>
+  </programme>
+  <programme start="20261218210127 +0000" stop="20261218210534 +0000" channel="redbull_action_reel">
+    <title lang="it">Freerunner's guide to the Sydney Opera House</title>
+    <desc lang="it">Watch Dominic Di Tommaso freerun on the roof of the Sydney Opera House – all the way to tip of the sails. (Activities performed in a controlled environment under the supervision of professionals.)</desc>
+  </programme>
+  <programme start="20261218210534 +0000" stop="20261218211032 +0000" channel="redbull_action_reel">
+    <title lang="it">Skating in Mayan lands</title>
+    <desc lang="it">Explore the skate terrain throughout the ancient Mayan lands of Guatemala, Mexico and tiny Belize with Jaakko Ojanen, Madars Apse, Zack Wallin and Angelo Caro.</desc>
+  </programme>
+  <programme start="20261218211032 +0000" stop="20261218211349 +0000" channel="redbull_action_reel">
+    <title lang="it">Keys to the track</title>
+    <desc lang="it">To Travis Pastrana, Alexander Rossi and Gregg Duffy, plunging winter temps just mean they won't be bothered as they let themselves into Indianapolis Motor Speedway for a day of high-octane fun.</desc>
+  </programme>
+  <programme start="20261218211349 +0000" stop="20261218212334 +0000" channel="redbull_action_reel">
+    <title lang="it">Jason Paul a caccia del telefono</title>
+    <desc lang="it">Nel suo nuovo video, il freerunner Jason Paul corre tra i tetti e le strade di Amburgo alla ricerca disperata del suo telefono, ma sempre con lo stile e la follia che lo contraddistinguono.</desc>
+  </programme>
+  <programme start="20261218212334 +0000" stop="20261218212835 +0000" channel="redbull_action_reel">
+    <title lang="it">Kriss Kyle swaps BMX for MTB</title>
+    <desc lang="it">The wild woods of Wales bear witness to the bike-handling maestro, Kriss Kyle. Watch as he transitions from BMX to all-around bike athlete in classic British winter weather.</desc>
+  </programme>
+  <programme start="20261218212835 +0000" stop="20261218213024 +0000" channel="redbull_action_reel">
+    <title lang="it">Brandon Semenuk – Raw 100, V6</title>
+    <desc lang="it">Brandon Semenuk porta l'azione in una miniera abbandonata a Merritt, British Columbia, per il suo sesto contributo alla nostra serie Raw 100.</desc>
+  </programme>
+  <programme start="20261218213024 +0000" stop="20261218213419 +0000" channel="redbull_action_reel">
+    <title lang="it">Project Istanbulls</title>
+    <desc lang="it">Pierre Gasly e Alex Albon hanno sfrecciato tra le strade di Istanbul, in Turchia, per celebrare il ritorno della F1 nel paese.</desc>
+  </programme>
+  <programme start="20261218213419 +0000" stop="20261218213740 +0000" channel="redbull_action_reel">
+    <title lang="it">Pedro Burns</title>
+    <desc lang="it">Pedro Burns affronta tre location cilene estremamente diverse tra loro. Prima fa shredding su una montagna rocciosa, poi si fionda in un'epica discesa urbana e infine si addentra nella foresta.</desc>
+  </programme>
+  <programme start="20261218213740 +0000" stop="20261218215505 +0000" channel="redbull_action_reel">
+    <title lang="it">Just the Tricks</title>
+    <desc lang="it">Per chi è alla ricerca di emozioni allo stato puro, questa esplosione concentrata di trick mostrata nel film è come buttar giù in un sol colpo un triplo espresso. È il modo perfetto per caricarsi a palla e lanciarsi in una giornata di shredding.</desc>
+  </programme>
+  <programme start="20261218215505 +0000" stop="20261218215627 +0000" channel="redbull_action_reel">
+    <title lang="it">Petra BASE jump</title>
+    <desc lang="it">Red Bull Air Force's Miles Daisher becomes the first BASE jumper to land in front of Petra's famous UNESCO World Heritage Site, The Treasury, clearing a 30m-wide valley and reaching speeds of 32kph.</desc>
+  </programme>
+  <programme start="20261218215627 +0000" stop="20261218215823 +0000" channel="redbull_action_reel">
+    <title lang="it">Il cubo infinito</title>
+    <desc lang="it">I Red Bull BC One All Stars mostrano le loro mosse in un cubo di specchi, che estendono visivamente lo spazio in tutte le direzioni e danno l’illusione che i loro movimenti siano infiniti.</desc>
   </programme>
   <programme start="20261218000500 +0000" stop="20261218004400 +0000" channel="20.it">
     <category lang="it">Serie TV</category>
@@ -32542,46 +32522,6 @@ Joe Bastianich e Paola Barale alla ricerca del fritto misto piemontese piu' Food
     <desc lang="it">Tasha parte per St. Navarre per trascorrere il Natale con il principe Alex. Lui le fa la proposta di matrimonio e i due iniziano subito a fare progetti. La principessa Miranda, contrariata dalla notizia, ordisce un piano per impedire le nozze.</desc>
     <title lang="it">Un principe per Natale: Nozze reali</title>
   </programme>
-  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
-  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Motor.Trend.it">
-    <title>No Data</title>
-    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
-    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
-  </programme>
   <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
@@ -32902,42 +32842,42 @@ Joe Bastianich e Paola Barale alla ricerca del fritto misto piemontese piu' Food
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="Real.Time.it">
+  <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="Real.Time.it">
+  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="Real.Time.it">
+  <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="Real.Time.it">
+  <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="Real.Time.it">
+  <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Real.Time.it">
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="Real.Time.it">
+  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
-  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Real.Time.it">
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="Motor.Trend.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
@@ -33258,6 +33198,46 @@ Joe Bastianich e Paola Barale alla ricerca del fritto misto piemontese piu' Food
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
   </programme>
   <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="Real.Time.it">
+    <title>No Data</title>
+    <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
+    <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="Real.Time.it">
     <title>No Data</title>
     <desc>No program data available for this channel. Source overview and current data: https://iptv-epg.org</desc>
     <icon src="https://iptv-epg.org/images/pk65exgZRia1zyr7s4YcyRO7F2TiMUhgiwLmULl7h5EH7iD92IFnB98qrplev4JIcSM_A6B0QEcW" />
