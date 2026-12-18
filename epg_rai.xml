@@ -69,10 +69,10 @@
   <programme start="20261218070800 +0200" stop="20261218080000 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
   </programme>
-  <programme start="20261218080000 +0200" stop="20261218082800 +0200" channel="Rai1.it">
+  <programme start="20261218080000 +0200" stop="20261218082700 +0200" channel="Rai1.it">
     <title lang="it">TG1</title>
   </programme>
-  <programme start="20261218082800 +0200" stop="20261218083500 +0200" channel="Rai1.it">
+  <programme start="20261218082700 +0200" stop="20261218083500 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
   </programme>
   <programme start="20261218083500 +0200" stop="20261218085500 +0200" channel="Rai1.it">
@@ -159,8 +159,8 @@
     <title lang="it">RaiNews24</title>
   </programme>
   <programme start="20261219065500 +0200" stop="20261219070000 +0200" channel="Rai1.it">
-    <title lang="it">Gli Imperdibili</title>
-    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
+    <title lang="it">Gli imperdibili</title>
+    <desc lang="it">RUBRICA - Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI.. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni  </desc>
   </programme>
   <programme start="20261219070000 +0200" stop="20261219070500 +0200" channel="Rai1.it">
     <title lang="it">TG 1</title>
@@ -175,14 +175,11 @@
     <title lang="it">Tg1 Dialogo</title>
     <desc lang="it">Racconti di integrazione sociale, di fratellanza, di solidarietà, attraverso percorsi religiosi e interculturali. A cura di Mario Prignano con il commento di padre Enzo Fortunato.</desc>
   </programme>
-  <programme start="20261219083500 +0200" stop="20261219085500 +0200" channel="Rai1.it">
+  <programme start="20261219083500 +0200" stop="20261219085400 +0200" channel="Rai1.it">
     <title lang="it">UnoMattina in famiglia per Telethon - Puntata del 19/12/2026</title>
     <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare. Conducono Monica Setta, Ingrid Muccitelli, Beppe Convertini.</desc>
   </programme>
-  <programme start="20261219085500 +0200" stop="20261219085500 +0200" channel="Rai1.it">
-    <title lang="it">Che tempo fa</title>
-  </programme>
-  <programme start="20261219085500 +0200" stop="20261219090000 +0200" channel="Rai1.it">
+  <programme start="20261219085400 +0200" stop="20261219090000 +0200" channel="Rai1.it">
     <title lang="it">UnoMattina in famiglia per Telethon - Puntata del 19/12/2026</title>
     <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare. Conducono Monica Setta, Ingrid Muccitelli, Beppe Convertini.</desc>
   </programme>
@@ -266,11 +263,11 @@
     <title lang="it">Ciao Maschio - Puntata del 12/12/2026</title>
     <desc lang="it">Nunzia De Girolamo intervista uomini dello spettacolo, della politica e dell'economia, analizzando con loro le tematiche sociali legate alla figura dell'uomo contemporaneo.</desc>
   </programme>
-  <programme start="20261220043500 +0200" stop="20261220051500 +0200" channel="Rai1.it">
+  <programme start="20261220043500 +0200" stop="20261220054500 +0200" channel="Rai1.it">
     <title lang="it">Techetechetè notte - Puntata del 19/12/2026</title>
     <desc lang="it">Le repliche delle passate edizioni.</desc>
   </programme>
-  <programme start="20261220051500 +0200" stop="20261220060000 +0200" channel="Rai1.it">
+  <programme start="20261220054500 +0200" stop="20261220060000 +0200" channel="Rai1.it">
     <title lang="it">A Sua immagine - Puntata del 19/12/2026</title>
     <desc lang="it">Un viaggio tra fede, tradizioni e devozioni con Lorena Bianchetti, commento al Vangelo di Fra Emanuele Gelmi. Al termine In Punta di Matita l'arte con Rodolfo Papa. Conduce Lorena Bianchetti.</desc>
   </programme>
@@ -358,8 +355,8 @@
     <desc lang="it">Una puntata di Affari Tuoi all'insegna della solidarietà e della partecipazione, con l'obiettivo di sostenere la Fondazione Telethon e la ricerca scientifica sulle malattie genetiche rare. Conduce Stefano De Martino.</desc>
   </programme>
   <programme start="20261220213000 +0200" stop="20261220233000 +0200" channel="Rai1.it">
-    <title lang="it">In (p)arte Mogol - Puntata del 20/12/2026</title>
-    <desc lang="it">Ci sono parole che sembrano cantare da sole. Giulio Rapetti Mogol le ha trovate, trasformandole in canzoni che hanno attraversato il tempo e accompagnato almeno quattro generazioni. Un viaggio nella memoria individuale e collettiva, un ritratto intimo e una riflessione sul potere generativo delle parole e sulla loro capacità di trasformare le emozioni in musica. Un programma di Alex Infascelli e Giovanni Mauriello. Regia di Alex Infascelli.</desc>
+    <title lang="it">In (p)arte Mogol</title>
+    <desc lang="it">Ci sono parole che sembrano cantare da sole. Giulio Rapetti Mogol le ha trovate, trasformandole in canzoni che hanno attraversato il tempo e accompagnato almeno quattro generazioni. Un viaggio nella memoria individuale e collettiva, un ritratto intimo e una riflessione sul potere generativo delle parole e sulla loro capacità di trasformare le emozioni in musica.</desc>
   </programme>
   <programme start="20261220233000 +0200" stop="20261220233500 +0200" channel="Rai1.it">
     <title lang="it">TG1 Sera</title>
@@ -423,8 +420,8 @@
     <desc lang="it">Luca Barbarossa ed Ema Stokholma aprono le porte di via Asiago a Roma ad importanti ospiti musicali della scena nazionale ed internazionale che si esibiscono dal vivo accompagnati dalla Social Band e dalla voce di Frances Alina Ascione.</desc>
   </programme>
   <programme start="20261218095500 +0200" stop="20261218095800 +0200" channel="Rai2.it">
-    <title lang="it">Gli Imperdibili</title>
-    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
+    <title lang="it">Gli imperdibili</title>
+    <desc lang="it">RUBRICA - Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni</desc>
   </programme>
   <programme start="20261218095800 +0200" stop="20261218100000 +0200" channel="Rai2.it">
     <title lang="it">Meteo 2</title>
@@ -493,8 +490,8 @@
     <desc lang="it">Arianna Ciampoli e Paolo Belli conducono la consueta maratona televisiva realizzata dalla Rai, in collaborazione con Fondazione Telethon, per raccogliere fondi in favore della ricerca scientifica sulle malattie genetiche rare.</desc>
   </programme>
   <programme start="20261218194500 +0200" stop="20261218203000 +0200" channel="Rai2.it">
-    <title lang="it">Blue Bloods Il giustiziere</title>
-    <desc lang="it">Sonny, vecchia conoscenza di Danny e capo di una gang, organizza un pestaggio e mette Danny in difficoltà. Un poliziotto fuori servizio pone al sindaco domande importune.... - 13^ stagione Con Tom Selleck, Bridget Moynahan, Donnie Wahlberg -  PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO</desc>
+    <title lang="it">Blue Bloods S13E8 - Il giustiziere</title>
+    <desc lang="it">Sonny, vecchia conoscenza di Danny e capo di una gang, organizza un pestaggio e mette Danny in difficoltà. Un poliziotto fuori servizio pone al sindaco domande importune ed il sindaco chiede a Frank di licenziarlo.</desc>
   </programme>
   <programme start="20261218203000 +0200" stop="20261218210000 +0200" channel="Rai2.it">
     <title lang="it">TG2 20.30</title>
@@ -519,9 +516,13 @@
     <title lang="it">Passaggi del 18/12/2026</title>
     <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere.</desc>
   </programme>
-  <programme start="20261219003500 +0200" stop="20261219012000 +0200" channel="Rai2.it">
-    <title lang="it">Controtempo (Mai)</title>
-    <desc lang="it">INTRATTENIMENTO - Esiste un'età giusta per inseguire i propri sogni? Alcune storie dimostrano che l'età anagrafica non deve essere un limite o un criterio per scegliere di cambiare lavoro o affrontare un rischio.... - Conduce Massimiliano Ossini Delegata Rai Federica De Cesare Un programma realizzato in collaborazione con Brandstories Srl</desc>
+  <programme start="20261219003500 +0200" stop="20261219005000 +0200" channel="Rai2.it">
+    <title lang="it">Controtempo (mai) - ep4 - Manfredi Roesler Franz</title>
+    <desc lang="it">Immaginate di avere 30 anni, una carriera avviata e una vita che molti vorrebbero. Mollereste tutto per la libertà? A questa domanda e tante altre risponde Manfredi Roesler Franz, raccontando a Massimiliano Ossini la sua scelta di svincolarsi da schemi e stereotipi, per rimettere tutto in discussione a bordo del suo van.   </desc>
+  </programme>
+  <programme start="20261219005000 +0200" stop="20261219012000 +0200" channel="Rai2.it">
+    <title lang="it">Controtempo (mai) - ep5 - Amalia Ercoli-Finzi</title>
+    <desc lang="it">C'è chi dice che, nella vita, bisogna imparare a stare con i piedi per terra, ma Amalia Ercoli-Finzi ha scelto di dedicare la sua alle stelle, e continuare a farlo anche oggi, a 89 anni. Perché non c'è un'età per la curiosità. In questo episodio speciale, presso il Cinema Colosseo di Milano, "Contotempo (mai)" ospita la prima laureata in ingegneria aeronautica d'Italia, in dialogo con Massimiliano Ossini.</desc>
   </programme>
   <programme start="20261219012000 +0200" stop="20261219024300 +0200" channel="Rai2.it">
     <title lang="it">Tutte le mie notti</title>
@@ -531,28 +532,28 @@
     <title lang="it">Meteo 2</title>
   </programme>
   <programme start="20261219025000 +0200" stop="20261219031000 +0200" channel="Rai2.it">
-    <title lang="it">SKAM Italia Basta</title>
-    <desc lang="it">TELEFILM - Arriva la serata che Eleonora, Eva, Silvia, Sana e Federica aspettano da tempo. Devono brindare a un evento molto importante e la loro emozione è alle stelle. In un attimo però la situazione degenera a causa di un ter - ribile imprevisto... - 3^ stagione Con Ludovica Martino, Federico Cesari, Benedetta Gargari, Beatrice Bruschi -  PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO</desc>
+    <title lang="it">Skam Italia S3E6 - Basta</title>
+    <desc lang="it">Arriva la serata che Eleonora, Eva, Silvia, Sana e Federica aspettano da tempo. Devono brindare a un evento molto importante e la loro emozione è alle stelle. In un attimo però la situazione degenera a causa di un terribile imprevisto.</desc>
   </programme>
   <programme start="20261219031000 +0200" stop="20261219032500 +0200" channel="Rai2.it">
-    <title lang="it">SKAM Italia Fratelli</title>
-    <desc lang="it">TELEFILM - In seguito a quello che è successo durante la festa di Pasqua tra i ragazzi, Eleonora è confusa e si confida con Sana: l'amica la esorta a comprendere le ragioni di Edoardo e a parlare al più presto con Silvia. È a - rrivato il momento della verità? - 3^ stagione Con Ludovica Martino, Federico Cesari, Benedetta Gargari, Beatrice Bruschi -  PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO</desc>
+    <title lang="it">Skam Italia S3E7 - Fratelli</title>
+    <desc lang="it">In seguito a quello che è successo durante la festa di Pasqua tra i ragazzi, Eleonora è confusa e si confida con Sana: l'amica la esorta a comprendere le ragioni di Edoardo e a parlare al più presto con Silvia. È arrivato il momento della verità?</desc>
   </programme>
   <programme start="20261219032500 +0200" stop="20261219034000 +0200" channel="Rai2.it">
-    <title lang="it">SKAM Italia Ops</title>
-    <desc lang="it">TELEFILM - Eleonora non ricorda cosa sia accaduto con Andrea la sera precedente. Mentre è in attesa di un chiarimento con il ragazzo, Edoardo vuole riavvicinarsi a lei.... - 3^ stagione Con Ludovica Martino, Federico Cesari, Benedetta Gargari, Beatrice Bruschi -  PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO</desc>
+    <title lang="it">Skam Italia S3E8 - Ops</title>
+    <desc lang="it">Eleonora non ricorda cosa sia accaduto con Andrea la sera precedente. Mentre è in attesa di un chiarimento con il ragazzo, Edoardo vuole riavvicinarsi a lei.</desc>
   </programme>
   <programme start="20261219034000 +0200" stop="20261219040000 +0200" channel="Rai2.it">
-    <title lang="it">SKAM Italia Febbre</title>
-    <desc lang="it">TELEFILM - Sconvolta dopo aver ricevuto la foto da Andrea, Eleonora si chiude in casa, isolandosi da tutti. Edoardo prova a starle vicino, dimostrandole di essere realmente innamorato, inconsapevole che la ragazza teme di esser - e stata violentata... - 3^ stagione Con Ludovica Martino, Federico Cesari, Benedetta Gargari, Beatrice Bruschi -  PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO</desc>
+    <title lang="it">Skam Italia S3E9 - Febbre</title>
+    <desc lang="it">Sconvolta dopo aver ricevuto la foto da Andrea, Eleonora si chiude in casa, isolandosi da tutti. Edoardo prova a starle vicino, dimostrandole di essere realmente innamorato, inconsapevole che la ragazza teme di essere stata violentata.</desc>
   </programme>
   <programme start="20261219040000 +0200" stop="20261219041500 +0200" channel="Rai2.it">
-    <title lang="it">Zio Gianni Superpanda</title>
-    <desc lang="it">SIT COM - Perso il lavoro e cacciato di casa dalla moglie, Gianni Coletti, a cinquant'anni, si ritrova a dover reinventare la sua vita. Va a vivere in un piccolo appartamento, ma lo deve condividere con tre ragazzi ventenni. - .. - Da un'idea di The Pills Con Paolo Calabresi, Luca Di Capua, Cristel Checca, Francesco Russo Regia di Sydney Sibilia e Daniele Grassetti Prodotta da Andrea Paris e Matteo Rovere per IFF</desc>
+    <title lang="it">Zio Gianni S1E25 - Super Panda</title>
+    <desc lang="it">Zio Gianni è in crisi perché con il suo attuale lavoro non guadagna a sufficienza, così decide di vestire nuovamente i panni di "Super Panda", il suo costume da animatore per bambini. Ma la festa a cui è stato assegnato gli riserva una bizzarra sorpresa...</desc>
   </programme>
   <programme start="20261219041500 +0200" stop="20261219042000 +0200" channel="Rai2.it">
-    <title lang="it">Impazienti - Pazienti in fuga - Viaggio </title>
-    <desc lang="it">Impazienti - Pazienti in fuga - Viaggio studio - Mi raccomando fermi - Cartella clinica - SIT COM - Una manovra imprevista e crash... un incidente! Nessuna ferita, per fortuna, ma ha inizio di un'intermina - bile controversia tra due automobilisti coll'unico obiettivo d'incassare un risarcimento... - Da un'idea di Massimiliano Tortora Con Enrico Bertolino e Max Tortora Regia di Celeste Laudisio</desc>
+    <title lang="it">Impazienti - S1E9 - Pazienti in fuga - Viaggio studio - Mi raccomando fermi - Cartella clinica</title>
+    <desc lang="it">Il temibile spaventa-pazienti colpisce ancora.</desc>
   </programme>
   <programme start="20261219042000 +0200" stop="20261219043500 +0200" channel="Rai2.it">
     <title lang="it">Piloti</title>
@@ -634,7 +635,7 @@
   </programme>
   <programme start="20261219175000 +0200" stop="20261219175300 +0200" channel="Rai2.it">
     <title lang="it">Gli imperdibili</title>
-    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni</desc>
+    <desc lang="it">RUBRICA - Backstage, anteprime, eventi e curiosità dentro lo schermo. E' il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet RAI. - Regia di Valerio Fagioli Responsabile programma Clelia Fasano Autrici Cinzia De Ponti, Rita Iocchi, Gabriella Belloni</desc>
   </programme>
   <programme start="20261219175300 +0200" stop="20261219175500 +0200" channel="Rai2.it">
     <title lang="it">Meteo 2</title>
@@ -651,8 +652,8 @@
     <desc lang="it">Monica Setta e Marco Carrara conducono la consueta maratona televisiva realizzata dalla Rai, in collaborazione con Fondazione Telethon, per raccogliere fondi in favore della ricerca scientifica sulle malattie genetiche rare.</desc>
   </programme>
   <programme start="20261219194500 +0200" stop="20261219203000 +0200" channel="Rai2.it">
-    <title lang="it">Blue Bloods Niente è sacro</title>
-    <desc lang="it">La lapide della tomba di Joe Reagan viene vandalizzata, Joe Hill vorrebbe indagare, ma Frank gli ordina di non farlo. Danny interviene per aiutare un suo ex partner.... - 13^ stagione Con Tom Selleck, Bridget Moynahan, Donnie Wahlberg </desc>
+    <title lang="it">Blue Bloods S13E9 - Niente è sacro</title>
+    <desc lang="it">La lapide della tomba di Joe Reagan viene vandalizzata, Joe Hill vorrebbe indagare, ma Frank gli ordina di non farlo. Danny interviene per aiutare un suo ex partner.</desc>
   </programme>
   <programme start="20261219203000 +0200" stop="20261219210000 +0200" channel="Rai2.it">
     <title lang="it">TG2 20.30</title>
@@ -785,6 +786,10 @@
     <title lang="it">Domenica Sportiva Pomeriggio del 20/12/2026</title>
     <desc lang="it">Il racconto dell'attualità del calcio e degli altri sport attraverso immagini, dati, interviste e opinioni. In studio e in collegamento, i protagonisti raccontano i loro successi sportivi e personali.</desc>
   </programme>
+  <programme start="20261220180000 +0200" stop="20261220180500 +0200" channel="Rai2.it">
+    <title lang="it">Rai Parlamento Telegiornale</title>
+    <desc lang="it">Direttrice Francesca De Martino</desc>
+  </programme>
   <programme start="20261220180500 +0200" stop="20261220185500 +0200" channel="Rai2.it">
     <title lang="it">TG2 Dossier</title>
     <desc lang="it">Approfondimento del Tg2. Direttore Antonio Preziosi Vicedirettore Elisabetta Migliorelli A cura di Francesco Vitale  </desc>
@@ -904,15 +909,11 @@
     <title lang="it">Telethon - Puntata del 18/12/2026</title>
     <desc lang="it">Arianna Ciampoli, Marco Carrara e Paolo Belli conducono la consueta maratona televisiva realizzata dalla Rai in collaborazione con Fondazione Telethon per raccogliere fondi in favore della ricerca scientifica sulle malattie genetiche rare.</desc>
   </programme>
-  <programme start="20261218170000 +0200" stop="20261218172000 +0200" channel="Rai3.it">
+  <programme start="20261218170000 +0200" stop="20261218173500 +0200" channel="Rai3.it">
     <title lang="it">Geo - Gusto Italiano - 18/12/2026</title>
     <desc lang="it">Introdotti da Sveva Sagramola, i documentari di Marita Langella per la rubrica "Gusto Italiano" sono dedicati alla nostra cultura agroalimentare e realizzati con il ministero dell'Agricoltura, della Sovranità alimentare e delle Foreste.</desc>
   </programme>
-  <programme start="20261218172000 +0200" stop="20261218173000 +0200" channel="Rai3.it">
-    <title lang="it">Aspettando Geo</title>
-    <desc lang="it">DOCUMENTARIO - GEO, il programma pomeridiano di Rai Cultura sulla natura, l'ambiente e le culture del mondo, di totale produzione interna, condotto dagli studi di Via Teulada in Roma da Sveva Sagramola ed Emanuele Biggi, in onda tu - tti i giorni in diretta, dal lunedì al venerdì, dalle 16 alle 19.00 su Rai3. - Sveva Sagramola ed Emanuele Biggi Un programma di Marco Castellazzi, Rosario Cutolo, Luigi Felicetti, Chiara Romano, Sveva Sagramola Produttore esecutivo: Sara Mellone Capo progetto: Fausta Vannutelli Coordinamento editoriale: Caterina Manganella  Regia: Michelangelo Pepe</desc>
-  </programme>
-  <programme start="20261218173000 +0200" stop="20261218190000 +0200" channel="Rai3.it">
+  <programme start="20261218173500 +0200" stop="20261218190000 +0200" channel="Rai3.it">
     <title lang="it">Geo - Puntata del 18/12/2026</title>
     <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo".</desc>
   </programme>
@@ -1057,22 +1058,22 @@
     <title lang="it">L'Elefante - Puntata del 19/12/2026</title>
     <desc lang="it">Peter Gomez racconta l'attualità italiana e internazionale attraverso interviste e confronto in studio. Politica, cultura, spettacolo, società e costume si intrecciano in un racconto che mette in relazione fatti e punti di vista.</desc>
   </programme>
-  <programme start="20261219213000 +0200" stop="20261219235500 +0200" channel="Rai3.it">
+  <programme start="20261219213000 +0200" stop="20261220000000 +0200" channel="Rai3.it">
     <title lang="it">Mappe corsare - Babbo Natale. La storia vera 19/12/2026</title>
     <desc lang="it">Chi è Babbo Natale? Pochi sanno che dietro la figura entrata nell'immaginario collettivo si cela in realtà una figura della storia sacra: San Nicola. Duilio Giammaria ripercorre un viaggio indietro nel tempo, e sulle rotte del Mediterraneo, per raccontare le origini di un mito che sfuma nella leggenda ma si trasforma in icona globale. Da una piccola città dell'Asia minore dove un vescovo di nome Nicola aiuta i poveri e i bambini lasciando oro davanti alle porte, arriveremo a Bari dove nel 1087 approdano miracolosamente le reliquie di quest'uomo divenuto Santo. Ma il culto di San Nicola non si ferma in Puglia e finisce per diventare da subito un affare internazionale. In Russia è ancora oggi uno dei Santi più venerati, simbolo della spiritualità e dell'ortodossia di una chiesa di Stato. Negli Stati Uniti, dove approda con i coloni olandesi, San Nicola è destinato, invece, a trasformarsi in un brand globale, Santa Claus, ritornando in Italia insieme alle truppe americane e diventando Babbo Natale per i bambini italiani. Un destino, questo, condiviso con altre storie che si nascondono dietro la nostra festività più popolare e che scopriremo in un affascinante viaggio tra misticismo, rituali e paesi, che ci farà conoscere il Natale da una prospettiva insolita: quella della storia.</desc>
   </programme>
-  <programme start="20261219235500 +0200" stop="20261220002000 +0200" channel="Rai3.it">
+  <programme start="20261220000000 +0200" stop="20261220002500 +0200" channel="Rai3.it">
     <title lang="it">TG3 Mondo</title>
     <desc lang="it">A cura di Stefano Pizzetti</desc>
   </programme>
-  <programme start="20261220002000 +0200" stop="20261220002500 +0200" channel="Rai3.it">
+  <programme start="20261220002500 +0200" stop="20261220003000 +0200" channel="Rai3.it">
     <title lang="it">TG3 Agenda del Mondo</title>
     <desc lang="it">A cura di Stefano Pizzetti</desc>
   </programme>
-  <programme start="20261220002500 +0200" stop="20261220003000 +0200" channel="Rai3.it">
+  <programme start="20261220003000 +0200" stop="20261220003500 +0200" channel="Rai3.it">
     <title lang="it">Meteo 3</title>
   </programme>
-  <programme start="20261220003000 +0200" stop="20261220020500 +0200" channel="Rai3.it">
+  <programme start="20261220003500 +0200" stop="20261220020500 +0200" channel="Rai3.it">
     <title lang="it">Le leonesse</title>
     <desc lang="it">Samir, arrivato in Italia da bambino dopo un viaggio segnato da difficoltà e speranza, è riuscito a costruirsi una nuova vita. Quando un violento incontro con una figura del suo passato lo riduce in fin di vita, riaffiorano ricordi e ferite mai dimenticate in una storia di integrazione, affetti e riscatto.</desc>
   </programme>
@@ -1098,7 +1099,7 @@
   </programme>
   <programme start="20261220070000 +0200" stop="20261220073000 +0200" channel="Rai3.it">
     <title lang="it">Protestantesimo - Voci cristiane in Palestina - 20/12/2026</title>
-    <desc lang="it">Cosa significa oggi essere cristiani in Terra Santa? In un luogo che per milioni di credenti rappresenta il cuore della propria storia spirituale, comunità, pastori e teologi si confrontano con la violenza, il dolore delle vittime e le domande aperte su giustizia, responsabilità e futuro. Conduce Federica Tourn.</desc>
+    <desc lang="it">Cosa significa oggi essere cristiani in Terra Santa? In un luogo che per milioni di credenti rappresenta il cuore della propria storia spirituale, comunità, pastori e teologi si confrontano con la violenza, il dolore delle vittime e le domande aperte su giustizia, responsabilità e futuro. Dal massacro di Hamas del 7 ottobre 2023 alla devastazione di Gaza, fino alle crescenti tensioni e violenze in Cisgiordania, il conflitto continua a interrogare le coscienze e a mettere alla prova ogni prospettiva di pace. Quale significato assumono le voci che continuano a credere nel dialogo e nella riconciliazione? E come leggere la tragedia che vivono le comunità cristiane palestinesi, anche alla luce dei recenti attacchi subiti? Conduce Federica Tourn.</desc>
   </programme>
   <programme start="20261220073000 +0200" stop="20261220080000 +0200" channel="Rai3.it">
     <title lang="it">Sulla Via di Damasco - Puntata del 20/12/2026</title>
@@ -1376,15 +1377,15 @@
     <title lang="it">Delitti in Paradiso S7E2 Posta in gioco</title>
     <desc lang="it">Nuove indagini e un nuovo Capo della Polizia nella meravigliosa isola caraibica di Saint Marie. Un suicidio molto poco convincente è il primo caso che Jack Mooney affronta da solo come Ispettore Capo.</desc>
   </programme>
-  <programme start="20261219174600 +0200" stop="20261219184900 +0200" channel="Rai4.it">
+  <programme start="20261219174600 +0200" stop="20261219184800 +0200" channel="Rai4.it">
     <title lang="it">Delitti in Paradiso S7E3 Scritto nell'omicidio</title>
     <desc lang="it">Nuove indagini e un nuovo Capo della Polizia nella meravigliosa isola caraibica di Saint Marie. Il famoso scrittore Frank O'Toole viene trovato accoltellato nell'Oceano, e Jack conduce le indagini.</desc>
   </programme>
-  <programme start="20261219184900 +0200" stop="20261219194600 +0200" channel="Rai4.it">
+  <programme start="20261219184800 +0200" stop="20261219194500 +0200" channel="Rai4.it">
     <title lang="it">Delitti in Paradiso S7E4 Il Guaritore</title>
     <desc lang="it">La squadra è alle prese con un finto guaritore, tornato sull'isola dopo diversi anni. Purtroppo il suo ritorno coincide con la morte di una donna durante un rituale.</desc>
   </programme>
-  <programme start="20261219194600 +0200" stop="20261219203400 +0200" channel="Rai4.it">
+  <programme start="20261219194500 +0200" stop="20261219203400 +0200" channel="Rai4.it">
     <title lang="it">Hawaii Five-0 S8E16 - Caccia al tesoro</title>
     <desc lang="it">La Five-0 indaga sulla scomparsa del preside Waller alla Lawrence Academy. Il cadavere viene ritrovato in una lastra di cemento nel cantiere dove si sta costruendo la nuova palestra della scuola... </desc>
   </programme>
@@ -1428,23 +1429,23 @@
     <title lang="it">C.S.I.: Vegas S1E7 - Puro sangue</title>
     <desc lang="it">Il sangue di un cavallo che vaga per Las Vegas conduce i C.S.I. ad una vittima: Emery Hollis, fondatore di un ranch utilizzato come struttura di recupero. Sul fronte del caso Hodges, la situazione peggiora.</desc>
   </programme>
-  <programme start="20261220080700 +0200" stop="20261220085000 +0200" channel="Rai4.it">
+  <programme start="20261220080700 +0200" stop="20261220084900 +0200" channel="Rai4.it">
     <title lang="it">C.S.I.: Vegas S1E8 - Giù per i tubi</title>
     <desc lang="it">La C.S.I. recupera i resti di due corpi dissolti da sostanze chimiche. Grissom e Sara cercano d'incastrare Anson Wix servendosi di Janice Woo, la loro nuova testimone.</desc>
   </programme>
-  <programme start="20261220085000 +0200" stop="20261220093300 +0200" channel="Rai4.it">
+  <programme start="20261220084900 +0200" stop="20261220093200 +0200" channel="Rai4.it">
     <title lang="it">C.S.I.: Vegas S1E9 - Freak Show</title>
     <desc lang="it">In un cantiere vengono ritrovati due cadaveri carbonizzati. Sono i Tanner, una singolare coppia che, per lavoro, si era fatta installare particolari impianti chirurgici.</desc>
   </programme>
-  <programme start="20261220093300 +0200" stop="20261220101200 +0200" channel="Rai4.it">
+  <programme start="20261220093200 +0200" stop="20261220101100 +0200" channel="Rai4.it">
     <title lang="it">C.S.I.: Vegas S1E10 - Il caso è chiuso</title>
     <desc lang="it">Indagando sulla morte di Guillermo, la squadra scopre due importanti fatti che collegano Wix all'omicidio ed alla scomparsa di Hodges. </desc>
   </programme>
-  <programme start="20261220101200 +0200" stop="20261220105500 +0200" channel="Rai4.it">
+  <programme start="20261220101100 +0200" stop="20261220105400 +0200" channel="Rai4.it">
     <title lang="it">Hudson &amp; Rex - S6E4 - L'ora del cane</title>
     <desc lang="it">Charlie si reca alla sua compagnia assicurativa per consegnare dei documenti. Mentre si trova lì un uomo armato fa irruzione negli uffici e chiude Rex in una stanza. Quindi blocca tutte le uscite, stacca le linee telefoniche, usa un disturbatore di segnale per i cellulari e alla fine si mette alla ricerca dei dipendenti minacciando di fare una strage. </desc>
   </programme>
-  <programme start="20261220105500 +0200" stop="20261220113800 +0200" channel="Rai4.it">
+  <programme start="20261220105400 +0200" stop="20261220113800 +0200" channel="Rai4.it">
     <title lang="it">Hudson &amp; Rex - S6E5 - Eroe di notte</title>
     <desc lang="it">Un avvocato viene rapinato e ucciso in un parco. Charlie cattura il rapinatore, il quale dichiara però di non aver ucciso la vittima. Dice che è stato un uomo mascherato, un supereroe. La squadra risale al personaggio di una vecchia serie, Night Keeper, il cui interprete è un attore ormai a riposo e malato. Le prove portano a lui, ma Charlie pensa che il vero colpevole sia un altro.. </desc>
   </programme>
@@ -1452,53 +1453,53 @@
     <title lang="it">Hudson &amp; Rex - S6E6 - Fuori gli artigli</title>
     <desc lang="it">Un uomo viene aggredito fuori casa sua e il suo corpo viene ritrovato sulla spiaggia. Quando si viene a sapere che si tratta di un milionario si pensa subito a un movente economico. Durante la lettura del testamento si scopre che l'uomo ha convertito il denaro in oro e lo ha nascosto. Ha lasciato ai suoi amici i suoi tre cani, dichiarando che se li ameranno, li condurranno alla ricchezza.</desc>
   </programme>
-  <programme start="20261220122200 +0200" stop="20261220130800 +0200" channel="Rai4.it">
+  <programme start="20261220122200 +0200" stop="20261220130700 +0200" channel="Rai4.it">
     <title lang="it">Hudson &amp; Rex - S6E7 - Ballerino, traditore, guida, spia</title>
     <desc lang="it">Un uomo ha un collasso per strada e muore. Il tossicologico non dà risultati, ma quando Sarah viene a sapere che è russo, pensa a una sostanza chimica molto rara e invisibile ai test: il novichok. Questo sposta le indagini verso lo spionaggio internazionale. Si scopre così che la vittima, un ballerino, lavorava per i russi, ma forniva informazioni anche ai Servizi segreti canadesi.</desc>
   </programme>
-  <programme start="20261220130800 +0200" stop="20261220135500 +0200" channel="Rai4.it">
+  <programme start="20261220130700 +0200" stop="20261220135500 +0200" channel="Rai4.it">
     <title lang="it">Hudson &amp; Rex - S6E8 - Nei guai fino al collo</title>
     <desc lang="it">David, un uomo arrestato da Charlie, viene ucciso in prigione durante una rissa. Charlie si sente in colpa e decide di infiltrarsi in prigione sotto copertura. Donovan lo segue in qualità di agente della polizia cinofila con Rex.</desc>
   </programme>
-  <programme start="20261220135500 +0200" stop="20261220154100 +0200" channel="Rai4.it">
+  <programme start="20261220135500 +0200" stop="20261220154200 +0200" channel="Rai4.it">
     <title lang="it">Assassinio a Venezia</title>
     <desc lang="it">Ritiratosi a Venezia, Hercule Poirot viene invitato dall'amica Ariadne Oliver a una seduta spiritica nel palazzo della cantante Rowena Drake. Ma la notte di Halloween si trasforma in un incubo quando avviene un omicidio. Basato su "Poirot e la strage degli innocenti". Disponibile anche in lingua originale.</desc>
   </programme>
-  <programme start="20261220154100 +0200" stop="20261220164000 +0200" channel="Rai4.it">
+  <programme start="20261220154200 +0200" stop="20261220164100 +0200" channel="Rai4.it">
     <title lang="it">Delitti in Paradiso S7E5 Omicidio nel giorno dei morti</title>
     <desc lang="it">La celebrazione del Giorno dei Morti sull'isola di Saint Marie prende un significato letterale quando Daisy Anderson, organizzatrice di un'asta benefica, viene trovata uccisa.</desc>
   </programme>
-  <programme start="20261220164000 +0200" stop="20261220174400 +0200" channel="Rai4.it">
+  <programme start="20261220164100 +0200" stop="20261220174400 +0200" channel="Rai4.it">
     <title lang="it">Delitti in Paradiso S7E6  Omicidio premeditato</title>
     <desc lang="it">Il capo spirituale di una setta viene strangolato in un esclusivo resort. L'indagine porta alla luce un unico possibile colpevole tra gli ospiti: ma è veramente così?</desc>
   </programme>
-  <programme start="20261220174400 +0200" stop="20261220184600 +0200" channel="Rai4.it">
+  <programme start="20261220174400 +0200" stop="20261220184700 +0200" channel="Rai4.it">
     <title lang="it">Delitti in Paradiso S7E7  Oscuri ricordi</title>
     <desc lang="it">Il proprietario di un bar, e piccolo delinquente, Eugene Jones, viene trovato morto. Una vecchia conoscenza di JP gli confessa di averlo ucciso durante una rissa. Ma Jack non è convinto.</desc>
   </programme>
-  <programme start="20261220184600 +0200" stop="20261220194300 +0200" channel="Rai4.it">
+  <programme start="20261220184700 +0200" stop="20261220194400 +0200" channel="Rai4.it">
     <title lang="it">Delitti in Paradiso S7E8  Sinfonia mortale</title>
     <desc lang="it">Il chitarrista di una band reggae pronta ad esibirsi sull'isola viene trovato morto in una stanza chiusa dall'interno. Jack e i suoi scoprono che la morte è collegata a un vecchio caso mai risolto.</desc>
   </programme>
-  <programme start="20261220194300 +0200" stop="20261220203100 +0200" channel="Rai4.it">
+  <programme start="20261220194400 +0200" stop="20261220203200 +0200" channel="Rai4.it">
     <title lang="it">Private Eyes: West Coast S1E7 - Episodio 7 Blood, Sweat and Cheers</title>
     <desc lang="it">Internet ha accusato una celebre cheerleader di aver ucciso il suo amato allenatore; il padre della ragazza ingaggia quindi Shade e Angie per scagionarla.</desc>
   </programme>
-  <programme start="20261220203100 +0200" stop="20261220211900 +0200" channel="Rai4.it">
+  <programme start="20261220203200 +0200" stop="20261220211900 +0200" channel="Rai4.it">
     <title lang="it">Private Eyes: West Coast S1E8 - Episodio 8 Fright League</title>
     <desc lang="it">L'audizione di Will per il reboot di un reality show sul paranormale viene compromessa da un agghiacciante incidente sul set; il susseguirsi di strani episodi ha alimentato voci su una possibile presenza soprannaturale.</desc>
   </programme>
-  <programme start="20261220211900 +0200" stop="20261220230200 +0200" channel="Rai4.it">
+  <programme start="20261220211900 +0200" stop="20261220230300 +0200" channel="Rai4.it">
     <title lang="it">Project Almanac - Benvenuti a ieri</title>
     <desc lang="it">Un gruppo di amici scopre come costruire una macchina del tempo e inizia a viaggiare nel passato per migliorare le proprie vite. Tuttavia, ogni piccola modifica scatena conseguenze catastrofiche su scala globale. Per rimediare ai propri errori, i ragazzi dovranno affrontare una corsa contro il tempo e il destino.</desc>
   </programme>
-  <programme start="20261220230200 +0200" stop="20261220234300 +0200" channel="Rai4.it">
+  <programme start="20261220230300 +0200" stop="20261220234500 +0200" channel="Rai4.it">
     <title lang="it">Von Fock S1E1 - Episodio 1</title>
-    <desc lang="it">Prima Visione Assoluta. Nell'Estonia dell'Ottocento, Paul von Fock eredita una prestigiosa tenuta e diventa giudice locale. Quando un noto truffatore viene ucciso, si ritrova a indagare tra intrighi nobiliari, con l'aiuto dell'affascinante Maria.</desc>
+    <desc lang="it">Al ballo, Paul von Fock si preoccupa quando Maria von Nottbeck affronta Justus von Brevern. L'indomani, Justus viene trovato morto nella fabbrica di Paul. Come assessore del tribunale, deve risolvere il caso e dimostrare la sua innocenza.</desc>
   </programme>
-  <programme start="20261220234300 +0200" stop="20261221003000 +0200" channel="Rai4.it">
+  <programme start="20261220234500 +0200" stop="20261221003000 +0200" channel="Rai4.it">
     <title lang="it">Von Fock S1E2 - Episodio 2</title>
-    <desc lang="it">Prima Visione Assoluta. Nell'Estonia dell'Ottocento, Paul von Fock eredita una prestigiosa tenuta e diventa giudice locale. Quando un noto truffatore viene ucciso, si ritrova a indagare tra intrighi nobiliari, con l'aiuto dell'affascinante Maria.</desc>
+    <desc lang="it">I sospettati includono Paul e Maria, che hanno rubato il taccuino di Brevern al ballo. La tenda di Brevern scompare; Paul rischia di annegare. I suoi cavalli e la sua pistola si trovano a Sagadi. Quando viene nuovamente attaccato, Paul sospetta un complotto per ucciderlo o incastrarlo.</desc>
   </programme>
   <programme start="20261218001900 +0200" stop="20261218011100 +0200" channel="Rai5.it">
     <title lang="it">Dolly Parton - Nel segno del country</title>
@@ -1528,49 +1529,49 @@
     <title lang="it">Nel Cuore Selvaggio della Colombia - S1E2</title>
     <desc lang="it">Colombia, regno dei colibrì e di paesaggi estremi: dalle vette gelide del páramo alle foreste tropicali pulsanti di vita, due madri lottano per crescere i loro piccoli. Tra predatori, tempeste e sfide senza tregua, ogni battito d'ali diventa una corsa contro il tempo per sopravvivere.</desc>
   </programme>
-  <programme start="20261218060000 +0200" stop="20261218070000 +0200" channel="Rai5.it">
+  <programme start="20261218060000 +0200" stop="20261218060500 +0200" channel="Rai5.it">
+    <title lang="it">Poke Stories. Castello di Svevia (pt.2)</title>
+    <desc lang="it">Giorgio Pasotti racconta una delle meraviglie d'Italia: Castel del Monte, costruito tra il 1240 e il 1250 per volere dell'imperatore Federico II di Svevia, è uno dei monumenti medievali più singolari d'Italia. Sorge su una collina nei pressi di Andria, in Puglia, e fu progettato secondo un rigoroso schema geometrico che lo rende immediatamente riconoscibile. Le sue origini sono documentate da una lettera del 1240 in cui l'imperatore ordinava la predisposizione dei materiali per erigere un castello presso la chiesa di Santa Maria del Monte. Dal 1996, Castel del Monte è riconosciuto come Patrimonio dell'Umanità UNESCO. Di A. Greca.</desc>
+  </programme>
+  <programme start="20261218060500 +0200" stop="20261218070500 +0200" channel="Rai5.it">
     <title lang="it">Ordine e Disordine - E2 - L'informazione</title>
     <desc lang="it">La seconda parte del documentario in cui il fisico Jim Al-Khalili racconta come l'umanità abbia imparato a comprendere e utilizzare l'informazione, una delle forze che hanno rivoluzionato il mondo moderno. Un affascinante viaggio tra scienza, codici e scoperte che svela il legame tra ordine, caos e conoscenza.</desc>
   </programme>
-  <programme start="20261218070000 +0200" stop="20261218072900 +0200" channel="Rai5.it">
+  <programme start="20261218070500 +0200" stop="20261218073400 +0200" channel="Rai5.it">
     <title lang="it">Un giorno per... la voce</title>
     <desc lang="it">In questa puntata parliamo di come la voce sia uno strumento di lavoro, un mezzo di persuasione e di come tutti noi abbiamo a che fare quotidianamente con la voce.. - 2024 ITA</desc>
   </programme>
-  <programme start="20261218072900 +0200" stop="20261218082200 +0200" channel="Rai5.it">
+  <programme start="20261218073400 +0200" stop="20261218082700 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Nepal: Templi, terremoti e rinascita - 31/07/2025</title>
     <desc lang="it">Sulle orme del padre Beppe Tenti, Filippo inizia la scoperta del Nepal tra Kathmandu, antichi templi e resilienza di un popolo segnato per sempre dal terremoto del 2015.  Da sempre affascinato dai racconti di suo padre Beppe, Filippo Tenti parte per un viaggio intenso in Nepal, un Paese che evoca esclusivamente immagini di scalate alpinistiche e vette dai ghiacciai perenni. Atterriamo a Kathmandu, città vivace che unisce modernità e storia millenaria. Passeggiamo tra i templi e i mercati di Durbar Square, dove ogni pietra racconta secoli di cultura. Qui, i segni del devastante terremoto del 2015 han lasciato ferite profonde ma anche una straordinaria voglia di rinascita. Approfondiamo il motivo per cui il Nepal è così vulnerabile ai terremoti e come la conformazione della valle amplifichi la potenza delle scosse. Proseguiamo tra templi e luoghi di culto: dal Tempio di Taleju Bhawani al Swayambhunath, il Tempio delle Scimmie, dove la fede si esprime in preghiere collettive, bandiere e mantra che riempiono l'aria. Visitiamo Boudhanath, cuore della comunità tibetana, e a Pashupatinath, assistiamo ai riti di cremazione lungo il fiume Bagmati, momenti di spiritualità condivisa che raccontano un diverso modo di vivere la morte. Il nostro viaggio si conclude con un emozionante volo in deltaplano sopra il massiccio dell'Annapurna, dove la bellezza delle montagne sembra sospendere il tempo.</desc>
   </programme>
-  <programme start="20261218082200 +0200" stop="20261218082600 +0200" channel="Rai5.it">
+  <programme start="20261218082700 +0200" stop="20261218083100 +0200" channel="Rai5.it">
     <title lang="it">Evolution - Il viaggio di Darwin - S5E64</title>
     <desc lang="it">In questa puntata "Viaggi Nelle Terre Del Nord Ep.03: Svezia, la terra delle notti polari" e "Nel cuore selvaggio della Colombia - Ep.02: Il viaggio  - del colibrì" -  2026 ITA</desc>
   </programme>
-  <programme start="20261218082600 +0200" stop="20261218091800 +0200" channel="Rai5.it">
+  <programme start="20261218083100 +0200" stop="20261218092300 +0200" channel="Rai5.it">
     <title lang="it">Viaggi nelle terre del Nord - S1E3</title>
     <desc lang="it">Estesa per quasi duemila chilometri tra la Danimarca e la Norvegia, la Svezia si caratterizza per la varietà dei suoi paesaggi naturali, dalla campagna bucolica del sud alle foreste boreali del centro e del nord. Sebbene la Svezia sia stata parzialmente coltivata, come negli incantevoli paesaggi rurali della regione.</desc>
   </programme>
-  <programme start="20261218091800 +0200" stop="20261218100400 +0200" channel="Rai5.it">
+  <programme start="20261218092300 +0200" stop="20261218100900 +0200" channel="Rai5.it">
     <title lang="it">Nel Cuore Selvaggio della Colombia - S1E2</title>
     <desc lang="it">Colombia, regno dei colibrì e di paesaggi estremi: dalle vette gelide del páramo alle foreste tropicali pulsanti di vita, due madri lottano per crescere i loro piccoli. Tra predatori, tempeste e sfide senza tregua, ogni battito d'ali diventa una corsa contro il tempo per sopravvivere.</desc>
   </programme>
-  <programme start="20261218100400 +0200" stop="20261218100800 +0200" channel="Rai5.it">
+  <programme start="20261218100900 +0200" stop="20261218101300 +0200" channel="Rai5.it">
     <title lang="it">ANICA APPUNTAMENTO AL CINEMA</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261218100800 +0200" stop="20261218105700 +0200" channel="Rai5.it">
+  <programme start="20261218101300 +0200" stop="20261218110200 +0200" channel="Rai5.it">
     <title lang="it">Grandi migrazioni, un'avventura straordinaria - S1E2 - Caribù</title>
     <desc lang="it">Grandi migrazioni, un'avventura straordinaria - S1E2 - Caribù</desc>
   </programme>
-  <programme start="20261218105700 +0200" stop="20261218132200 +0200" channel="Rai5.it">
+  <programme start="20261218110200 +0200" stop="20261218133700 +0200" channel="Rai5.it">
     <title lang="it">Geo - Puntata del 11/12/2026</title>
     <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo".</desc>
   </programme>
-  <programme start="20261218132200 +0200" stop="20261218133800 +0200" channel="Rai5.it">
+  <programme start="20261218133700 +0200" stop="20261218135500 +0200" channel="Rai5.it">
     <title lang="it">Tra le mura di Gerace, un viaggio nel tempo  - Geo - 11/04/2024</title>
     <desc lang="it">Dall'antico borgo di Locri, situato lungo la suggestiva costa calabrese, in un lontano passato un gruppo di abitanti si trasferì a Gerace in cerca di sicurezza e protezione dalle incursioni nemiche che minacciavano la loro comunità. Oggi, Gerace, incastonato tra le dolci colline della regione, continua a esercitare un magnetismo senza tempo grazie al suo patrimonio medievale ben conservato. Le sue stradine tortuose, la possente cinta muraria e gli antichi monumenti trasportano i visitatori in un affascinante viaggio attraverso i secoli. La maestosa Cattedrale di Santa Maria Assunta, un esemplare di architettura normanna che risale all'XI secolo, si distingue anche per l'incorporazione di elementi preesistenti di origine bizantina. La panoramica posizione della città offre spettacolari vedute che si estendono fino al Mar Ionio e alle verdi valli circostanti, incorniciando il paesaggio con un'atmosfera di rara bellezza. Conosciuto anche per le sue prelibatezze culinarie e la vivace scena culturale che anima le sue strade, Gerace promette un'esperienza autentica e indimenticabile, dove ogni angolo racconta una storia e il tempo sembra essersi fermato.</desc>
-  </programme>
-  <programme start="20261218133800 +0200" stop="20261218135500 +0200" channel="Rai5.it">
-    <title lang="it">Geo - Salviamo l'orso - 20/12/2019</title>
-    <desc lang="it">La conservazione dell'orso bruno marsicano  è ancora a rischio. La sua scomparsa sarebbe non solo un'irrimediabile perdita biologica, ma ancora più grave sarebbe perdere un tassello importante del patrimonio culturale del nostro paese di cui l'orso è parte integrante. Ecco perché nel 2012 un gruppo di amici e di appassionati hanno deciso di adoperarsi per favorirne la salvaguardia attraverso la sensibilizzazione dell'opinione pubblica e la messa in atto di una serie di azioni concrete e di progetti finalizzati alla eliminazione dei tanti fattori che ne mettono a repentaglio la sopravvivenza.</desc>
   </programme>
   <programme start="20261218135500 +0200" stop="20261218144600 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Nepal: Templi, terremoti e rinascita - 31/07/2025</title>
@@ -1584,15 +1585,15 @@
     <title lang="it">Viaggi nelle terre del Nord - S1E4</title>
     <desc lang="it">Nel nord-ovest del continente europeo, la Norvegia si estende per oltre 1.700 chilometri; montagne e fiordi caratterizzano il suo territorio meridionale. La Norvegia è famosa per i suoi mirabili paesaggi dei fiordi. Queste profonde valli costiere furono sommerse dalle acque marine quando la calotta polare si ritirò.</desc>
   </programme>
-  <programme start="20261218154100 +0200" stop="20261218163000 +0200" channel="Rai5.it">
+  <programme start="20261218154100 +0200" stop="20261218162900 +0200" channel="Rai5.it">
     <title lang="it">Nel Cuore Selvaggio della Colombia - S1E3</title>
     <desc lang="it">Nei llanos colombiani, tra siccità spietata e monsoni devastanti, capibara, civette delle tane e formichieri giganti combattono per la sopravvivenza. Tra predatori, tempeste e pianure che cambiano volto, ogni stagione diventa una sfida estrema dove solo i veri guerrieri della natura resistono.</desc>
   </programme>
-  <programme start="20261218163000 +0200" stop="20261218175900 +0200" channel="Rai5.it">
+  <programme start="20261218162900 +0200" stop="20261218175800 +0200" channel="Rai5.it">
     <title lang="it">Viaggio In Italia. La Corte Costituziona</title>
     <desc lang="it">Viaggio In Italia. La Corte Costituzionale nelle carceri - DOCUMENTARIO - Sette giudici della Corte Costituzionale incontrano i detenuti di sette Istituti penitenziari italiani.  - di Fabio Cavalli 2019 ITA</desc>
   </programme>
-  <programme start="20261218175900 +0200" stop="20261218185100 +0200" channel="Rai5.it">
+  <programme start="20261218175800 +0200" stop="20261218185100 +0200" channel="Rai5.it">
     <title lang="it">Rod Stewart, Il piantagrane del pop inglese</title>
     <desc lang="it">Un mix di radici blues, edonismo sfrenato, matrimoni da copertina ed eccessi che sono diventati leggenda. Ma dietro la facciata "glamour" e i capelli cotonati si nasconde una delle parabole più intense e longeve della musica. </desc>
   </programme>
@@ -1604,163 +1605,163 @@
     <title lang="it">Rai News Giorno</title>
     <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261218194500 +0200" stop="20261218202900 +0200" channel="Rai5.it">
+  <programme start="20261218194500 +0200" stop="20261218202800 +0200" channel="Rai5.it">
     <title lang="it">Casa Sapiens S2025/26 Ep.15 - Derive e approdi</title>
     <desc lang="it">Casa Sapiens Ep.35 - Derive e approdi -  con Regia: Mario Ferrari Conduce: Mario Tozzi 2026 ITA</desc>
   </programme>
-  <programme start="20261218202900 +0200" stop="20261218212200 +0200" channel="Rai5.it">
+  <programme start="20261218202800 +0200" stop="20261218212100 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Un altro Nepal: giungla, spiritualità e tradizioni - 07/08/2025</title>
     <desc lang="it">Scopriamo un Nepal sorprendente e sconosciuto tra giungla, spiritualità e popoli antichi. Filippo lascia le cime himalayane per scoprire un Nepal diverso: la pianura del Terai e la giungla di Chitwan, dove vive l'emozione di un incontro ravvicinato con il rinoceronte indiano. A Lumbini, tra templi e spiritualità, riflette sul senso della felicità. Nel nord, Beppe ci conduce tra monasteri, leggende e volti straordinari: donne Sherpa, portatori d'alta quota, e storie di vita tra le montagne. Il viaggio si chiude nel villaggio dei Tharu, dove una cultura antichissima vive tra danze, tatuaggi e case di fango.</desc>
   </programme>
-  <programme start="20261218212200 +0200" stop="20261218232100 +0200" channel="Rai5.it">
+  <programme start="20261218212100 +0200" stop="20261218232000 +0200" channel="Rai5.it">
     <title lang="it">Il Borgo dei Borghi - 5^ Edizione</title>
     <desc lang="it">Come sempre Camila Raznovich ci guiderà in questo splendido viaggio alla scoperta dei luoghi più affascinanti della nostra penisola, insieme a giurati d'eccezione che incontreremo in location ricche di  - storia e panorami mozzafiato, decretando il vincitore di ogni edizione de 'Il Borgo dei Borghi'. -  2016 ITA</desc>
   </programme>
-  <programme start="20261218232100 +0200" stop="20261218235500 +0200" channel="Rai5.it">
+  <programme start="20261218232000 +0200" stop="20261218235400 +0200" channel="Rai5.it">
     <title lang="it">Save the Date - Puntata del 18/12/2026</title>
     <desc lang="it">Torna in scena Peter Pan – Il Musical; Art is Light al Gazometro di Roma; l'arte di Song Dong; la mostra Dal vivo a Milano – La città come Palcoscenico; a teatro con Un Marito Ideale; Magnus e i suoi fumetti; Lo Schiaccianoci di Mauro Bigonzetti e il libro Saba che danza la speranza di Federico Taddia e Saba Poori. Ed Mondadori.</desc>
   </programme>
-  <programme start="20261218235500 +0200" stop="20261219004800 +0200" channel="Rai5.it">
+  <programme start="20261218235400 +0200" stop="20261219004800 +0200" channel="Rai5.it">
     <title lang="it">Notti Jazz - Marcus Miller Band</title>
     <desc lang="it">Il grande Jazz internazionale ha una storia in Italia, fatta di performance uniche. Dalle teche Rai tornano in onda concerti e momenti fuori dal palco, interviste e rarità di archivio che fanno da cornice alle spettacolari esibizioni dei grandi della storia del Jazz. -  con Un programma di Claudio Rizzo e Marco Odetto 2026 ITA</desc>
   </programme>
-  <programme start="20261219004800 +0200" stop="20261219014500 +0200" channel="Rai5.it">
+  <programme start="20261219004800 +0200" stop="20261219014400 +0200" channel="Rai5.it">
     <title lang="it">Alicia Keys Live in Los Angeles</title>
     <desc lang="it">Alicia Keys, virtuosa del pop-soul, in concerto a Los Angeles. La sua padronanza del palco è straordinaria, così come è straordinaria la sua capacità di unire due mondi musicali apparentemente inconciliabili.</desc>
   </programme>
-  <programme start="20261219014500 +0200" stop="20261219014600 +0200" channel="Rai5.it">
+  <programme start="20261219014400 +0200" stop="20261219014600 +0200" channel="Rai5.it">
     <title lang="it">Rai News Notte</title>
     <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261219014600 +0200" stop="20261219023100 +0200" channel="Rai5.it">
+  <programme start="20261219014600 +0200" stop="20261219023000 +0200" channel="Rai5.it">
     <title lang="it">Rock Legends: Bee Gees</title>
     <desc lang="it">Una delle band più longeve della storia del pop: i Bee Gees, grazie alla loro versatilità compositiva, nonché alla semplicità ed efficacia delle loro melodie, sono riusciti a mantenere un grande successo nell'arco di trentacinque anni, riuscendo a porsi come protagonisti di una costante evoluzione musicale, dal beat all'R&amp;B, dal funky al country-rock, dalla disco-music al pop.</desc>
   </programme>
-  <programme start="20261219023100 +0200" stop="20261219024000 +0200" channel="Rai5.it">
+  <programme start="20261219023000 +0200" stop="20261219024000 +0200" channel="Rai5.it">
     <title lang="it">Poke Stories. Ostana: architettura rurale (pt.8)</title>
     <desc lang="it">Ostana è la storia di un piccolo comune in provincia di Cuneo il cui recupero architettonico è stato fondamentale per la comunità montana. A parlarcene sono Giacomo Lombardo e l'architetto Antonio De Rossi. Di A. Greca. Regia B. Pozzoni.</desc>
   </programme>
-  <programme start="20261219024000 +0200" stop="20261219033300 +0200" channel="Rai5.it">
+  <programme start="20261219024000 +0200" stop="20261219033200 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Un altro Nepal: giungla, spiritualità e tradizioni - 07/08/2025</title>
     <desc lang="it">Scopriamo un Nepal sorprendente e sconosciuto tra giungla, spiritualità e popoli antichi. Filippo lascia le cime himalayane per scoprire un Nepal diverso: la pianura del Terai e la giungla di Chitwan, dove vive l'emozione di un incontro ravvicinato con il rinoceronte indiano. A Lumbini, tra templi e spiritualità, riflette sul senso della felicità. Nel nord, Beppe ci conduce tra monasteri, leggende e volti straordinari: donne Sherpa, portatori d'alta quota, e storie di vita tra le montagne. Il viaggio si chiude nel villaggio dei Tharu, dove una cultura antichissima vive tra danze, tatuaggi e case di fango.</desc>
   </programme>
-  <programme start="20261219033300 +0200" stop="20261219042200 +0200" channel="Rai5.it">
+  <programme start="20261219033200 +0200" stop="20261219042200 +0200" channel="Rai5.it">
     <title lang="it">Grandi migrazioni, un'avventura straordinaria - S1E2 - Caribù</title>
     <desc lang="it">Grandi migrazioni, un'avventura straordinaria - S1E2 - Caribù</desc>
   </programme>
-  <programme start="20261219042200 +0200" stop="20261219050500 +0200" channel="Rai5.it">
+  <programme start="20261219042200 +0200" stop="20261219050400 +0200" channel="Rai5.it">
     <title lang="it">Casa Sapiens S2025/26 Ep.15 - Derive e approdi</title>
     <desc lang="it">Derive e approdi -  con Regia: Mario Ferrari Conduce: Mario Tozzi 2026 ITA</desc>
   </programme>
-  <programme start="20261219050500 +0200" stop="20261219060000 +0200" channel="Rai5.it">
+  <programme start="20261219050400 +0200" stop="20261219060400 +0200" channel="Rai5.it">
     <title lang="it">Nel Cuore Selvaggio della Colombia - S1E3</title>
     <desc lang="it">Nei llanos colombiani, tra siccità spietata e monsoni devastanti, capibara, civette delle tane e formichieri giganti combattono per la sopravvivenza. Tra predatori, tempeste e pianure che cambiano volto, ogni stagione diventa una sfida estrema dove solo i veri guerrieri della natura resistono.</desc>
   </programme>
-  <programme start="20261219060000 +0200" stop="20261219063000 +0200" channel="Rai5.it">
+  <programme start="20261219060400 +0200" stop="20261219063400 +0200" channel="Rai5.it">
     <title lang="it">Un giorno per... La riduzione del rischio dei disastri naturali</title>
     <desc lang="it">Terremoti ed eruzioni vulcaniche sono eventi estremi con cui l'uomo deve fare i conti da sempre, così come con alluvioni, uragani e incendi, fenomeni sempre più frequenti, incrementati, in parte, dal cambiamento climatico rilevato negli ultimi decenni.</desc>
   </programme>
-  <programme start="20261219063000 +0200" stop="20261219072800 +0200" channel="Rai5.it">
+  <programme start="20261219063400 +0200" stop="20261219073200 +0200" channel="Rai5.it">
     <title lang="it">Il codice segreto di Turner</title>
     <desc lang="it">Storici dell'arte, accademici ed esperti rivelano i sorprendenti codici nascosti e gli elementi misteriosi che potrebbero celarsi nelle opere del pittore inglese William Turner.</desc>
   </programme>
-  <programme start="20261219072800 +0200" stop="20261219082100 +0200" channel="Rai5.it">
+  <programme start="20261219073200 +0200" stop="20261219082500 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Un altro Nepal: giungla, spiritualità e tradizioni - 07/08/2025</title>
     <desc lang="it">Scopriamo un Nepal sorprendente e sconosciuto tra giungla, spiritualità e popoli antichi. Filippo lascia le cime himalayane per scoprire un Nepal diverso: la pianura del Terai e la giungla di Chitwan, dove vive l'emozione di un incontro ravvicinato con il rinoceronte indiano. A Lumbini, tra templi e spiritualità, riflette sul senso della felicità. Nel nord, Beppe ci conduce tra monasteri, leggende e volti straordinari: donne Sherpa, portatori d'alta quota, e storie di vita tra le montagne. Il viaggio si chiude nel villaggio dei Tharu, dove una cultura antichissima vive tra danze, tatuaggi e case di fango.</desc>
   </programme>
-  <programme start="20261219082100 +0200" stop="20261219114400 +0200" channel="Rai5.it">
+  <programme start="20261219082500 +0200" stop="20261219114800 +0200" channel="Rai5.it">
     <title lang="it">Don Carlo (Teatro alla Scala, 2023)</title>
     <desc lang="it">Il superbo dramma politico schilleriano, composto per Parigi e riadattato per la Scala da Verdi, è stato storicamente un appuntamento per i Maestri scaligeri, da Serafin a Toscanini, Abbado e Muti. Per la nuova produzione, l'Orchestra e il Coro del Teatro alla Scala sono diretti da Riccardo Chailly. La regia teatrale è di Lluìs Pasqual. Ph Brescia e Amisano ©Teatro alla Scala</desc>
   </programme>
-  <programme start="20261219114400 +0200" stop="20261219114700 +0200" channel="Rai5.it">
+  <programme start="20261219114800 +0200" stop="20261219115100 +0200" channel="Rai5.it">
     <title lang="it">ANICA APPUNTAMENTO AL CINEMA</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261219114700 +0200" stop="20261219121700 +0200" channel="Rai5.it">
+  <programme start="20261219115100 +0200" stop="20261219122100 +0200" channel="Rai5.it">
     <title lang="it">Saperi e sapori - La rivoluzione verde del kiwi - 19/12/2026</title>
     <desc lang="it">Nell'Agro Pontino la terra porta ancora i segni di un'epica bonifica, un riscatto che nel secolo scorso ha strappato le campagne alla palude ridisegnandone la mappa e il destino. In questo territorio giovane racconteremo la storia del kiwi, un frutto esotico diventato un'eccellenza locale grazie a intuizioni pionieristiche e a una gestione rigorosa della produzione. Tra grandi impianti di lavorazione, scelte di vita radicali vissute tra i filari e i laboratori della scuola agraria, dove gli studenti preparano il futuro agricolo della provincia, la puntata documenta una vocazione inventata dall'ingegno umano. Il viaggio si arricchisce con le preparazioni culinarie dello chef Alessandro Circiello e lo sguardo storico di Elvia Gregorace.</desc>
   </programme>
-  <programme start="20261219121700 +0200" stop="20261219131300 +0200" channel="Rai5.it">
+  <programme start="20261219122100 +0200" stop="20261219131700 +0200" channel="Rai5.it">
     <title lang="it">Di là dal fiume e tra gli alberi - S8E4 -  Val d'Agri, il fiume e le radici</title>
     <desc lang="it">Claudia Seghetti ci guida in Val d'Agri, terra di boschi, acqua e petrolio, dove modernità e tradizione convivono da sempre. Un viaggio che parte dalle parole di Sinisgalli, il poeta ingegnere, interpretate da Rocco Papaleo, fino ai giovani che usano la musica come manifesto di identità e protesta.</desc>
   </programme>
-  <programme start="20261219131300 +0200" stop="20261219141600 +0200" channel="Rai5.it">
+  <programme start="20261219131700 +0200" stop="20261219142100 +0200" channel="Rai5.it">
     <title lang="it">Scena Aperta - Il ritorno di Otello - 05/11/2026</title>
     <desc lang="it">Prima puntata di "Scena Aperta" con Massimo Bernardini: un focus su Otello tra Shakespeare e Verdi. Dall'Auditorium Rai di Milano intervengono Eleonora Buratto, Roberto Frontali, Fortunato Ortombina, Damiano Michieletto, Mersila Sokoli, Luca Lazzareschi, Luca De Fusco ed Elio De Capitani, con brani e monologhi.</desc>
   </programme>
-  <programme start="20261219141600 +0200" stop="20261219142000 +0200" channel="Rai5.it">
+  <programme start="20261219142100 +0200" stop="20261219142400 +0200" channel="Rai5.it">
     <title lang="it">Evolution - Il viaggio di Darwin - S5E66</title>
     <desc lang="it">In questa puntata "Viaggi Nelle Terre Del Nord Ep.05: Lapponia, la terra dell'aurora boreale" e "Nel cuore selvaggio della Colombia -  - Ep.04 Alla ricerca di una famiglia" -  2026 ITA</desc>
   </programme>
-  <programme start="20261219142000 +0200" stop="20261219151200 +0200" channel="Rai5.it">
+  <programme start="20261219142400 +0200" stop="20261219151600 +0200" channel="Rai5.it">
     <title lang="it">Viaggi nelle terre del Nord - S1E5</title>
     <desc lang="it">Esploriamo la regione più settentrionale d'Europa, oltre il Circolo Polare Artico: Sápmi, divisa principalmente tra Norvegia, Svezia e Finlandia. Il Sápmi forma un territorio immenso, che confina con i paesi nordici e si estende per diverse centinaia di migliaia di chilometri quadrati.</desc>
   </programme>
-  <programme start="20261219151200 +0200" stop="20261219160000 +0200" channel="Rai5.it">
+  <programme start="20261219151600 +0200" stop="20261219160400 +0200" channel="Rai5.it">
     <title lang="it">Nel Cuore Selvaggio della Colombia - S1E4</title>
     <desc lang="it">Nella giungla del nord della Colombia, la piccola tamarina Mona, uno dei primati più minacciati del pianeta, affronta una missione rischiosa: trovare una nuova famiglia prima che predatori e tempeste la raggiungano. Tra falchi, serpenti e foreste in continuo movimento, ogni salto diventa una sfida per la sopravvivenza.</desc>
   </programme>
-  <programme start="20261219160000 +0200" stop="20261219175600 +0200" channel="Rai5.it">
+  <programme start="20261219160400 +0200" stop="20261219180100 +0200" channel="Rai5.it">
     <title lang="it">Kilimangiaro Estate 2026</title>
     <desc lang="it">Camila Raznovich accompagna il pubblico in un viaggio che va dalle Filippine agli Stati Uniti, dalle Canarie a Singapore, passando per Cambogia, Salvador, Guatemala, Madagascar e molto altro ancora.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261219175600 +0200" stop="20261219182600 +0200" channel="Rai5.it">
-    <title lang="it">Intelligenze Umane Prima Visione RAI</title>
-    <desc lang="it">RUBRICA - Paolo Benanti, esperto di etica dell'intelligenza artificiale, incontra professionisti dei diversi ambiti (giornalismo, economia, creatività, giustizia, ambiente) per esplorare insieme le sfide e le  - opportunità dell'IA nella società contemporanea. -  2026 ITA</desc>
+  <programme start="20261219180100 +0200" stop="20261219182800 +0200" channel="Rai5.it">
+    <title lang="it">Intelligenze Umane. L'IA e l'universo - </title>
+    <desc lang="it">Intelligenze Umane. L'IA e l'universo - dIAlogo con Ersilia Vaudo Prima Visione RAI - RUBRICA - L'intelligenza artificiale ci permetterà di scoprire ciò che ancora non conosciamo dell'universo? Paolo Benan - ti ne parla con Ersilia Vaudo, astrofisica dell'Agenzia Spaziale Europea, in una puntata dedicata alle nuove frontiere della ricerca scientifica e al rapporto tra tecnologia, conoscenza e scoperta. -  2026 ITA</desc>
   </programme>
-  <programme start="20261219182600 +0200" stop="20261219202500 +0200" channel="Rai5.it">
+  <programme start="20261219182800 +0200" stop="20261219202600 +0200" channel="Rai5.it">
     <title lang="it">Il Borgo dei Borghi - 5^ Edizione</title>
     <desc lang="it">Come sempre Camila Raznovich ci guiderà in questo splendido viaggio alla scoperta dei luoghi più affascinanti della nostra penisola, insieme a giurati d'eccezione che incontreremo in location ricche di  - storia e panorami mozzafiato, decretando il vincitore di ogni edizione de 'Il Borgo dei Borghi'. -  2016 ITA</desc>
   </programme>
-  <programme start="20261219202500 +0200" stop="20261219202600 +0200" channel="Rai5.it">
+  <programme start="20261219202600 +0200" stop="20261219202800 +0200" channel="Rai5.it">
     <title lang="it">Rai News Giorno</title>
     <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261219202600 +0200" stop="20261219211900 +0200" channel="Rai5.it">
+  <programme start="20261219202800 +0200" stop="20261219212000 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Dall'Everest al Mustang, il cuore segreto del Nepal - 14/08/2025</title>
     <desc lang="it">Prosegue il viaggio di Filippo sulle tracce del padre Beppe Tenti, nel Nepal più remoto: monasteri, leggende e villaggi sospesi sopra le nuvole, dove tutto è bellezza e fatica. L'alpinista di fama mondiale Simone Moro ci racconta il suo Nepal. </desc>
   </programme>
-  <programme start="20261219211900 +0200" stop="20261219221700 +0200" channel="Rai5.it">
+  <programme start="20261219212000 +0200" stop="20261219221800 +0200" channel="Rai5.it">
     <title lang="it">Teatro - Era Di Maggio</title>
     <desc lang="it">"Era di Maggio" è un evento teatrale e musicale che attraversa due secoli di storia, cultura e identità partenopea, nato a sostegno della candidatura della canzone classica napoletana a Patrimonio dell'Umanità. "Era di Maggio" non è un semplice concerto ma un percorso scenico in cui musica, parole e immagini dialogano - di Stefano Reali 2026 ITA</desc>
   </programme>
-  <programme start="20261219221700 +0200" stop="20261219231200 +0200" channel="Rai5.it">
+  <programme start="20261219221800 +0200" stop="20261219231300 +0200" channel="Rai5.it">
     <title lang="it">Robert Trevino e il suono della città</title>
     <desc lang="it">Il direttore d'orchestra statunitense Robert Trevino incontra una delle capitali della musica italiana: Torino. Trevino ascolta i rumori, i suoni e i silenzi. Il 'sound' della metropoli, le persone che lo vivono: gente comune e musicisti. Infine, le prove e il concerto con l'Orchestra Sinfonica Nazionale della Rai.</desc>
   </programme>
-  <programme start="20261219231200 +0200" stop="20261220000500 +0200" channel="Rai5.it">
+  <programme start="20261219231300 +0200" stop="20261220000700 +0200" channel="Rai5.it">
     <title lang="it">Rod Stewart, Il piantagrane del pop inglese</title>
     <desc lang="it">Un mix di radici blues, edonismo sfrenato, matrimoni da copertina ed eccessi che sono diventati leggenda. Ma dietro la facciata "glamour" e i capelli cotonati si nasconde una delle parabole più intense e longeve della musica. </desc>
   </programme>
-  <programme start="20261220000500 +0200" stop="20261220012300 +0200" channel="Rai5.it">
+  <programme start="20261220000700 +0200" stop="20261220012400 +0200" channel="Rai5.it">
     <title lang="it">Decades Rock: Cyndi Lauper &amp; Friends </title>
     <desc lang="it">Cyndi Lauper esegue i suoi più grandi successi, accompagnata da Pat Monahan dei Train, Shaggy, Ani di Franco e Scott Weiland degli StoneTemple Pilots e i Velvet Revolver. La performance è corredata da interviste backstage.</desc>
   </programme>
-  <programme start="20261220012300 +0200" stop="20261220012400 +0200" channel="Rai5.it">
+  <programme start="20261220012400 +0200" stop="20261220012600 +0200" channel="Rai5.it">
     <title lang="it">Rai News Notte</title>
     <desc lang="it">Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261220012400 +0200" stop="20261220021700 +0200" channel="Rai5.it">
+  <programme start="20261220012600 +0200" stop="20261220021800 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Dall'Everest al Mustang, il cuore segreto del Nepal - 14/08/2025</title>
     <desc lang="it">Prosegue il viaggio di Filippo sulle tracce del padre Beppe Tenti, nel Nepal più remoto: monasteri, leggende e villaggi sospesi sopra le nuvole, dove tutto è bellezza e fatica. L'alpinista di fama mondiale Simone Moro ci racconta il suo Nepal. </desc>
   </programme>
-  <programme start="20261220021700 +0200" stop="20261220031000 +0200" channel="Rai5.it">
+  <programme start="20261220021800 +0200" stop="20261220031100 +0200" channel="Rai5.it">
     <title lang="it">Arte e propaganda</title>
     <desc lang="it">Dall'antica Roma alla Street Art, passando per le grandi dittature: il documentario affronta un'annosa questione: quanto l'artista è libero di esprimersi e quanto, invece, il suo lavoro è frutto del suo tempo?</desc>
   </programme>
-  <programme start="20261220031000 +0200" stop="20261220031300 +0200" channel="Rai5.it">
+  <programme start="20261220031100 +0200" stop="20261220031500 +0200" channel="Rai5.it">
     <title lang="it">Evolution - Il viaggio di Darwin - S5E66</title>
     <desc lang="it">In questa puntata "Viaggi Nelle Terre Del Nord Ep.05: Lapponia, la terra dell'aurora boreale" e "Nel cuore selvaggio della Colombia -  - Ep.04 Alla ricerca di una famiglia" -  2026 ITA</desc>
   </programme>
-  <programme start="20261220031300 +0200" stop="20261220040500 +0200" channel="Rai5.it">
+  <programme start="20261220031500 +0200" stop="20261220040600 +0200" channel="Rai5.it">
     <title lang="it">Viaggi nelle terre del Nord - S1E5</title>
     <desc lang="it">Esploriamo la regione più settentrionale d'Europa, oltre il Circolo Polare Artico: Sápmi, divisa principalmente tra Norvegia, Svezia e Finlandia. Il Sápmi forma un territorio immenso, che confina con i paesi nordici e si estende per diverse centinaia di migliaia di chilometri quadrati.</desc>
   </programme>
-  <programme start="20261220040500 +0200" stop="20261220045200 +0200" channel="Rai5.it">
+  <programme start="20261220040600 +0200" stop="20261220045300 +0200" channel="Rai5.it">
     <title lang="it">Nel Cuore Selvaggio della Colombia - S1E4</title>
     <desc lang="it">Nella giungla del nord della Colombia, la piccola tamarina Mona, uno dei primati più minacciati del pianeta, affronta una missione rischiosa: trovare una nuova famiglia prima che predatori e tempeste la raggiungano. Tra falchi, serpenti e foreste in continuo movimento, ogni salto diventa una sfida per la sopravvivenza.</desc>
   </programme>
-  <programme start="20261220045200 +0200" stop="20261220060000 +0200" channel="Rai5.it">
+  <programme start="20261220045300 +0200" stop="20261220060000 +0200" channel="Rai5.it">
     <title lang="it">Di là dal fiume e tra gli alberi - S8E4 -  Val d'Agri, il fiume e le radici</title>
     <desc lang="it">Claudia Seghetti ci guida in Val d'Agri, terra di boschi, acqua e petrolio, dove modernità e tradizione convivono da sempre. Un viaggio che parte dalle parole di Sinisgalli, il poeta ingegnere, interpretate da Rocco Papaleo, fino ai giovani che usano la musica come manifesto di identità e protesta.</desc>
   </programme>
@@ -1772,71 +1773,71 @@
     <title lang="it">Il volto di Alessandro</title>
     <desc lang="it"> Viaggio nel restauro di uno dei più straordinari tesori dell'arte pompeiana: il leggendario mosaico di Alessandro e Dario raffigurante il volto di Alessandro Magno. L'opera monumentale rappresenta una delle fonti visive più importanti per la ricostruzione dell'iconografia del condottiero macedone.</desc>
   </programme>
-  <programme start="20261220070500 +0200" stop="20261220075800 +0200" channel="Rai5.it">
+  <programme start="20261220070500 +0200" stop="20261220075900 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Dall'Everest al Mustang, il cuore segreto del Nepal - 14/08/2025</title>
     <desc lang="it">Prosegue il viaggio di Filippo sulle tracce del padre Beppe Tenti, nel Nepal più remoto: monasteri, leggende e villaggi sospesi sopra le nuvole, dove tutto è bellezza e fatica. L'alpinista di fama mondiale Simone Moro ci racconta il suo Nepal. </desc>
   </programme>
-  <programme start="20261220075800 +0200" stop="20261220080300 +0200" channel="Rai5.it">
+  <programme start="20261220075900 +0200" stop="20261220080300 +0200" channel="Rai5.it">
     <title lang="it">Tre minuti all'Opera - Luisa Miller (Teatro San Carlo di Napoli)</title>
     <desc lang="it">Veronica Pivetti introduce gli spettatori di RAI5 alla visione delle opere registrate nei maggiori teatri italiani.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261220080300 +0200" stop="20261220105500 +0200" channel="Rai5.it">
+  <programme start="20261220080300 +0200" stop="20261220105600 +0200" channel="Rai5.it">
     <title lang="it">Luisa Miller (Teatro San Carlo di Napoli)</title>
     <desc lang="it">Dal Teatro di San Carlo di Napoli, inaugurazione della stagione 2026 - 27. Luisa Miller, melodramma tragico in tre atti. Musica di Giuseppe Verdi, libretto di Salvadore Cammarano. Direttore Daniel Oren, regia Davide Livermore. Scene Eleonora Peronetti e Paolo Gep Cucco.</desc>
   </programme>
-  <programme start="20261220105500 +0200" stop="20261220105800 +0200" channel="Rai5.it">
+  <programme start="20261220105600 +0200" stop="20261220105900 +0200" channel="Rai5.it">
     <title lang="it">ANICA APPUNTAMENTO AL CINEMA</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261220105800 +0200" stop="20261220122400 +0200" channel="Rai5.it">
+  <programme start="20261220105900 +0200" stop="20261220122600 +0200" channel="Rai5.it">
     <title lang="it">Sapiens, un solo pianeta - Predatori di futuro - Puntata del 11/10/2025</title>
     <desc lang="it">I Sapiens sono gli unici animali capaci di distruggere la propria casa. In nome del profitto, hanno trasformato la Terra in un immenso mercato, dove tutto — acqua, foreste, animali, perfino l'aria — ha un prezzo. Ma perché, a differenza delle altre specie, mercifichiamo le risorse da cui dipende la nostra stessa sopravvivenza? E perché continuiamo a inseguire un modello economico che consuma il pianeta più velocemente di quanto esso riesca a rigenerarsi? Nel nuovo appuntamento Mario Tozzi ci porta nel cuore dell'Amazzonia, a Manaus, città simbolo dell'assalto dei Sapiens al pianeta. Un tempo prospera grazie al commercio della gomma, oggi è un grande polo industriale che genera miliardi di dollari ma al prezzo di deforestazione, inquinamento e disuguaglianze sociali estreme. Da qui parte il viaggio per capire come siamo diventati i predatori delle risorse naturali e di noi stessi. Nella giungla amazzonica, Tozzi incontra Guy, capo della comunità indigena Cipià, custode di un equilibrio antichissimo con l'ambiente: un modo diverso di essere Sapiens, fondato sul rispetto e non sull'accumulo. Un racconto che attraversa la storia, la scienza e la filosofia per interrogarsi sul prezzo del progresso e su cosa significhi davvero, oggi, essere "umani" su un solo pianeta.</desc>
   </programme>
-  <programme start="20261220122400 +0200" stop="20261220125800 +0200" channel="Rai5.it">
+  <programme start="20261220122600 +0200" stop="20261220125800 +0200" channel="Rai5.it">
     <title lang="it">Passepartout - Materia</title>
     <desc lang="it">RUBRICA - Replica della settima stagione di Passepartout, il programma di Philippe Daverio dedicato alla storia dell'arte e ai suoi rapporti con la cultura, la società e il costume. Un programma di e con Philippe Daverio re - gia Mauro Raponi. Puntata del 11/11/07. -  2011 ITA</desc>
   </programme>
   <programme start="20261220125800 +0200" stop="20261220133200 +0200" channel="Rai5.it">
-    <title lang="it">Save the Date. Incontri, Arti e Cultura </title>
-    <desc lang="it">Save the Date. Incontri, Arti e Cultura - pt. 9 - RUBRICA - Tornano i consigli di "Save the Date": gli appuntamenti culturali più importanti, raccontati attraverso i loro protagonisti. Novità di quest'anno -  sarà la voce del narratore Nino Graziano Luca, che entrerà nel merito delle proposte con puntuali commenti. Spazio verrà dato anche a speciali monografie. -  2026 ITA</desc>
+    <title lang="it">Save the Date - Puntata del 18/12/2026</title>
+    <desc lang="it">Torna in scena Peter Pan – Il Musical; Art is Light al Gazometro di Roma; l'arte di Song Dong; la mostra Dal vivo a Milano – La città come Palcoscenico; a teatro con Un Marito Ideale; Magnus e i suoi fumetti; Lo Schiaccianoci di Mauro Bigonzetti e il libro Saba che danza la speranza di Federico Taddia e Saba Poori. Ed Mondadori.</desc>
   </programme>
-  <programme start="20261220133200 +0200" stop="20261220140400 +0200" channel="Rai5.it">
+  <programme start="20261220133200 +0200" stop="20261220140600 +0200" channel="Rai5.it">
     <title lang="it">Tappeto Rosso - Puntata del 15/12/2026</title>
     <desc lang="it">Ricky Tognazzi ricorda il padre Ugo attraverso un racconto che intreccia cinema, televisione e vita privata a "Tappeto Rosso". In collegamento, inoltre, interviene anche Marco Carducci Dionisi, curatore della mostra "Ugo di noi". Grazie ai preziosi repertori delle Teche Rai, immagini d'archivio e materiali privati, viene ripercorsa la vita e la carriera del grande artista, dagli esordi nell'avanspettacolo ai successi cinematografici. Dalla passione per la cucina e la convivialità, sino ai riconoscimenti che ancora oggi continuano a celebrarne l'opera. Obiettivo, poi, su "Nella gioia e nel dolore", il nuovo film di Ferzan Ozpetek, presentato dal regista insieme agli interpreti del film, Vanessa Scalera, Luca Argentero, Miguel Ángel Silvestre e Geppi Gucciari. Completa la puntata il consueto corsivo di Federico Pontiggia, dedicato a "Dune - Parte 3", nuovo capitolo della saga diretta da Denis Villeneuve con Timothée Chalamet, Zendaya, Jason Momoa e Robert Pattinson.</desc>
   </programme>
-  <programme start="20261220140400 +0200" stop="20261220150100 +0200" channel="Rai5.it">
+  <programme start="20261220140600 +0200" stop="20261220150300 +0200" channel="Rai5.it">
     <title lang="it">Di là dal fiume e tra gli alberi - S8E4 -  Val d'Agri, il fiume e le radici</title>
     <desc lang="it">Claudia Seghetti ci guida in Val d'Agri, terra di boschi, acqua e petrolio, dove modernità e tradizione convivono da sempre. Un viaggio che parte dalle parole di Sinisgalli, il poeta ingegnere, interpretate da Rocco Papaleo, fino ai giovani che usano la musica come manifesto di identità e protesta.</desc>
   </programme>
-  <programme start="20261220150100 +0200" stop="20261220155400 +0200" channel="Rai5.it">
+  <programme start="20261220150300 +0200" stop="20261220155700 +0200" channel="Rai5.it">
     <title lang="it">Camargue, il regno d'acqua dolce</title>
     <desc lang="it">A nord, L'Alta Camargue, quella delle grandi paludi e delle coltivazioni, è caratterizzata da notevoli afflussi di acqua dolce provenienti dal fiume. L'acqua rappresenta un collegamento tra l'uomo e gli ecosistemi. È una risorsa biologica economica e culturale, la cui gestione ha letteralmente plasmato il territorio.</desc>
   </programme>
-  <programme start="20261220155400 +0200" stop="20261220165200 +0200" channel="Rai5.it">
+  <programme start="20261220155700 +0200" stop="20261220165500 +0200" channel="Rai5.it">
     <title lang="it">Teatro - Era Di Maggio</title>
     <desc lang="it">"Era di Maggio" è un evento teatrale e musicale che attraversa due secoli di storia, cultura e identità partenopea, nato a sostegno della candidatura della canzone classica napoletana a Patrimonio dell'Umanità. "Era di Maggio" non è un semplice concerto ma un percorso scenico in cui musica, parole e immagini dialogano - di Stefano Reali 2026 ITA</desc>
   </programme>
-  <programme start="20261220165200 +0200" stop="20261220174700 +0200" channel="Rai5.it">
+  <programme start="20261220165500 +0200" stop="20261220174900 +0200" channel="Rai5.it">
     <title lang="it">Robert Trevino e il suono della città</title>
     <desc lang="it">Il direttore d'orchestra statunitense Robert Trevino incontra una delle capitali della musica italiana: Torino. Trevino ascolta i rumori, i suoni e i silenzi. Il 'sound' della metropoli, le persone che lo vivono: gente comune e musicisti. Infine, le prove e il concerto con l'Orchestra Sinfonica Nazionale della Rai.</desc>
   </programme>
-  <programme start="20261220174700 +0200" stop="20261220202600 +0200" channel="Rai5.it">
+  <programme start="20261220174900 +0200" stop="20261220202800 +0200" channel="Rai5.it">
     <title lang="it">Splendida Cornice - Puntata del 17/12/2026</title>
-    <desc lang="it">Geppi Cucciari presenta il people show che coniuga cultura, arte e attualità con ironia e leggerezza.</desc>
+    <desc lang="it">Ospiti di Geppi Cucciari grandi nomi della musica, del cinema e della cultura, a partire dal rapper e cantautore Ghali, che si esibisce sulle note di "Cara Italia". E ancora, il regista Ferzan Özpetek e l'attore spagnolo Miguel Ángel Silvestre, l'attore e regista Claudio Amendola e lo psicoanalista Massimo Recalcati. Il trombettista Paolo Fresu insieme a Geppi dedicano un monologo omaggio a Grazia Deledda. In collegamento dall'Unipol Forum di Assago il bassista Nicola "Ballo" Balestri. Ad arricchire la puntata anche la ballerina iraniana Saba Poori, che si esibisce in una coreografia sulle note di "Tehran" di Sina Bathaie.</desc>
   </programme>
-  <programme start="20261220202600 +0200" stop="20261220202700 +0200" channel="Rai5.it">
+  <programme start="20261220202800 +0200" stop="20261220203000 +0200" channel="Rai5.it">
     <title lang="it">Rai News - Giorno</title>
-    <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2025 ITA</desc>
+    <desc lang="it">NOTIZIARIO - Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261220202700 +0200" stop="20261220212000 +0200" channel="Rai5.it">
+  <programme start="20261220203000 +0200" stop="20261220212300 +0200" channel="Rai5.it">
     <title lang="it">Il mondo con gli occhi di Overland - Nepal: sulle tracce di Beppe Tenti - 21/08/2025</title>
     <desc lang="it">Filippo ha raggiunto la zona del Mustang, da sempre raccontata con ammirazione da Beppe Tenti, e finalmente ne comprende la forza evocativa. È un luogo remoto, scolpito dal vento e dalla spiritualità, dove la natura domina e l'uomo si adatta. Nei dintorni di Jomsom, nel cuore del Mustang, troviamo immutato nel tempo il villaggio d'origine dei Thakali, popolazione dall'antica vocazione al commercio e all'imprenditorialità. Lungo le sponde del fiume Kali Gandaki, ci imbattiamo in incisioni rupestri, simboli scolpiti nella roccia che raccontano l'identità e le radici culturali di queste popolazioni, purtroppo minacciati dall'incuria e dagli interventi maldestri dell'uomo. Con Filippo attraversiamo villaggi isolati e visitiamo antichi monasteri Bön – antica religione pre-buddista; parliamo con chi vive in equilibrio tra isolamento e spiritualità, e con chi pratica la medicina Bön, fondata sull'equilibrio tra corpo e spirito. Nel sacro Tempio di Muktinath, meta di pellegrinaggio per induisti e buddhisti, è evidente che la religione può unire anziché dividere.</desc>
   </programme>
-  <programme start="20261220212000 +0200" stop="20261220232500 +0200" channel="Rai5.it">
+  <programme start="20261220212300 +0200" stop="20261220232800 +0200" channel="Rai5.it">
     <title lang="it">Hammamet</title>
     <desc lang="it">Condannato per corruzione e finanziamento illecito con sentenza passata in giudicato, Bettino Craxi lasciò l'Italia e visse gli ultimi sette anni della sua vita nella cittadina tunisina di Hammamet, ogni anno più ammalato. L'epilogo della vicenda umana e politica del leader socialista.  </desc>
   </programme>
-  <programme start="20261220232500 +0200" stop="20261221002400 +0200" channel="Rai5.it">
+  <programme start="20261220232800 +0200" stop="20261221002700 +0200" channel="Rai5.it">
     <title lang="it">Storie della TV - Giordani-Ravel. Attenti a quei due!</title>
     <desc lang="it">La lunghissima carriera di Emilio Ravel e Brando Giordani, dal Telegiornale delle origini fino a Tg2 Odeon con la formula del tutto quanto fa spettacolo.</desc>
   </programme>
@@ -1964,39 +1965,39 @@
     <title lang="it">A piedi... a cavallo... in automobile</title>
     <desc lang="it">Léon, pedone convinto, è costretto a comprarsi un'automobile per non sfigurare con i futuri suoceri della figlia. Ma l'impresa si rivela ricca di esilaranti imprevisti. Enorme successo al botteghino francese.</desc>
   </programme>
-  <programme start="20261220062500 +0200" stop="20261220081000 +0200" channel="RaiMovie.it">
+  <programme start="20261220062500 +0200" stop="20261220080500 +0200" channel="RaiMovie.it">
     <title lang="it">Runaway</title>
     <desc lang="it">In un mondo futuro dominato dall'utilizzo dei robot, gli agenti Jack Ramsay e Karen Thompson indagano su di un omicidio che ha coinvolto un robot, scoprendo che qualcuno sta riprogrammando gli automi per uccidere esseri umani.</desc>
   </programme>
-  <programme start="20261220081000 +0200" stop="20261220081500 +0200" channel="RaiMovie.it">
+  <programme start="20261220080500 +0200" stop="20261220081000 +0200" channel="RaiMovie.it">
     <title lang="it">Anica - Appuntamento al cinema</title>
     <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261220081500 +0200" stop="20261220100000 +0200" channel="RaiMovie.it">
+  <programme start="20261220081000 +0200" stop="20261220095000 +0200" channel="RaiMovie.it">
     <title lang="it">Accadde al commissariato</title>
     <desc lang="it">Quel che succede o potrebbe succedere a Roma in un ipotetico commissariato di Polizia nell'arco di ventiquattrore. Capolavoro della commedia italiana anni Cinquanta.</desc>
   </programme>
-  <programme start="20261220100000 +0200" stop="20261220115000 +0200" channel="RaiMovie.it">
+  <programme start="20261220095000 +0200" stop="20261220114000 +0200" channel="RaiMovie.it">
     <title lang="it">Totò, Peppino e... la malafemmina</title>
     <desc lang="it">Un giovane di belle speranze si innamora di un'attrice di varietà. La famiglia di lui è però contraria, a cominciare dai due buffi zii. Film di culto con tante scene da antologia.</desc>
   </programme>
-  <programme start="20261220115000 +0200" stop="20261220140000 +0200" channel="RaiMovie.it">
+  <programme start="20261220114000 +0200" stop="20261220135500 +0200" channel="RaiMovie.it">
     <title lang="it">Vento di passioni</title>
     <desc lang="it">Montana inizi 900. Il colonnello Ludlow, ritiratosi nelle Montagne Rocciose dopo aver lasciato l'esercito, cresce da solo i suoi tre figli: Alfred, Tristan e Samuel. La guerra e l'arrivo di Susannah turbano l'equilibrio familiare. Dal romanzo di Jim Harrison. Con Brad Pitt e Anthony Hopkins. Un Oscar per la fotografia.  Disponibile anche in lingua originale.</desc>
   </programme>
-  <programme start="20261220140000 +0200" stop="20261220161500 +0200" channel="RaiMovie.it">
+  <programme start="20261220135500 +0200" stop="20261220160500 +0200" channel="RaiMovie.it">
     <title lang="it">Million Dollar Baby</title>
     <desc lang="it">Maggie Fitzgerald sogna di diventare una pugile professionista e convince il burbero allenatore Frankie Dunn a darle una possibilità. Con l'aiuto del fidato Scrap, affronta un duro percorso di allenamento, sacrifici e sfide, inseguendo il sogno che potrebbe cambiare per sempre la sua vita. Disponibile anche in lingua originale.</desc>
   </programme>
-  <programme start="20261220161500 +0200" stop="20261220180000 +0200" channel="RaiMovie.it">
+  <programme start="20261220160500 +0200" stop="20261220175000 +0200" channel="RaiMovie.it">
     <title lang="it">Rumba therapy</title>
     <desc lang="it">Francia, oggi. Il cinquantenne Tony, dopo un infarto, decide di riallacciare i rapporti con la figlia abbandonata vent'anni prima. Per riconquistarla, si iscrive in incognito al suo corso di rumba.</desc>
   </programme>
-  <programme start="20261220180000 +0200" stop="20261220194000 +0200" channel="RaiMovie.it">
+  <programme start="20261220175000 +0200" stop="20261220193500 +0200" channel="RaiMovie.it">
     <title lang="it">Il giorno più bello</title>
     <desc lang="it">Aurelio è un wedding planner pieno di debiti che cerca di vendere il suo business al migliore offerente. L'unica offerta gli arriva proprio dal padre della sposa per cui sta organizzando la festa del "giorno più bello".</desc>
   </programme>
-  <programme start="20261220194000 +0200" stop="20261220211000 +0200" channel="RaiMovie.it">
+  <programme start="20261220193500 +0200" stop="20261220211000 +0200" channel="RaiMovie.it">
     <title lang="it">Il sesso degli angeli</title>
     <desc lang="it">Don Simone, parroco fiorentino dai modi troppo moderni, fatica a legare con la sua comunità tradizionalista. La svolta arriva con l'eredità dello zio Waldemaro: un immobile di lusso a Lugano che ospita un'attività molto redditizia. Il prete decide di partire per la Svizzera per un sopralluogo.</desc>
   </programme>
@@ -2004,7 +2005,7 @@
     <title lang="it">Gli uomini preferiscono le bionde</title>
     <desc lang="it">Le ballerine Lorelei Lee e Dorothy Shaw partono in nave verso Parigi. Il padre del ricco fidanzato di Lorelei le mette alle costole un detective per sventare il matrimonio. Tra equivoci, seduzioni, corteggiamenti e numeri musicali, l'amore e l'interesse faranno il loro corso.</desc>
   </programme>
-  <programme start="20261220224500 +0200" stop="20261221030500 +0200" channel="RaiMovie.it">
+  <programme start="20261220224500 +0200" stop="20261221030000 +0200" channel="RaiMovie.it">
     <title lang="it">C'era una volta in America</title>
     <desc lang="it">Il capolavoro di Sergio Leone racconta quarant'anni di vita di David "Noodles" Aaronson e dei suoi amici, dal ghetto ebraico alla malavita della New York del proibizionismo. Tratto dal romanzo *The Hoods*, con musiche di Ennio Morricone. Disponibile anche in lingua originale.</desc>
   </programme>
@@ -2132,39 +2133,39 @@
     <title lang="it">Una pallottola nel cuore S2E4 - La pallottola nel cuore</title>
     <desc lang="it">Un importante liceo romano. L'amore, la crescita, la scuola, le feste, i social network, il bullismo. Un professore di ginnastica molto popolare tra le sue alunne è in prigione per l'omicidio di una sua allieva.</desc>
   </programme>
-  <programme start="20261219122000 +0200" stop="20261219141000 +0200" channel="RaiPremium.it">
+  <programme start="20261219122000 +0200" stop="20261219141500 +0200" channel="RaiPremium.it">
     <title lang="it">Una pallottola nel cuore S3E1 - Il rogo di Casal Di Pietra</title>
     <desc lang="it">Sono passati cinque anni dal giorno in cui Bruno si è liberato dalla pallottola che aveva nel cuore. Nella redazione del quotidiano in cui per anni si è occupato di cronaca nera arriva, a gran sorpresa, sua figlia Maddalena col ruolo di vice-direttore. La donna si trasferisce nella capitale assieme a suo figlio Michele per la gioia di Bruno, contento di avere figlia e nipote di nuovo nella sua città. Ma la felicità familiare dura poco perché Enrico Vella, ex di Maddalena e ora vice-questore, viene trovato morto in circostanze misteriose.</desc>
   </programme>
-  <programme start="20261219141000 +0200" stop="20261219160000 +0200" channel="RaiPremium.it">
+  <programme start="20261219141500 +0200" stop="20261219155500 +0200" channel="RaiPremium.it">
     <title lang="it">La nave dei sogni - Namibia</title>
     <desc lang="it">A bordo della nave ci sono le amiche Sandra e Carola che vogliono fare shopping in Namibia per la boutique di Carola. A bordo, c'è anche la nota attrice Paulina Winter. </desc>
   </programme>
-  <programme start="20261219160000 +0200" stop="20261219160500 +0200" channel="RaiPremium.it">
+  <programme start="20261219155500 +0200" stop="20261219160000 +0200" channel="RaiPremium.it">
     <title lang="it">Anica - Appuntamento al Cinema</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.</desc>
   </programme>
-  <programme start="20261219160500 +0200" stop="20261219165000 +0200" channel="RaiPremium.it">
+  <programme start="20261219160000 +0200" stop="20261219164500 +0200" channel="RaiPremium.it">
     <title lang="it">Il Paradiso delle Signore - Daily - S11E70</title>
     <desc lang="it">Elisa non ha alcuna intenzione di cedere ai ricatti di Nando Costa e cerca di infondere coraggio anche a Gianna. Proseguono le indagini sul furto al Paradiso: l'ispettore Marzoli interroga Lia sugli spostamenti di Carmine in galleria il giorno di Sant'Ambrogio e le rivela che l'uomo ha dei precedenti penali, ma lei non vuole credergli.</desc>
   </programme>
-  <programme start="20261219165000 +0200" stop="20261219173000 +0200" channel="RaiPremium.it">
+  <programme start="20261219164500 +0200" stop="20261219173000 +0200" channel="RaiPremium.it">
     <title lang="it">Il Paradiso delle Signore - Daily - S11E71</title>
     <desc lang="it">Gianna è sparita e Nando va a cercarla a casa Croce, ma non la trova. Per far fronte alle spese del processo Meneghini, i Guarnieri Sant'Erasmo dovranno fare un grande sacrificio.</desc>
   </programme>
-  <programme start="20261219173000 +0200" stop="20261219181500 +0200" channel="RaiPremium.it">
+  <programme start="20261219173000 +0200" stop="20261219181000 +0200" channel="RaiPremium.it">
     <title lang="it">Il Paradiso delle Signore - Daily - S11E72</title>
     <desc lang="it">Johnny è convinto che la richiesta del produttore vada rifiutata perché esosa e al limite del truffaldino, Irene, invece, è di diverso avviso. Carla e Borghi studiano un piano per boicottare il tentativo di Umberto e Adelaide di ricevere un finanziamento.</desc>
   </programme>
-  <programme start="20261219181500 +0200" stop="20261219190000 +0200" channel="RaiPremium.it">
+  <programme start="20261219181000 +0200" stop="20261219185500 +0200" channel="RaiPremium.it">
     <title lang="it">Il Paradiso delle Signore - Daily - S11E73</title>
     <desc lang="it">I pandorini che Mimmo prepara per i bambini della casa-famiglia conquistano anche Rebecca ma suscitano la gelosia di Mirella. Diana prova a riavvicinarsi a Carla, ma la donna è troppo concentrata a ostacolare il tentativo di Adelaide di aiutare Umberto.</desc>
   </programme>
-  <programme start="20261219190000 +0200" stop="20261219194000 +0200" channel="RaiPremium.it">
+  <programme start="20261219185500 +0200" stop="20261219193500 +0200" channel="RaiPremium.it">
     <title lang="it">Il Paradiso delle Signore - Daily - S11E74</title>
     <desc lang="it">Odile e Riccardo vorrebbero contribuire economicamente dopo l'esito negativo della perizia di Malvolti. Mirella ha combinato un guaio al Circolo e Mimmo dovrà risolvere la situazione prima che Rebecca se ne accorga.</desc>
   </programme>
-  <programme start="20261219194000 +0200" stop="20261219212000 +0200" channel="RaiPremium.it">
+  <programme start="20261219193500 +0200" stop="20261219212000 +0200" channel="RaiPremium.it">
     <title lang="it">Natale ai Caraibi</title>
     <desc lang="it">Rachel, abbandonata all'altare, decide di non rinunciare alla luna di miele ai Caraibi. Con le sue due damigelle, trasforma una vacanza nata male in un'avventura all'insegna dell'amore e della scoperta.</desc>
   </programme>
@@ -2176,11 +2177,11 @@
     <title lang="it">Una piccola formalità - S1E6 - Eredità</title>
     <desc lang="it">I segreti della famiglia Braganza vengono finalmente alla luce, spingendo Rachele a rivedere il passato con occhi nuovi. Mentre la verità su zio Massimo cambia il suo rapporto con chi le sta accanto, una grande opportunità professionale la costringe a capire chi vuole diventare e quale strada scegliere. </desc>
   </programme>
-  <programme start="20261219231000 +0200" stop="20261220010000 +0200" channel="RaiPremium.it">
+  <programme start="20261219231000 +0200" stop="20261220005500 +0200" channel="RaiPremium.it">
     <title lang="it">Rosafuria</title>
     <desc lang="it">Vita e Rosa sono due adolescenti dai caratteri opposti che si incontrano a Napoli dopo il trasferimento di Vita da Genova. Da un'iniziale rivalità nasce un'amicizia profonda che le accompagna nel difficile percorso della crescita, tra sfide, cambiamenti e la scoperta della propria forza interiore.</desc>
   </programme>
-  <programme start="20261220010000 +0200" stop="20261220015000 +0200" channel="RaiPremium.it">
+  <programme start="20261220005500 +0200" stop="20261220015000 +0200" channel="RaiPremium.it">
     <title lang="it">Blu Notte - Mara, il delitto della camera chiusa</title>
     <desc lang="it">Il 15 luglio 1993 è stata uccisa a Todi Mara Calisti, a 36 anni. Mara era sola in casa con suo padre ed è stata accoltellata in camera sua. Si è poi trascinata dal padre e, prima di cadere a terra si è rivolta al genitore: "Babbo, guarda cosa mi hanno fatto". </desc>
   </programme>
@@ -2224,19 +2225,19 @@
     <title lang="it">Una pallottola nel cuore S3E3 - La maledizione di Mitra</title>
     <desc lang="it">Bruno, con l'aiuto di sua figlia Maddalena e di tutta la redazione, cerca di far luce sulla morte di Enrico. In loro aiuto accorre anche la madre della vittima, Veronica, di professione avvocato. A coordinare le indagini è il vice questore Angelo Sartori, anche lui vuole assicurare alla giustizia il colpevole. Ma le prime informazioni che arrivano su Enrico lasciano tutti senza parole: il poliziotto aveva una seconda vita.</desc>
   </programme>
-  <programme start="20261220143500 +0200" stop="20261220161000 +0200" channel="RaiPremium.it">
+  <programme start="20261220143500 +0200" stop="20261220161500 +0200" channel="RaiPremium.it">
     <title lang="it">La nave dei sogni - Lapponia</title>
     <desc lang="it">Il capitano Parger si reca con il suo equipaggio in Lapponia. Questa volta viene sorpreso da due vecchi amici: il trainer motivazionale Patrick e il prete Maik che vogliono scoprire, durante un viaggio in slitta trainata da cani, se la loro amicizia è ancora quella di una volta.</desc>
   </programme>
-  <programme start="20261220161000 +0200" stop="20261220161500 +0200" channel="RaiPremium.it">
+  <programme start="20261220161500 +0200" stop="20261220162000 +0200" channel="RaiPremium.it">
     <title lang="it">Anica - Appuntamento al Cinema</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.</desc>
   </programme>
-  <programme start="20261220161500 +0200" stop="20261220180000 +0200" channel="RaiPremium.it">
+  <programme start="20261220162000 +0200" stop="20261220180500 +0200" channel="RaiPremium.it">
     <title lang="it">Un papà quasi perfetto - S1E1 - Episodio 1</title>
     <desc lang="it">Il cinquantacinquenne Michele Salvi è un direttore di un supermercato. Da poco vedovo, Michele ha sei figli. Poco prima di Natale, il proprietario del supermercato avvisa Michele che sarà costretto a chiudere a causa della concorrenza sempre più forte, ma fortunatamente una holding spagnola acquista il possesso dell'attività, ponendo come direttore marketing Elena Melli. Tra Michele ed Elena inizierà una storia d'amore, sebbene la donna non sarà ben accetta dai figli dell'uomo.</desc>
   </programme>
-  <programme start="20261220180000 +0200" stop="20261220194000 +0200" channel="RaiPremium.it">
+  <programme start="20261220180500 +0200" stop="20261220194000 +0200" channel="RaiPremium.it">
     <title lang="it">Un papà quasi perfetto - S1E2 - Episodio 2</title>
     <desc lang="it">Il cinquantacinquenne Michele Salvi è un direttore di un supermercato. Da poco vedovo, Michele ha sei figli. Poco prima di Natale, il proprietario del supermercato avvisa Michele che sarà costretto a chiudere a causa della concorrenza sempre più forte, ma fortunatamente una holding spagnola acquista il possesso dell'attività, ponendo come direttore marketing Elena Melli. Tra Michele ed Elena inizierà una storia d'amore, sebbene la donna non sarà ben accetta dai figli dell'uomo.</desc>
   </programme>
@@ -2244,11 +2245,11 @@
     <title lang="it">Un papà quasi perfetto - S1E3 - Episodio 3</title>
     <desc lang="it">Il cinquantacinquenne Michele Salvi è un direttore di un supermercato. Da poco vedovo, Michele ha sei figli. Poco prima di Natale, il proprietario del supermercato avvisa Michele che sarà costretto a chiudere a causa della concorrenza sempre più forte, ma fortunatamente una holding spagnola acquista il possesso dell'attività, ponendo come direttore marketing Elena Melli. Tra Michele ed Elena inizierà una storia d'amore, sebbene la donna non sarà ben accetta dai figli dell'uomo.</desc>
   </programme>
-  <programme start="20261220212000 +0200" stop="20261220230000 +0200" channel="RaiPremium.it">
+  <programme start="20261220212000 +0200" stop="20261220230500 +0200" channel="RaiPremium.it">
     <title lang="it">Il Natale della mamma imperfetta</title>
     <desc lang="it">Si avvicina il Natale e Chiara Guerrieri, come tutte le mamme imperfette, è alle prese con i preparativi, i regali introvabili, le lotte con i genitori perfetti e l'organizzazione del cenone.</desc>
   </programme>
-  <programme start="20261220230000 +0200" stop="20261220234500 +0200" channel="RaiPremium.it">
+  <programme start="20261220230500 +0200" stop="20261220234500 +0200" channel="RaiPremium.it">
     <title lang="it">Il Paradiso delle Signore - Daily - S11E70</title>
     <desc lang="it">Elisa non ha alcuna intenzione di cedere ai ricatti di Nando Costa e cerca di infondere coraggio anche a Gianna. Proseguono le indagini sul furto al Paradiso: l'ispettore Marzoli interroga Lia sugli spostamenti di Carmine in galleria il giorno di Sant'Ambrogio e le rivela che l'uomo ha dei precedenti penali, ma lei non vuole credergli.</desc>
   </programme>
@@ -2608,76 +2609,92 @@
     <title lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDI</title>
     <desc lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDIO DIRETTA - , - ,</desc>
   </programme>
-  <programme start="20261219060000 +0200" stop="20261219062500 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
+  <programme start="20261219060000 +0200" stop="20261219061500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG PRIMO GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219062500 +0200" stop="20261219063000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO 24</title>
+  <programme start="20261219061500 +0200" stop="20261219063000 +0200" channel="RaiNews24.it">
+    <title lang="it">MATTINA 24 + METEO IN DIRETTA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219063000 +0200" stop="20261219064300 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO</title>
+  <programme start="20261219063000 +0200" stop="20261219064500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG PRIMO GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219064300 +0200" stop="20261219065500 +0200" channel="RaiNews24.it">
-    <title lang="it">CENTRAL PARK WEST</title>
+  <programme start="20261219064500 +0200" stop="20261219065700 +0200" channel="RaiNews24.it">
+    <title lang="it">MATTINA 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219065500 +0200" stop="20261219070000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO 24</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219070000 +0200" stop="20261219073000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219073000 +0200" stop="20261219080000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219080000 +0200" stop="20261219083000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG EDIZIONE PRINCIPALE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219083000 +0200" stop="20261219085600 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219085600 +0200" stop="20261219090000 +0200" channel="RaiNews24.it">
+  <programme start="20261219065700 +0200" stop="20261219070000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
+  <programme start="20261219070000 +0200" stop="20261219073000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + RASSEGNA STAMPA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219073000 +0200" stop="20261219074100 +0200" channel="RaiNews24.it">
+    <title lang="it">MATTINA 24</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219074100 +0200" stop="20261219075100 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA ESTERA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219075100 +0200" stop="20261219080000 +0200" channel="RaiNews24.it">
+    <title lang="it">MATTINA 24 + ISORADIO + METEO LIVE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219080000 +0200" stop="20261219082500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG EDIZIONE PRINCIPALE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219082500 +0200" stop="20261219083000 +0200" channel="RaiNews24.it">
+    <title lang="it">CISS</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219083000 +0200" stop="20261219085400 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA + OSPITE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219085400 +0200" stop="20261219090000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO 24</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
   <programme start="20261219090000 +0200" stop="20261219093000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI +TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219093000 +0200" stop="20261219100000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTI I FRUTTI EXTRA LARGE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219100000 +0200" stop="20261219102300 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219102300 +0200" stop="20261219103000 +0200" channel="RaiNews24.it">
-    <title lang="it">CCIS</title>
+  <programme start="20261219093000 +0200" stop="20261219094700 +0200" channel="RaiNews24.it">
+    <title lang="it">CRONACHE DALL'ITALIA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219094700 +0200" stop="20261219100000 +0200" channel="RaiNews24.it">
+    <title lang="it">REPLICA RASSEGNA ESTERA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219100000 +0200" stop="20261219103000 +0200" channel="RaiNews24.it">
+    <title lang="it">INSIDE 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219103000 +0200" stop="20261219110000 +0200" channel="RaiNews24.it">
-    <title lang="it">SULLA STRADA</title>
+    <title lang="it">INSIDE 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219110000 +0200" stop="20261219111000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + LIS + TG GIORNO</title>
+  <programme start="20261219110000 +0200" stop="20261219113000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219111000 +0200" stop="20261219113000 +0200" channel="RaiNews24.it">
-    <title lang="it">SAPORI E COLORI</title>
+  <programme start="20261219113000 +0200" stop="20261219113500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG LIS</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219113000 +0200" stop="20261219120000 +0200" channel="RaiNews24.it">
-    <title lang="it">IL PUNTO</title>
+  <programme start="20261219113500 +0200" stop="20261219115000 +0200" channel="RaiNews24.it">
+    <title lang="it">CRONACHE DALL'ITALIA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219115000 +0200" stop="20261219120000 +0200" channel="RaiNews24.it">
+    <title lang="it">FOCUS 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219120000 +0200" stop="20261219123000 +0200" channel="RaiNews24.it">
@@ -2688,28 +2705,24 @@
     <title lang="it">SPORT 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219130000 +0200" stop="20261219132600 +0200" channel="RaiNews24.it">
+  <programme start="20261219130000 +0200" stop="20261219132800 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219132600 +0200" stop="20261219133000 +0200" channel="RaiNews24.it">
+  <programme start="20261219132800 +0200" stop="20261219133000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219133000 +0200" stop="20261219134500 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+  <programme start="20261219133000 +0200" stop="20261219134100 +0200" channel="RaiNews24.it">
+    <title lang="it">TG IN INGLESE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219134500 +0200" stop="20261219140000 +0200" channel="RaiNews24.it">
-    <title lang="it">AR</title>
+  <programme start="20261219134100 +0200" stop="20261219140000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219140000 +0200" stop="20261219142500 +0200" channel="RaiNews24.it">
+  <programme start="20261219140000 +0200" stop="20261219143000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219142500 +0200" stop="20261219143000 +0200" channel="RaiNews24.it">
-    <title lang="it">NON SOLO 8 MARZO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219143000 +0200" stop="20261219144500 +0200" channel="RaiNews24.it">
@@ -2717,164 +2730,172 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219144500 +0200" stop="20261219150000 +0200" channel="RaiNews24.it">
-    <title lang="it">BASTA LA SALUTE</title>
+    <title lang="it">RUBRICA SUPERCINEMA + LA VIA DEI LIBRI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219150000 +0200" stop="20261219152100 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
+  <programme start="20261219150000 +0200" stop="20261219152700 +0200" channel="RaiNews24.it">
+    <title lang="it">POMERIGGIO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219152100 +0200" stop="20261219153000 +0200" channel="RaiNews24.it">
-    <title lang="it">SUPERCINEMA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219153000 +0200" stop="20261219160000 +0200" channel="RaiNews24.it">
-    <title lang="it">AMARCORD</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219160000 +0200" stop="20261219162500 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219162500 +0200" stop="20261219163000 +0200" channel="RaiNews24.it">
+  <programme start="20261219152700 +0200" stop="20261219153000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219163000 +0200" stop="20261219164500 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+  <programme start="20261219153000 +0200" stop="20261219155300 +0200" channel="RaiNews24.it">
+    <title lang="it">POMERIGGIO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219164500 +0200" stop="20261219170000 +0200" channel="RaiNews24.it">
-    <title lang="it">Altri Mondi - Puntata del 19/12/2026</title>
+  <programme start="20261219155300 +0200" stop="20261219160000 +0200" channel="RaiNews24.it">
+    <title lang="it">NON SOLO 8 MARZO</title>
     <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219160000 +0200" stop="20261219162300 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219162300 +0200" stop="20261219162600 +0200" channel="RaiNews24.it">
+    <title lang="it">TG UCRAINO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219162600 +0200" stop="20261219163000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219163000 +0200" stop="20261219170000 +0200" channel="RaiNews24.it">
+    <title lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIA</title>
+    <desc lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIAL ROOM - , - ,</desc>
   </programme>
   <programme start="20261219170000 +0200" stop="20261219173000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219173000 +0200" stop="20261219175500 +0200" channel="RaiNews24.it">
-    <title lang="it">24 MM</title>
+  <programme start="20261219173000 +0200" stop="20261219173400 +0200" channel="RaiNews24.it">
+    <title lang="it">SERA 24 ANTEPRIMA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219175500 +0200" stop="20261219180000 +0200" channel="RaiNews24.it">
-    <title lang="it">CCIS</title>
+  <programme start="20261219173400 +0200" stop="20261219180000 +0200" channel="RaiNews24.it">
+    <title lang="it">ECONOMIA 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219180000 +0200" stop="20261219182700 +0200" channel="RaiNews24.it">
-    <title lang="it">TG EDIZIONE PRINCIPALE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219182700 +0200" stop="20261219183000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO</title>
+  <programme start="20261219180000 +0200" stop="20261219183000 +0200" channel="RaiNews24.it">
+    <title lang="it">SERA 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219183000 +0200" stop="20261219190000 +0200" channel="RaiNews24.it">
-    <title lang="it">SPOTLIGHT</title>
+    <title lang="it">SERA 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219190000 +0200" stop="20261219193000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG SERA</title>
+    <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219193000 +0200" stop="20261219194500 +0200" channel="RaiNews24.it">
+  <programme start="20261219193000 +0200" stop="20261219194600 +0200" channel="RaiNews24.it">
+    <title lang="it">SERA 24 OFF</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219194600 +0200" stop="20261219200000 +0200" channel="RaiNews24.it">
     <title lang="it">RULLO SPORT 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219194500 +0200" stop="20261219200000 +0200" channel="RaiNews24.it">
-    <title lang="it">CENTRAL PARK WEST</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219200000 +0200" stop="20261219203000 +0200" channel="RaiNews24.it">
+  <programme start="20261219200000 +0200" stop="20261219202600 +0200" channel="RaiNews24.it">
     <title lang="it">TG LIS + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219203000 +0200" stop="20261219210000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTI I FRUTTI EXTRA LARGE</title>
+  <programme start="20261219202600 +0200" stop="20261219203000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219210000 +0200" stop="20261219212400 +0200" channel="RaiNews24.it">
+  <programme start="20261219203000 +0200" stop="20261219204400 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG SERA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219204400 +0200" stop="20261219210000 +0200" channel="RaiNews24.it">
+    <title lang="it">RUBRICA SUPERCINEMA + LA VIA DEI LIBRI</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261219210000 +0200" stop="20261219213000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219212400 +0200" stop="20261219213000 +0200" channel="RaiNews24.it">
-    <title lang="it">GLI IMPERDIBILI</title>
+  <programme start="20261219213000 +0200" stop="20261219214500 +0200" channel="RaiNews24.it">
+    <title lang="it">WORLD 24 - I REPORTAGE DI RAINEWS24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219213000 +0200" stop="20261219220000 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG BREVE</title>
+  <programme start="20261219214500 +0200" stop="20261219220000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219220000 +0200" stop="20261219220300 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219220300 +0200" stop="20261219223000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+  <programme start="20261219220000 +0200" stop="20261219223000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219223000 +0200" stop="20261219230000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+    <title lang="it">AMARCORD</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219230000 +0200" stop="20261219231500 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG SERA BREVE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261219231500 +0200" stop="20261219233000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+  <programme start="20261219230000 +0200" stop="20261219233000 +0200" channel="RaiNews24.it">
+    <title lang="it">NOTTE 24 - RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261219233000 +0200" stop="20261220000000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+    <title lang="it">NOTTE 24 - RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220000000 +0200" stop="20261220002600 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE</title>
+  <programme start="20261220000000 +0200" stop="20261220002700 +0200" channel="RaiNews24.it">
+    <title lang="it">TG EDIZIONE PRINCIPALE CON GERENZA</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220002600 +0200" stop="20261220003000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO AM</title>
+  <programme start="20261220002700 +0200" stop="20261220003000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220003000 +0200" stop="20261220004500 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE</title>
-  </programme>
-  <programme start="20261220004500 +0200" stop="20261220010000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA breve</title>
+  <programme start="20261220003000 +0200" stop="20261220010000 +0200" channel="RaiNews24.it">
+    <title lang="it">AMARCORD</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220010000 +0200" stop="20261220013000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA (6 minuti)</title>
+    <title lang="it">TG NOTTE + RASSEGNA STAMPA BREVE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220013000 +0200" stop="20261220020000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTI I FRUTTI EXTRALARGE</title>
+    <title lang="it">FOCUS 24</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220020000 +0200" stop="20261220023000 +0200" channel="RaiNews24.it">
     <title lang="it">TG NOTTE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220023000 +0200" stop="20261220030000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA (15 minuti)</title>
+  <programme start="20261220023000 +0200" stop="20261220024500 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA BREVE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220030000 +0200" stop="20261220030300 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI</title>
+  <programme start="20261220024500 +0200" stop="20261220030000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI BREVE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220030300 +0200" stop="20261220033000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+  <programme start="20261220030000 +0200" stop="20261220031500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG NOTTE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220033000 +0200" stop="20261220040000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+  <programme start="20261220031500 +0200" stop="20261220040000 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA LUNGA - REPLICA DELLE 23</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220040000 +0200" stop="20261220043000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA (6 minuti)</title>
+    <title lang="it">TG NOTTE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220043000 +0200" stop="20261220050000 +0200" channel="RaiNews24.it">
-    <title lang="it">SULLA STRADA</title>
+    <title lang="it">RASSEGNA STAMPA + FOCUS</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261220050000 +0200" stop="20261220051500 +0200" channel="RaiNews24.it">
+  <programme start="20261220050000 +0200" stop="20261220053000 +0200" channel="RaiNews24.it">
     <title lang="it">TG ALBA</title>
-  </programme>
-  <programme start="20261220051500 +0200" stop="20261220053000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220053000 +0200" stop="20261220060000 +0200" channel="RaiNews24.it">
-    <title lang="it">LA SFIDA DELLA CURA</title>
+    <title lang="it">FOCUS 24</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261220060000 +0200" stop="20261220062500 +0200" channel="RaiNews24.it">
     <title lang="it">NEWS + TITOLI</title>
@@ -3112,15 +3133,15 @@
     <title lang="it">Combinata nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: Team Event misto - Fondo</title>
     <desc lang="it">La gara a squadre miste si conclude a Lago di Tesero con la staffetta di sci di fondo sui 15 km. Le nazionali partono con i distacchi maturati nel salto e si sfidano su quattro frazioni da 5, 2,5, 2,5 e 5 km.</desc>
   </programme>
-  <programme start="20261218060000 +0200" stop="20261218075000 +0200" channel="RaiSport.it">
+  <programme start="20261218060000 +0200" stop="20261218074500 +0200" channel="RaiSport.it">
     <title lang="it">Tiro a Volo: Coppa del Mondo 2026 - Finali: Skeet maschile e femminile</title>
     <desc lang="it">A Roma va in scena l'atto conclusivo della Coppa del Mondo di tiro a volo nello Skeet. I migliori specialisti internazionali si sfidano nelle finali femminile e maschile per conquistare il titolo della World Cup Final 2026.</desc>
   </programme>
-  <programme start="20261218075000 +0200" stop="20261218091000 +0200" channel="RaiSport.it">
+  <programme start="20261218074500 +0200" stop="20261218090500 +0200" channel="RaiSport.it">
     <title lang="it">Snowboard: Coppa del Mondo 2026-2027 - Carezza: Slalom Gigante Parallelo</title>
     <desc lang="it">A Carezza va in scena lo slalom gigante parallelo di Coppa del Mondo 2026-2027. Uomini e donne si sfidano nei duelli a eliminazione diretta sulle due piste parallele, con velocità e precisione decisive fino alle finali.</desc>
   </programme>
-  <programme start="20261218091000 +0200" stop="20261218100500 +0200" channel="RaiSport.it">
+  <programme start="20261218090500 +0200" stop="20261218100500 +0200" channel="RaiSport.it">
     <title lang="it">Atletica - Europei di Cross 2026</title>
     <desc lang="it">A Belgrado va in scena l'edizione 2026 degli Europei di Cross. Sul percorso del Friendship Park i migliori specialisti continentali si sfidano nelle gare U20, U23 e senior, oltre alla staffetta mista, per i titoli europei individuali e a squadre.</desc>
   </programme>
@@ -3128,17 +3149,21 @@
     <title lang="it">Salto con gli sci: Coppa del Mondo 2026-2027 - Titisee-Neustadt: Gara individuale maschile</title>
     <desc lang="it">A Titisee-Neustadt va in scena la gara individuale maschile di Coppa del Mondo. Sul trampolino lungo Hochfirstschanze i migliori saltatori si sfidano sulle due serie di salti per conquistare la vittoria nella tappa tedesca.</desc>
   </programme>
-  <programme start="20261218103000 +0200" stop="20261218121500 +0200" channel="RaiSport.it">
+  <programme start="20261218103000 +0200" stop="20261218121000 +0200" channel="RaiSport.it">
     <title lang="it">Freestyle: Coppa del Mondo 2026/27 - San Candido: Ski Cross (gara 1)</title>
     <desc lang="it">A San Candido va in scena la prima gara di Ski Cross della tappa di Coppa del Mondo 2026-2027. Uomini e donne si sfidano nelle batterie a eliminazione diretta fino alle finali, lungo il tecnico tracciato delle 3 Zinnen Dolomites.</desc>
   </programme>
-  <programme start="20261218121500 +0200" stop="20261218125000 +0200" channel="RaiSport.it">
+  <programme start="20261218121000 +0200" stop="20261218130000 +0200" channel="RaiSport.it">
     <title lang="it">La Rosa del Calcio del 15/12/2026</title>
     <desc lang="it">Una rubrica dedicata alla Serie A Femminile, con approfondimenti, protagoniste e temi principali del massimo campionato italiano.</desc>
   </programme>
-  <programme start="20261218125000 +0200" stop="20261218133000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Val Gardena: Super G (seconda parte)</title>
-    <desc lang="it">Prosegue in Val Gardena il Super-G maschile di Coppa del Mondo. Sulla Saslong entrano in pista gli ultimi atleti al via, nella parte conclusiva della gara che assegna la vittoria della tappa.</desc>
+  <programme start="20261218130000 +0200" stop="20261218131500 +0200" channel="RaiSport.it">
+    <title lang="it">Flora Tabanelli</title>
+    <desc lang="it">Flora Tabanelli, campionessa di freestyle, racconta l'impresa olimpica di Milano-Cortina 2026 (bronzo nella specialità "Big Air" a 18 anni, prima medaglia olimpica italiana di sempre in questo sport) ottenuta tre mesi dopo la rottura di un legamento crociato del ginocchio. Lo fa nel giorno del suo 19esimo compleanno.</desc>
+  </programme>
+  <programme start="20261218131500 +0200" stop="20261218133000 +0200" channel="RaiSport.it">
+    <title lang="it">Chiara Pellacani</title>
+    <desc lang="it">Chiara Pellacani, la regina dei tuffi, si racconta in esclusiva dopo i 5 ori vinti in estate all'Europeo di Parigi. La famiglia, gli amici, il fidanzato, l'esperienza in America dove vive e lavora da cinque anni.    </desc>
   </programme>
   <programme start="20261218133000 +0200" stop="20261218141000 +0200" channel="RaiSport.it">
     <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Discesa femminile (1a manche)</title>
@@ -3156,15 +3181,12 @@
     <desc lang="it">A Cortina va in scena la seconda e decisiva manche della gara femminile di Coppa del Mondo di bob. Dopo i distacchi maturati nella prima discesa, le atlete si giocano la vittoria sul tracciato dello Sliding Centre.</desc>
   </programme>
   <programme start="20261218155000 +0200" stop="20261218170000 +0200" channel="RaiSport.it">
-    <title lang="it">Speciale TG Sport: Paladino d'Oro 2026</title>
-    <desc lang="it">Paladino d'Oro </desc>
+    <title lang="it">Speciale TG Sport - Paladino d'Oro Film Festival 2026</title>
+    <desc lang="it">Dal Teatro Politeama Garibaldi di Palermo, serata finale della 46a edizione del premio più antico dedicato al cinema sportivo, nato da un'idea di Vito Maggio e Sandro Ciotti.</desc>
   </programme>
-  <programme start="20261218170000 +0200" stop="20261218180500 +0200" channel="RaiSport.it">
+  <programme start="20261218170000 +0200" stop="20261218181000 +0200" channel="RaiSport.it">
     <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Skeleton femminile (1a manche)</title>
     <desc lang="it">A Cortina va in scena la prima manche della gara femminile di Coppa del Mondo di skeleton. Sulla pista olimpica Eugenio Monti le atlete cercano subito una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
-  </programme>
-  <programme start="20261218180500 +0200" stop="20261218181000 +0200" channel="RaiSport.it">
-    <title lang="it">Gli Imperdibili</title>
   </programme>
   <programme start="20261218181000 +0200" stop="20261218184500 +0200" channel="RaiSport.it">
     <title lang="it">Combinata nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: Team Event misto - Fondo</title>
@@ -3186,15 +3208,15 @@
     <title lang="it">Pugilato: Titolo WBC International Silver Pesi mosca: Mancosu vs. Bohórquez</title>
     <desc lang="it">A Calangianus Nicola Mancosu affronta il colombiano Julián Bohórquez per il titolo International Silver WBC dei pesi mosca. Il pugile sardo, ex campione italiano dei gallo, cerca una vittoria prestigiosa sulla distanza delle dieci riprese davanti al pubblico di casa.</desc>
   </programme>
-  <programme start="20261218233000 +0200" stop="20261219001500 +0200" channel="RaiSport.it">
+  <programme start="20261218233000 +0200" stop="20261219003000 +0200" channel="RaiSport.it">
     <title lang="it">Sportabilia del 18/12/2026</title>
     <desc lang="it">In questa puntata SportAbilia celebra l'impresa di Donato Telesca: in Bahrein, l'atleta lucano è il primo italiano a conquistare il titolo di campione del mondo nel sollevamento pesi. Poi si parla di surf con Chiara Bordi, ospite in studio, che ci racconta il suo bronzo all'esordio mondiale, ma anche la sua vita da attrice, tra spettacolo e televisione. Dalle onde alla neve, si apre una ricca pagina di sport invernali: dalle imminenti Deaflympics, con il capo delegazione azzurro Fabio Gelsomino, alla promozione dell'Italia del curling ai mondiali A, che ci racconta Orietta Bertò, fino ai successi della nazionale di snowboard, firmati Perathoner e Luchini, e al record del tenente colonnello Gianfranco Paglia nello sci di fondo. Infine, spazio anche per l'Inclusive Padel Tour, promosso da Alessandro Ossola, che ha fatto tappa a Milano.</desc>
   </programme>
-  <programme start="20261219001500 +0200" stop="20261219011500 +0200" channel="RaiSport.it">
+  <programme start="20261219003000 +0200" stop="20261219013000 +0200" channel="RaiSport.it">
     <title lang="it">Sci Alpino: Coppa Europa 2026-2027 - Obereggen: Slalom maschile (1a manche)</title>
     <desc lang="it">A Obereggen va in scena la prima manche dello slalom maschile di Coppa Europa. Sulla pista altoatesina gli specialisti cercano subito un buon piazzamento per presentarsi nelle migliori condizioni alla seconda manche decisiva.</desc>
   </programme>
-  <programme start="20261219011500 +0200" stop="20261219023000 +0200" channel="RaiSport.it">
+  <programme start="20261219013000 +0200" stop="20261219023000 +0200" channel="RaiSport.it">
     <title lang="it">Sci Alpino: Coppa Europa 2026-2027 - Obereggen: Slalom maschile (2a manche)</title>
     <desc lang="it">A Obereggen va in scena la seconda manche dello slalom maschile di Coppa Europa. Dopo i distacchi maturati nella prima prova, gli specialisti si giocano la vittoria nella manche decisiva sulla pista altoatesina.</desc>
   </programme>
@@ -3211,101 +3233,97 @@
     <desc lang="it">Nella 19ª giornata della Serie C 2026-2027, Scafatese e Savoia si affrontano in una nuova sfida del Girone C. I padroni di casa cercano il riscatto dopo le ultime due sconfitte, mentre il Savoia vuole dare continuità al pareggio spettacolare contro il Catania.</desc>
   </programme>
   <programme start="20261219060000 +0200" stop="20261219070000 +0200" channel="RaiSport.it">
-    <title lang="it">Passaggi</title>
-    <desc lang="it">Passaggi</desc>
+    <title lang="it">Passaggi del 18/12/2026</title>
+    <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere.</desc>
   </programme>
-  <programme start="20261219070000 +0200" stop="20261219073000 +0200" channel="RaiSport.it">
-    <title lang="it">Combinata Nordica: Coppa del Mondo 2026/27 - Val di Fiemme Sci di Fondo - gara 3 (Squadre Miste)</title>
-    <desc lang="it">Combinata Nordica: Coppa del Mondo 2026/27 - Val di Fiemme Sci di Fondo - gara 3 (Squadre Miste)</desc>
+  <programme start="20261219070000 +0200" stop="20261219074500 +0200" channel="RaiSport.it">
+    <title lang="it">Combinata nordica: Coppa del Mondo 2026-2027 - Val di Fiemme: Team Event misto - Fondo</title>
+    <desc lang="it">La gara a squadre miste si conclude a Lago di Tesero con la staffetta di sci di fondo sui 15 km. Le nazionali partono con i distacchi maturati nel salto e si sfidano su quattro frazioni da 5, 2,5, 2,5 e 5 km.</desc>
   </programme>
-  <programme start="20261219073000 +0200" stop="20261219083000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 1a manche</desc>
+  <programme start="20261219074500 +0200" stop="20261219083000 +0200" channel="RaiSport.it">
+    <title lang="it">Sci Alpino: Coppa Europa 2026-2027 - Obereggen: Slalom maschile (1a manche)</title>
+    <desc lang="it">A Obereggen va in scena la prima manche dello slalom maschile di Coppa Europa. Sulla pista altoatesina gli specialisti cercano subito un buon piazzamento per presentarsi nelle migliori condizioni alla seconda manche decisiva.</desc>
   </programme>
   <programme start="20261219083000 +0200" stop="20261219093000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa Europa Obereggen: Slalom maschile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa Europa 2026-2027 - Obereggen: Slalom maschile (2a manche)</title>
+    <desc lang="it">A Obereggen va in scena la seconda manche dello slalom maschile di Coppa Europa. Dopo i distacchi maturati nella prima prova, gli specialisti si giocano la vittoria nella manche decisiva sulla pista altoatesina.</desc>
   </programme>
   <programme start="20261219093000 +0200" stop="20261219100000 +0200" channel="RaiSport.it">
-    <title lang="it">Salto con gli sci: Coppa del Mondo 2026/27 - Titisee-Neustadt gara 3</title>
-    <desc lang="it">Salto con gli sci: Coppa del Mondo 2026/27 - Titisee-Neustadt gara 3</desc>
+    <title lang="it">Salto con gli sci: Coppa del Mondo 2026-2027 - Titisee-Neustadt: Gara individuale maschile</title>
+    <desc lang="it">A Titisee-Neustadt va in scena la gara individuale maschile di Coppa del Mondo. Sul trampolino lungo Hochfirstschanze i migliori saltatori si sfidano sulle due serie di salti per conquistare la vittoria nella tappa tedesca.</desc>
   </programme>
   <programme start="20261219100000 +0200" stop="20261219111000 +0200" channel="RaiSport.it">
-    <title lang="it">Skeleton. Coppa del Mondo Cortina: Discesa maschile - 1a manche</title>
-    <desc lang="it">Skeleton. Coppa del Mondo Cortina: Discesa maschile - 1a manche</desc>
+    <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Discesa maschile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche della gara maschile di Coppa del Mondo di skeleton. Sulla pista olimpica Eugenio Monti gli atleti cercano subito una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
-  <programme start="20261219111000 +0200" stop="20261219113000 +0200" channel="RaiSport.it">
+  <programme start="20261219111000 +0200" stop="20261219114500 +0200" channel="RaiSport.it">
+    <title lang="it">Ciclocross: Ciclocross del Brenta 2026 - Trofeo Morbiato</title>
+    <desc lang="it">A San Pietro in Gu va in scena l'11ª edizione del Ciclocross del Brenta - Trofeo Morbiato, inserita nel calendario internazionale UCI e valida come prova del Selle SMP Master Cross. Sul tracciato veneto si sfidano le categorie Open e Juniores maschili e femminili in una giornata di grande ciclocross.</desc>
+  </programme>
+  <programme start="20261219114500 +0200" stop="20261219124500 +0200" channel="RaiSport.it">
+    <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Discesa maschile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche della gara maschile di Coppa del Mondo di skeleton. Dopo i distacchi maturati nella prima discesa, gli atleti si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
+  </programme>
+  <programme start="20261219124500 +0200" stop="20261219130000 +0200" channel="RaiSport.it">
     <title lang="it">Memory</title>
     <desc lang="it">Memory - Rai Sport</desc>
   </programme>
-  <programme start="20261219113000 +0200" stop="20261219123000 +0200" channel="RaiSport.it">
-    <title lang="it">Skeleton. Coppa del Mondo Cortina: Discesa maschile - 2a manche</title>
-    <desc lang="it">Skeleton. Coppa del Mondo Cortina: Discesa maschile - 2a manche</desc>
-  </programme>
-  <programme start="20261219123000 +0200" stop="20261219130000 +0200" channel="RaiSport.it">
-    <title lang="it">Ciclocross 11° Ciclocross del Brenta (3a prova Master)</title>
-    <desc lang="it">Ciclocross 11° Ciclocross del Brenta (3a prova Master)</desc>
-  </programme>
-  <programme start="20261219130000 +0200" stop="20261219134500 +0200" channel="RaiSport.it">
+  <programme start="20261219130000 +0200" stop="20261219133000 +0200" channel="RaiSport.it">
     <title lang="it">Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile</title>
     <desc lang="it">Sci Alpino. Coppa del Mondo Val Gardena: Discesa maschile</desc>
   </programme>
-  <programme start="20261219134500 +0200" stop="20261219140000 +0200" channel="RaiSport.it">
-    <title lang="it">Memory</title>
-    <desc lang="it">Memory - Rai Sport</desc>
+  <programme start="20261219133000 +0200" stop="20261219142000 +0200" channel="RaiSport.it">
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 maschile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
-  <programme start="20261219140000 +0200" stop="20261219145000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa maschile - 1a manche</title>
-    <desc lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa maschile - 1a manche</desc>
-  </programme>
-  <programme start="20261219145000 +0200" stop="20261219145500 +0200" channel="RaiSport.it">
+  <programme start="20261219142000 +0200" stop="20261219142500 +0200" channel="RaiSport.it">
     <title lang="it">Gli Imperdibili</title>
   </programme>
-  <programme start="20261219145500 +0200" stop="20261219153000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Femminile - 1a manche</title>
-    <desc lang="it">Bob: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Femminile - 1a manche</desc>
+  <programme start="20261219142500 +0200" stop="20261219150000 +0200" channel="RaiSport.it">
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 femminile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
-  <programme start="20261219153000 +0200" stop="20261219162000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa maschile - 2a manche</title>
-    <desc lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa maschile - 2a manche</desc>
+  <programme start="20261219150000 +0200" stop="20261219155500 +0200" channel="RaiSport.it">
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
-  <programme start="20261219162000 +0200" stop="20261219170000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Femminile - 2a manche</title>
-    <desc lang="it">Bob: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Femminile - 2a manche</desc>
+  <programme start="20261219155500 +0200" stop="20261219170000 +0200" channel="RaiSport.it">
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 femminile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261219170000 +0200" stop="20261219180000 +0200" channel="RaiSport.it">
-    <title lang="it">Skeleton. Coppa del Mondo Cortina: Team </title>
-    <desc lang="it">Skeleton. Coppa del Mondo Cortina: Team Event</desc>
+    <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Mixed Team</title>
+    <desc lang="it">A Cortina va in scena il Mixed Team di Coppa del Mondo di skeleton. Sulla pista olimpica Eugenio Monti le coppie composte da un uomo e una donna si sfidano in una prova a squadre, con la somma dei tempi decisiva per la classifica finale.</desc>
   </programme>
   <programme start="20261219180000 +0200" stop="20261219200000 +0200" channel="RaiSport.it">
-    <title lang="it">Nuoto. ISL All Star Match Londra</title>
-    <desc lang="it">Nuoto. ISL All Star Match Londra</desc>
+    <title lang="it">Nuoto: ISL All-Star Match 2026</title>
+    <desc lang="it">Al London Aquatics Centre va in scena l'ISL All-Star Match 2026, una spettacolare sfida a squadre tra Europe, USA, Commonwealth e Intercontinental. I migliori nuotatori internazionali si affrontano in 41 gare tutte decisive, con ogni risultato che assegna punti alla propria squadra.</desc>
   </programme>
   <programme start="20261219200000 +0200" stop="20261219202000 +0200" channel="RaiSport.it">
-    <title lang="it">Memory</title>
-    <desc lang="it">Memory - Rai Sport</desc>
+    <title lang="it">Passaggi Replay - Il volo di Flora</title>
+    <desc lang="it">Passaggi Replay - Il volo di Flora</desc>
   </programme>
   <programme start="20261219202000 +0200" stop="20261219230000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallavolo. Serie A1 Fineco - 15a g.ta Brescia - Chieri</title>
-    <desc lang="it">Pallavolo. Serie A1 Fineco - 15a g.ta Brescia - Chieri</desc>
+    <title lang="it">Pallavolo: Serie A1 Fineco 2026-2027 - 15a giornata: Banca Valsabbina Brescia - Reale Mutua Chieri</title>
+    <desc lang="it">Nella 15ª giornata della Serie A1 Fineco 2026-2027, Banca Valsabbina Millenium Brescia e Reale Mutua Fenera Chieri si affrontano in una nuova sfida del massimo campionato italiano di pallavolo femminile.</desc>
   </programme>
-  <programme start="20261219230000 +0200" stop="20261220003000 +0200" channel="RaiSport.it">
-    <title lang="it">Freestyle. Coppa del Mondo San Candido: Ski Cross - gara 1</title>
-    <desc lang="it">Freestyle. Coppa del Mondo San Candido: Ski Cross - gara 1</desc>
+  <programme start="20261219230000 +0200" stop="20261220003500 +0200" channel="RaiSport.it">
+    <title lang="it">Freestyle: Coppa del Mondo 2026/27 - San Candido: Ski Cross (gara 1)</title>
+    <desc lang="it">A San Candido va in scena la prima gara di Ski Cross della tappa di Coppa del Mondo 2026-2027. Uomini e donne si sfidano nelle batterie a eliminazione diretta fino alle finali, lungo il tecnico tracciato delle 3 Zinnen Dolomites.</desc>
   </programme>
-  <programme start="20261220003000 +0200" stop="20261220023000 +0200" channel="RaiSport.it">
+  <programme start="20261220003500 +0200" stop="20261220023500 +0200" channel="RaiSport.it">
     <title lang="it">Snowboard. Coppa del Mondo Copper: Halfpipe</title>
     <desc lang="it">Snowboard. Coppa del Mondo Copper: Halfpipe</desc>
   </programme>
-  <programme start="20261220023000 +0200" stop="20261220032000 +0200" channel="RaiSport.it">
+  <programme start="20261220023500 +0200" stop="20261220032000 +0200" channel="RaiSport.it">
     <title lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 1a manche</title>
     <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 1a manche</desc>
   </programme>
-  <programme start="20261220032000 +0200" stop="20261220041000 +0200" channel="RaiSport.it">
+  <programme start="20261220032000 +0200" stop="20261220041500 +0200" channel="RaiSport.it">
     <title lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</title>
     <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</desc>
   </programme>
-  <programme start="20261220041000 +0200" stop="20261220060000 +0200" channel="RaiSport.it">
+  <programme start="20261220041500 +0200" stop="20261220060000 +0200" channel="RaiSport.it">
     <title lang="it">Nuoto: ISL All Star Match Londra</title>
     <desc lang="it">Nuoto: ISL All Star Match Londra</desc>
   </programme>
@@ -3411,7 +3429,7 @@
   </programme>
   <programme start="20261218103500 +0200" stop="20261218120000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">RADIO2 SOCIAL CLUB</title>
-    <desc lang="it">Con Luca Barbarossa e Ema Stokholma. Regia di Alessandro Provenzano. A cura di Elena Maria Russo e Roberta Bellei.</desc>
+    <desc lang="it">Con Luca Barbarossa e Ema Stokholma. Regia di Alessandro Provenzano. A cura di Elena Maria Russo e Roberta Bellei. Ospiti: Amedeo Minghi, Pif, Alessandra Mastronardi, Saverio Raimondo</desc>
   </programme>
   <programme start="20261218120000 +0200" stop="20261218125500 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">RADIO2 STAI SERENA</title>
@@ -3425,8 +3443,8 @@
     <title lang="it">GR 2</title>
   </programme>
   <programme start="20261218134500 +0200" stop="20261218143000 +0200" channel="RaiRadio2Visual.it">
-    <title lang="it">LA PENNICANZA</title>
-    <desc lang="it">Con Rosario Fiorello e Fabrizio Biggio. Regia audio di Marco Lolli. Regia video di Piergiorgio Camilli. A cura di Elena Maria Russo e Roberto Buttinelli</desc>
+    <title lang="it">La Pennicanza - Puntata del 18/12/2026</title>
+    <desc lang="it">Lo show di Radio2 con Rosario Fiorello e Fabrizio Biggio.</desc>
   </programme>
   <programme start="20261218143000 +0200" stop="20261218153000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">RADIO2 MUSIC ROOM</title>
@@ -3455,7 +3473,7 @@
     <desc lang="it">Con Filippo Solibello e Cinzia Bancone. Regia di Luca Micheli. A cura di Fabrizia Brunati.</desc>
   </programme>
   <programme start="20261218210000 +0200" stop="20261218220000 +0200" channel="RaiRadio2Visual.it">
-    <title lang="it">RADIO2 LIVE - DITONELLAPIAGA</title>
+    <title lang="it">Ditonellapiaga a Radio2 Live</title>
     <desc lang="it">Con Gino Castaldo e Martina Di Florio.  Regia audio di Marco Lolli. Regia video di Mauro Sebastianelli. A cura di Patrizia Critelli.</desc>
   </programme>
   <programme start="20261218220000 +0200" stop="20261218230000 +0200" channel="RaiRadio2Visual.it">

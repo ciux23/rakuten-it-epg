@@ -12,29 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261218003000 +0200" stop="20261218041025 +0200" channel="pluto_film_tv">
+  <programme start="20261218103000 +0200" stop="20261218131240 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218041025 +0200" stop="20261218062125 +0200" channel="pluto_film_tv">
-    <title lang="it">Rigenerazione: Rigenerazione</title>
-    <desc lang="it">Tratto dall’omonimo romanzo di Pat Barker, “Rigenerazione” narra la storia di alcuni soldati reduci della Prima Guerra Mondiale ricoverati presso un istituto psichiatrico per disturbi emotivi.</desc>
-  </programme>
-  <programme start="20261218062125 +0200" stop="20261218080325 +0200" channel="pluto_film_tv">
-    <title lang="it">La signora Dalloway</title>
-    <desc lang="it">Clarissa Dalloway, un'attempata signora di Londra, riflette riguardo la propria vita e sulle decisioni prese ingenuamente.</desc>
-  </programme>
-  <programme start="20261218080325 +0200" stop="20261218093745 +0200" channel="pluto_film_tv">
-    <title lang="it">The Girl in the Book</title>
-    <desc lang="it">Alice è un’aspirante scrittrice che non ha la vita che sognava anche a causa di un trauma personale. Sarà forzata a confrontarsi con il celebre scrittore Milan che, 15 anni prima, la sfruttò per il suo libro e abusò di lei.</desc>
-  </programme>
-  <programme start="20261218093745 +0200" stop="20261218112740 +0200" channel="pluto_film_tv">
-    <title lang="it">Un po' per caso, un po' per desiderio</title>
-    <desc lang="it">Parigi: i destini di alcune persone si incrociano. Una ragazza cerca lavoro, un concertista è in crisi, un collezionista vuole vendere tutto, un’attrice cerca il ruolo perfetto e un regista americano la sua musa.</desc>
-  </programme>
-  <programme start="20261218112740 +0200" stop="20261218131240 +0200" channel="pluto_film_tv">
-    <title lang="it">Love shooting</title>
-    <desc lang="it">Charlie è un produttore cinematografico che si lascia convincere a realizzare un film su Benjamin Disraeli, a patto che il protagonista sia un attore di grande fama che però verrà rapito, costringendo Charlie ad escogitare una soluzione creativa.</desc>
   </programme>
   <programme start="20261218131240 +0200" stop="20261218151140 +0200" channel="pluto_film_tv">
     <title lang="it">Draft Day</title>
@@ -76,45 +56,37 @@
     <title lang="it">Freaks</title>
     <desc lang="it">Chloe è una bambina tenuta segregata in casa dal padre convinto che all'esterno si stia consumando un apocalisse.  La ragazzina attende con impazienza il giorno in cui potrà finalmente vivere una vita normale.</desc>
   </programme>
-  <programme start="20261219071758 +0200" stop="20261219123000 +0200" channel="pluto_film_tv">
+  <programme start="20261219071758 +0200" stop="20261219094358 +0200" channel="pluto_film_tv">
+    <title lang="it">Rob-B-Hood - Tre Rapinatori e un Bebè</title>
+    <desc lang="it">Thongs e Octopus accettano un lavoro dal loro padrone di casa, in cambio di una lauta ricompensa: rapire un bambino. Ben presto, il bebè risveglia forti sentimenti paterni nei due truffatori, portando a complicazioni quando si tratta di riconsegnarlo.</desc>
+  </programme>
+  <programme start="20261219094358 +0200" stop="20261219113858 +0200" channel="pluto_film_tv">
+    <title lang="it">Se Permetti Non Parlarmi Di Bambini</title>
+    <desc lang="it">Da quando si è separato, Gabriel non ha fatto altro che pensare a sua figlia Sofia. Un giorno si presenta al suo negozio di musica Vicky, una donna del suo passato, oggi più affascinante che mai, a cui però non piacciono i bambini.</desc>
+  </programme>
+  <programme start="20261219113858 +0200" stop="20261219140402 +0200" channel="pluto_film_tv">
+    <title lang="it">The Promise</title>
+    <desc lang="it">Un triangolo amoroso sullo sfondo del conflitto armeno</desc>
+  </programme>
+  <programme start="20261219140402 +0200" stop="20261219162302 +0200" channel="pluto_film_tv">
+    <title lang="it">Verso il Sole</title>
+    <desc lang="it">Blue è un giovane navajo che sta scontando una duplice condanna ed è affetto da un tumore incurabile che non gli lascia scampo.</desc>
+  </programme>
+  <programme start="20261219162302 +0200" stop="20261219223000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261219123000 +0200" stop="20261220003000 +0200" channel="pluto_film_tv">
+  <programme start="20261219223000 +0200" stop="20261220103000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261220003000 +0200" stop="20261220063000 +0200" channel="pluto_film_tv">
+  <programme start="20261220103000 +0200" stop="20261220163000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261218003000 +0200" stop="20261218042402 +0200" channel="pluto_film_azione">
+  <programme start="20261218103000 +0200" stop="20261218143512 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218042402 +0200" stop="20261218055502 +0200" channel="pluto_film_azione">
-    <title lang="it">Rampage</title>
-    <desc lang="it">In un paesino dell'Oregon, il giovane Bill Williamson ha pianificato di diventare il killer più sanguinario della storia. Si procura così armi e una moderna armatura per tutto il corpo in Kevlar.</desc>
-  </programme>
-  <programme start="20261218055502 +0200" stop="20261218073202 +0200" channel="pluto_film_azione">
-    <title lang="it">Break: Trappola Di Ghiaccio</title>
-    <desc lang="it">Un gruppo di amici è pronto a celebrare la notte di Capodanno dentro una funivia, ma quella che doveva essere un’indimenticabile avventura si tramuta presto in un incubo senza fine. Quando la funivia si rompe, i ragazzi rimangono sospesi nel vuoto.</desc>
-  </programme>
-  <programme start="20261218073202 +0200" stop="20261218082808 +0200" channel="pluto_film_azione">
-    <title lang="it">Lupin the 3rd: Ishikawa Goemon. Getto di sangue</title>
-    <desc lang="it">Il giovane Goemon diventa guardia del corpo di un boss della malavita, ma un avversario implacabile lo uccide. Per salvare il proprio onore, il samurai deve affrontare una sanguinosa sfida mettendo in gioco la propria vita.</desc>
-  </programme>
-  <programme start="20261218082808 +0200" stop="20261218101124 +0200" channel="pluto_film_azione">
-    <title lang="it">Jack Hunter e la tomba di Akhenaton</title>
-    <desc lang="it">Mentre è sulle tracce del tesoro di Ugarit, Jack Hunter si reca in Turchia, dove viene informato su un presunto complotto tra americani e mafiosi russi per impossessarsi della Stella del Cielo, un artefatto dagli straordinari poteri.</desc>
-  </programme>
-  <programme start="20261218101124 +0200" stop="20261218125917 +0200" channel="pluto_film_azione">
-    <title lang="it">Noryang</title>
-    <desc lang="it">Inverno del 1598, la storia dell'ultima battaglia navale di Yi Sun-shin durante l'invasione giapponese della Corea, avvenuta nello stretto di Noryang.</desc>
-  </programme>
-  <programme start="20261218125917 +0200" stop="20261218143512 +0200" channel="pluto_film_azione">
-    <title lang="it">Duello tra i Ghiacci</title>
-    <desc lang="it">Durante la corsa all'oro dell'Alaska del 1800, un cacciatore inuit nativo cerca di salvare la sua casa ancestrale da uno spietato barone della terra.</desc>
   </programme>
   <programme start="20261218143512 +0200" stop="20261218162212 +0200" channel="pluto_film_azione">
     <title lang="it">Abduction</title>
@@ -152,69 +124,45 @@
     <title lang="it">Prisoners of the Ghostland</title>
     <desc lang="it">Hero, uno spietato rapinatore di banche, viene fatto uscire di prigione da Il Governatore. In cambio Hero dovrà salvare Berenice, nipote de Il Governatore, tenuta in ostaggio in un oscuro universo soprannaturale: Ghostland.</desc>
   </programme>
-  <programme start="20261219074726 +0200" stop="20261219123000 +0200" channel="pluto_film_azione">
+  <programme start="20261219074726 +0200" stop="20261219092321 +0200" channel="pluto_film_azione">
+    <title lang="it">Duello tra i Ghiacci</title>
+    <desc lang="it">Durante la corsa all'oro dell'Alaska del 1800, un cacciatore inuit nativo cerca di salvare la sua casa ancestrale da uno spietato barone della terra.</desc>
+  </programme>
+  <programme start="20261219092321 +0200" stop="20261219102354 +0200" channel="pluto_film_azione">
+    <title lang="it">Lupin the 3rd: La bugia di Mine Fujiko</title>
+    <desc lang="it">Fujiko fugge con Gene, che conosce la posizione di 500 milioni sottratti a Godfrey Mining. Sono braccati da Binkam, assassino della società, coinvolgendo Lupin e Jigen in una sfida mortale per il bottino.</desc>
+  </programme>
+  <programme start="20261219102354 +0200" stop="20261219121354 +0200" channel="pluto_film_azione">
+    <title lang="it">Striscia Vincente</title>
+    <desc lang="it">Un padre di famiglia riesce a escogitare un sistema per vincere alla roulette grazie ad abili trucchi mentali e calcoli matematici.</desc>
+  </programme>
+  <programme start="20261219121354 +0200" stop="20261219140038 +0200" channel="pluto_film_azione">
+    <title lang="it">Dead Heat</title>
+    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
+  </programme>
+  <programme start="20261219140038 +0200" stop="20261219154239 +0200" channel="pluto_film_azione">
+    <title lang="it">Elektra</title>
+    <desc lang="it">Elektra, l'eroina più sexy dei fumetti, sa uccidere anche solo con uno sguardo. Ma una missione la costringe a prendere una decisione fatale nella battaglia tra il bene e il male!</desc>
+  </programme>
+  <programme start="20261219154239 +0200" stop="20261219172239 +0200" channel="pluto_film_azione">
+    <title lang="it">Avengers Grimm</title>
+    <desc lang="it">Quando Tremotino, malvagio del regno delle fiabe, distrugge lo Specchio magico ed entra nel mondo degli esseri umani, le principesse Cenerentola, Bella Addormentata, Biancaneve e Raperonzolo lo inseguono per batterlo e salvare l'umanità dalla schiavitù.</desc>
+  </programme>
+  <programme start="20261219172239 +0200" stop="20261219223000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261219123000 +0200" stop="20261220003000 +0200" channel="pluto_film_azione">
+  <programme start="20261219223000 +0200" stop="20261220103000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261220003000 +0200" stop="20261220063000 +0200" channel="pluto_film_azione">
+  <programme start="20261220103000 +0200" stop="20261220163000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261218003000 +0200" stop="20261218041405 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261218103000 +0200" stop="20261218142426 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261218041405 +0200" stop="20261218051126 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">The Blackout</title>
-    <desc lang="it">In un futuro lontano, un blackout spezza ogni comunicazione e getta una nazione nel caos. Isolamento e morte si diffondono senza spiegazioni. Mentre il mondo collassa, una squadra di eroi tenta di scoprire la verità e salvare ciò che resta dell’umanità.</desc>
-  </programme>
-  <programme start="20261218051126 +0200" stop="20261218060126 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Dresden Files: Due gocce d'acqua</title>
-    <desc lang="it">Dresden accetta il caso di un ragazzino che è convinto di avere i mostri alle calcagna, ma un passo falso di Harry mette tutti in pericolo.</desc>
-  </programme>
-  <programme start="20261218060126 +0200" stop="20261218065126 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Dresden Files: Il Dio dei morti</title>
-    <desc lang="it">Dresden lavora al caso di un padre perseguitato dallo spirito della  figlia, e le circostanze dell'omicidio della ragazza mandano Harry in una direzione diversa che mette in pericolo Connie.</desc>
-  </programme>
-  <programme start="20261218065126 +0200" stop="20261218074126 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Dresden Files: Licantropia</title>
-    <desc lang="it">L'FBI prende in carico il caso di Murphy riguardante un serial killer che rimuove capelli e denti dalle sue vittime, ma forse c'è ben altro dietro.</desc>
-  </programme>
-  <programme start="20261218074126 +0200" stop="20261218083026 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Mutant X: Amante del sogno</title>
-    <desc lang="it">Mutant X deve impedire a uno scienziato di clonare le donne per usarle come schiave nel suo ultra-esclusivo club per uomini.</desc>
-  </programme>
-  <programme start="20261218083026 +0200" stop="20261218091926 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Mutant X: La profezia</title>
-    <desc lang="it">Brennan combatte con un Guardiano della Profezia per fermare il piano del defunto mutante Ashlocke dall'oltretomba di dominare il mondo.</desc>
-  </programme>
-  <programme start="20261218091926 +0200" stop="20261218100826 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Mutant X: Il circo delle meraviglie</title>
-    <desc lang="it">I sospetti di Lexa portano Mutant X a svelare un campo di morte itinerante, che si presenta come un circo per i rifugiati mutanti e il nemico di Mutant X all'interno del Dominio.</desc>
-  </programme>
-  <programme start="20261218100826 +0200" stop="20261218105726 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Mutant X: L'assalto</title>
-    <desc lang="it">Molti dei misteri che circondano Mutant X vengono rivelati quando Lexa e Jesse vengono catturati dal Dominio, e la squadra, insieme ad Adam, va a salvarli.</desc>
-  </programme>
-  <programme start="20261218105726 +0200" stop="20261218114926 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Humans: Primo episodio</title>
-    <desc lang="it">Quando i Synths sono catturati da Hobb gli unici che possono salvarli sono gli Hawkin che, aiutati da Pete Drummond, minacciano di rivelare tutto alla stampa se i Synths non saranno rilasciati.</desc>
-  </programme>
-  <programme start="20261218114926 +0200" stop="20261218124226 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Humans: Secondo episodio</title>
-    <desc lang="it">Laura diventa sempre più sospettosa, sentendosi minacciata dalla presenza di Anita. Hobb tiene Fred prigioniero nella sua struttura ed il segreto di Leo è rivelato.</desc>
-  </programme>
-  <programme start="20261218124226 +0200" stop="20261218133526 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Humans: Terzo episodio</title>
-    <desc lang="it">Anita salva la vita di Toby; George cerca di liberarsi e Pete è arrabbiato per l’insabbiamento dell’omicidio avvenuto nel bordello. Niska si incontra con Leo e Max.</desc>
-  </programme>
-  <programme start="20261218133526 +0200" stop="20261218142426 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Tentato sermone</title>
-    <desc lang="it">Flavin ritorna, scatenando una guerra tra gang, e aiuta Dylan a svilupparsi come Paradine.</desc>
   </programme>
   <programme start="20261218142426 +0200" stop="20261218151326 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Andromeda: Così bruciano le terre selvagge</title>
@@ -292,15 +240,63 @@
     <title lang="it">Dresden Files: Demoni nella bufera</title>
     <desc lang="it">Dresden si scontra con l'Alto Consiglio dei Maghi nel momento in cui è sospettato di essere coinvolto nelle morti di una studentessa e di un malavitoso del luogo avvenute per magia nera.</desc>
   </programme>
-  <programme start="20261219060602 +0200" stop="20261219123000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261219060602 +0200" stop="20261219065602 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Dresden Files: L'aldilà</title>
+    <desc lang="it">Quando l'investigatore privato di Chicago, Jim Brennan, viene assassinato con mezzi soprannaturali, Harry deve collaborare con l'assistente di Brennan per trovare l'assassino.</desc>
+  </programme>
+  <programme start="20261219065602 +0200" stop="20261219074602 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Dresden Files: Un caso riaperto</title>
+    <desc lang="it">Un'avventura di una notte si rivela letale quando la vecchia nemesi di Harry rifà la sua comparsa.</desc>
+  </programme>
+  <programme start="20261219074602 +0200" stop="20261219083902 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Quarto episodio</title>
+    <desc lang="it">Laura incontra un cliente che pensa che i Synth possono provare emozioni.</desc>
+  </programme>
+  <programme start="20261219083902 +0200" stop="20261219093202 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Quinto episodio</title>
+    <desc lang="it">Leo manda Niska, inseguita da Karen, a casa di George. Tra i due inizia una strana amicizia; il segreto di Joe minaccia di distruggere la famiglia Hawkin quando Mattie scopre la verità.</desc>
+  </programme>
+  <programme start="20261219093202 +0200" stop="20261219102602 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Sesto episodio</title>
+    <desc lang="it">Mentre la famiglia Hawkin continua a disgregarsi, Laura fa una confessione che avrà gravi implicazioni per Anita, e Mattie si chiede se potrà mai perdonarla.</desc>
+  </programme>
+  <programme start="20261219102602 +0200" stop="20261219111902 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Settimo episodio</title>
+    <desc lang="it">Fred, Niska, e Mia si riuniscono presso gli Hawkin per salvare Max, ma la polizia è sulle loro tracce e sono costretti a fuggire ancora una volta.</desc>
+  </programme>
+  <programme start="20261219111902 +0200" stop="20261219121002 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Ottavo episodio</title>
+    <desc lang="it">Quando i Synths sono catturati da Hobb gli unici che possono salvarli sono gli Hawkin che, aiutati da Pete Drummond, minacciano di rivelare tutto alla stampa se i Synths non saranno rilasciati.</desc>
+  </programme>
+  <programme start="20261219121002 +0200" stop="20261219130302 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Primo episodio</title>
+    <desc lang="it">La famiglia Hawkin cerca di rimettersi in sesto, Niska si ritrova di fronte a una decisione fatale mentre si trova in fuga a Berlino.</desc>
+  </programme>
+  <programme start="20261219130302 +0200" stop="20261219135602 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Humans: Secondo episodio</title>
+    <desc lang="it">Karen e Pete scoprono dell'esistenza di un Synth speciale che stanno vendendo sul mercato nero.</desc>
+  </programme>
+  <programme start="20261219135602 +0200" stop="20261219144502 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Orgoglio prima della caduta</title>
+    <desc lang="it">Dylan scopre che il ragazzo di Beka era in realtà Drago Musevini e che ha usato il DNA di Beka per creare i Nietzscheani.</desc>
+  </programme>
+  <programme start="20261219144502 +0200" stop="20261219153402 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il chiaro di luna si trasforma in te</title>
+    <desc lang="it">Beka e Rhade si sottopongono a una prova che donerà loro ricchezza smisurata o li porterà alla follia.</desc>
+  </programme>
+  <programme start="20261219153402 +0200" stop="20261219162302 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il passato è prolisso</title>
+    <desc lang="it">Harper scopre un programma in grado di distruggere otto dei pianeti Seefra, uccidendo milioni di persone.</desc>
+  </programme>
+  <programme start="20261219162302 +0200" stop="20261219223000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261219123000 +0200" stop="20261220003000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261219223000 +0200" stop="20261220103000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261220003000 +0200" stop="20261220063000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261220103000 +0200" stop="20261220163000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
