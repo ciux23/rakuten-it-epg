@@ -578,32 +578,24 @@
     <desc lang="it">L'occasione giusta per riascoltare le grandi storie della musica raccontate da Federica Gentile, le gag divertenti di Gabriele Vagnato e ritrovare l'inconfondibile allegria di Lorella Boccia.</desc>
   </programme>
   <programme start="20261220091500 +0200" stop="20261220093000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
+    <title lang="it">RaiSport Live Weekend del 20/12/2026</title>
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
-  <programme start="20261220093000 +0200" stop="20261220094500 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - St. Moritz (SUI): Slalom Gigante femminile 1a manche</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta da St. Moritz (SUI). Telecronaca Maurizio Fanelli Commento tecnico Karoline Pichler In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
-  </programme>
-  <programme start="20261220094500 +0200" stop="20261220103000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
-    <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
+  <programme start="20261220093000 +0200" stop="20261220103000 +0200" channel="Rai2.it">
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - St. Moritz: Slalom Gigante (1a manche)</title>
+    <desc lang="it">A St. Moritz va in scena la prima manche dello slalom gigante femminile di Coppa del Mondo. Sulla pista svizzera le migliori specialiste cercano subito un buon piazzamento in vista della seconda manche decisiva.</desc>
   </programme>
   <programme start="20261220103000 +0200" stop="20261220104500 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Alta Badia (ITA): Slalom Gigante maschile 1a manche</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta dall'Alta Badia (ITA) Telecronista Davide Labate Commento tecnico Alberto Schieppati In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Alta Badia: Slalom Gigante (1a manche)</title>
+    <desc lang="it">Ad Alta Badia va in scena la prima manche dello slalom gigante maschile di Coppa del Mondo. Sulla celebre Gran Risa i migliori specialisti cercano subito un buon piazzamento in vista della seconda manche decisiva.</desc>
   </programme>
-  <programme start="20261220104500 +0200" stop="20261220123000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
+  <programme start="20261220113000 +0200" stop="20261220123000 +0200" channel="Rai2.it">
+    <title lang="it">RaiSport Live Weekend del 20/12/2026</title>
     <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
   </programme>
-  <programme start="20261220123000 +0200" stop="20261220124000 +0200" channel="Rai2.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - St. Moritz (SUI): Slalom Gigante femminile 2a manche</title>
-    <desc lang="it">Sci alpino. Coppa del Mondo 2026-27 In diretta da St. Moritz (SUI). Telecronaca Maurizio Fanelli Commento tecnico Karoline Pichler In studio Sabrina Gandolfi con Paolo De Chiesa</desc>
-  </programme>
-  <programme start="20261220124000 +0200" stop="20261220130000 +0200" channel="Rai2.it">
-    <title lang="it">RaiSport Live Weekend</title>
-    <desc lang="it">Il contenitore del weekend dedicato a tutti gli sport, con particolare attenzione alla Coppa del Mondo di sci alpino ed a tutti gli sport invernali. Dirette, highlights, interviste esclusive e collegamenti dalle località delle gare.</desc>
+  <programme start="20261220123000 +0200" stop="20261220125500 +0200" channel="Rai2.it">
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - St. Moritz: Slalom Gigante (2a manche) - 1a parte</title>
+    <desc lang="it">A St. Moritz va in scena la seconda manche dello slalom gigante femminile di Coppa del Mondo. Dopo i distacchi maturati nella prima prova, le migliori specialiste si giocano la vittoria nella manche decisiva.</desc>
   </programme>
   <programme start="20261220130000 +0200" stop="20261220133000 +0200" channel="Rai2.it">
     <title lang="it">TG2 GIORNO</title>
@@ -2437,9 +2429,13 @@
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261219163000 +0200" stop="20261219170000 +0200" channel="RaiNews24.it">
+  <programme start="20261219163000 +0200" stop="20261219165000 +0200" channel="RaiNews24.it">
     <title lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIA</title>
     <desc lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIAL ROOM - , - ,</desc>
+  </programme>
+  <programme start="20261219165000 +0200" stop="20261219170000 +0200" channel="RaiNews24.it">
+    <title lang="it">Altri Mondi - Puntata del 19/12/2026</title>
+    <desc lang="it">Lo speciale di fine anno di Altri Mondi, per rileggere il 2026 e guardare a quello che sarà il 2027 dei videogiochi. Con: Lorenzo Fantoni, Fabrizia Malgieri, Stefania Sperandio, Alberto Alessi. </desc>
   </programme>
   <programme start="20261219170000 +0200" stop="20261219173000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
@@ -3165,8 +3161,8 @@
     <desc lang="it">Al London Aquatics Centre va in scena l'ISL All-Star Match 2026, una spettacolare sfida a squadre tra Europe, USA, Commonwealth e Intercontinental. I migliori nuotatori internazionali si affrontano in 41 gare tutte decisive, con ogni risultato che assegna punti alla propria squadra.</desc>
   </programme>
   <programme start="20261219200000 +0200" stop="20261219202000 +0200" channel="RaiSport.it">
-    <title lang="it">Passaggi Replay - Il volo di Flora</title>
-    <desc lang="it">Passaggi Replay - Il volo di Flora</desc>
+    <title lang="it">Passaggi del 18/12/2026</title>
+    <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere.</desc>
   </programme>
   <programme start="20261219202000 +0200" stop="20261219230000 +0200" channel="RaiSport.it">
     <title lang="it">Pallavolo: Serie A1 Fineco 2026-2027 - 15a giornata: Banca Valsabbina Brescia - Reale Mutua Chieri</title>
@@ -3177,92 +3173,92 @@
     <desc lang="it">A San Candido va in scena la prima gara di Ski Cross della tappa di Coppa del Mondo 2026-2027. Uomini e donne si sfidano nelle batterie a eliminazione diretta fino alle finali, lungo il tecnico tracciato delle 3 Zinnen Dolomites.</desc>
   </programme>
   <programme start="20261220003500 +0200" stop="20261220023500 +0200" channel="RaiSport.it">
-    <title lang="it">Snowboard. Coppa del Mondo Copper: Halfpipe</title>
-    <desc lang="it">Snowboard. Coppa del Mondo Copper: Halfpipe</desc>
+    <title lang="it">Snowboard: Coppa del Mondo 2026-2027 - Copper Mountain: Half Pipe</title>
+    <desc lang="it">A Copper Mountain va in scena l'Halfpipe di Coppa del Mondo 2026/27. Uomini e donne si sfidano nel celebre halfpipe statunitense con run ricche di salti, rotazioni ed evoluzioni, alla ricerca del punteggio più alto.</desc>
   </programme>
   <programme start="20261220023500 +0200" stop="20261220032000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 1a manche</title>
-    <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 1a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 maschile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261220032000 +0200" stop="20261220041500 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</title>
-    <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261220041500 +0200" stop="20261220060000 +0200" channel="RaiSport.it">
-    <title lang="it">Nuoto: ISL All Star Match Londra</title>
-    <desc lang="it">Nuoto: ISL All Star Match Londra</desc>
+    <title lang="it">Nuoto: ISL All-Star Match 2026</title>
+    <desc lang="it">Al London Aquatics Centre va in scena l'ISL All-Star Match 2026, una spettacolare sfida a squadre tra Europe, USA, Commonwealth e Intercontinental. I migliori nuotatori internazionali si affrontano in 41 gare tutte decisive, con ogni risultato che assegna punti alla propria squadra.</desc>
   </programme>
   <programme start="20261220060000 +0200" stop="20261220071500 +0200" channel="RaiSport.it">
-    <title lang="it">Snowboard. Coppa del Mondo Davos: Slalom Gigante Parallelo</title>
-    <desc lang="it">Snowboard. Coppa del Mondo Davos: Slalom Gigante Parallelo</desc>
+    <title lang="it">Snowboard: Coppa del Mondo 2026-2027 - Davos: Slalom Parallelo</title>
+    <desc lang="it">A Davos va in scena lo Slalom Parallelo di Coppa del Mondo 2026/27. Uomini e donne si sfidano nei duelli a eliminazione diretta sulle due piste parallele, con rapidità e precisione decisive fino alle finali.</desc>
   </programme>
   <programme start="20261220071500 +0200" stop="20261220083000 +0200" channel="RaiSport.it">
-    <title lang="it">Ciclocross. Coppa del Mondo Antwerp - Elite Donne</title>
-    <desc lang="it">Ciclocross. Coppa del Mondo Antwerp - Elite Donne</desc>
+    <title lang="it">Ciclocross: Coppa del Mondo 2026-2027 - Antwerp: Elite Donne</title>
+    <desc lang="it">Ad Anversa va in scena la prova Elite Donne della Coppa del Mondo di ciclocross. Sul tecnico circuito belga le migliori specialiste si sfidano nella quarta tappa stagionale del massimo circuito internazionale.</desc>
   </programme>
   <programme start="20261220083000 +0200" stop="20261220094500 +0200" channel="RaiSport.it">
-    <title lang="it">Ciclocross. Coppa del Mondo Antwerp - Elite Uomini</title>
-    <desc lang="it">Ciclocross. Coppa del Mondo Antwerp - Elite Uomini</desc>
+    <title lang="it">Ciclocross: Coppa del Mondo 2026-2027 - Antwerp: Elite Uomini</title>
+    <desc lang="it">Ad Anversa va in scena la prova Elite Uomini della Coppa del Mondo di ciclocross. Sul tecnico circuito belga i migliori specialisti si sfidano nella quarta tappa stagionale del massimo circuito internazionale.</desc>
   </programme>
   <programme start="20261220094500 +0200" stop="20261220103500 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa femminile - 1a manche</title>
-    <desc lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa femminile - 1a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 femminile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261220103500 +0200" stop="20261220113000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 1a manche</title>
-    <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 1a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (1a manche)</title>
+    <desc lang="it">A Cortina va in scena la prima manche del bob a 2 maschile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261220113000 +0200" stop="20261220121500 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa femminile - 2a manche</title>
-    <desc lang="it">Bob a 2. Coppa del Mondo Cortina: Discesa femminile - 2a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 femminile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 femminile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261220121500 +0200" stop="20261220130000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</title>
-    <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 2 maschile (2a manche)</title>
+    <desc lang="it">A Cortina va in scena la seconda e decisiva manche del bob a 2 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261220130000 +0200" stop="20261220132500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo St. Moritz: Slalom Gigante femminile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo St. Moritz: Slalom Gigante femminile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo femminile 2026-2027 - St. Moritz: Slalom Gigante (2a manche) - 2a parte</title>
+    <desc lang="it">Prosegue la seconda manche dello slalom gigante femminile di Coppa del Mondo. Dopo i distacchi maturati nella prima prova, le migliori specialiste si giocano la vittoria nella manche decisiva.</desc>
   </programme>
   <programme start="20261220132500 +0200" stop="20261220144500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Alta Badia: Slalom Gigante maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Alta Badia: Slalom Gigante maschile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo maschile 2026-2027 - Alta Badia: Slalom Gigante (2a manche)</title>
+    <desc lang="it">Ad Alta Badia va in scena la seconda manche dello slalom gigante maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima prova, i migliori specialisti si giocano la vittoria sulla celebre Gran Risa.</desc>
   </programme>
   <programme start="20261220144500 +0200" stop="20261220170000 +0200" channel="RaiSport.it">
-    <title lang="it">Rugby. Serie A Elite maschile - 7a g.ta</title>
-    <desc lang="it">Rugby. Serie A Elite maschile - 7a g.ta</desc>
+    <title lang="it">Rugby: Serie A Elite maschile 2026-2027 - 7a giornata</title>
+    <desc lang="it">Serie A Elite maschile - 7a giornata</desc>
   </programme>
   <programme start="20261220170000 +0200" stop="20261220175000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 4. Coppa del Mondo Cortina: Discesa maschile - 1a manche</title>
-    <desc lang="it">Bob a 4. Coppa del Mondo Cortina: Discesa maschile - 1a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 4 Maschile (1a manche)</title>
+    <desc lang="it">A Cortina d'Ampezzo va in scena la prima manche del bob a 4 maschile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261220175000 +0200" stop="20261220203000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallavolo. SuperLega Credem Banca - 11a g.ta Modena - Milano</title>
-    <desc lang="it">Pallavolo. SuperLega Credem Banca - 11a g.ta Modena - Milano</desc>
+    <title lang="it">Pallavolo: SuperLega Credem Banca 2026-2027 - 11a giornata: Valsa Group Modena - Allianz Milano</title>
+    <desc lang="it">Nell'11ª giornata della SuperLega Credem Banca 2026-2027, Valsa Group Modena e Allianz Milano si affrontano in una nuova sfida del massimo campionato italiano di pallavolo maschile.</desc>
   </programme>
   <programme start="20261220203000 +0200" stop="20261220224500 +0200" channel="RaiSport.it">
-    <title lang="it">Pallacanestro. Serie A2 Old Wild West: Avellino-Livorno- 16a g.ta</title>
-    <desc lang="it">Pallacanestro. Serie A2 Old Wild West: Avellino-Livorno- 16a g.ta</desc>
+    <title lang="it">Basket: Serie A2 Old Wild West 2026-2027 - 16a giornata: Halley Campania Avellino - Libertas Livorno</title>
+    <desc lang="it">Nella 16ª giornata della Serie A2 Old Wild West 2026-2027, Halley Campania Avellino Basket e Libertas Livorno si affrontano in una nuova sfida del campionato cadetto, a caccia di punti importanti per la classifica.</desc>
   </programme>
   <programme start="20261220224500 +0200" stop="20261220233000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 4. Coppa del Mondo Cortina: Discesa maschile - 2a manche</title>
-    <desc lang="it">Bob a 4. Coppa del Mondo Cortina: Discesa maschile - 2a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 4 Maschile (2a manche)</title>
+    <desc lang="it">A Cortina d'Ampezzo va in scena la seconda e decisiva manche del bob a 4 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261220233000 +0200" stop="20261221013000 +0200" channel="RaiSport.it">
-    <title lang="it">Freestyle: Coppa del Mondo 2026/27 - Cop</title>
-    <desc lang="it">Freestyle: Coppa del Mondo 2026/27 - Copper Mountain Half Pipe</desc>
+    <title lang="it">Freestyle: Coppa del Mondo 2026-2027 - San Candido: Ski Cross (gara 2)</title>
+    <desc lang="it">A San Candido va in scena la seconda gara di Ski Cross della tappa di Coppa del Mondo 2026-2027. Uomini e donne tornano a sfidarsi nelle batterie a eliminazione diretta fino alle finali sul tracciato delle 3 Zinnen Dolomites.</desc>
   </programme>
   <programme start="20261221013000 +0200" stop="20261221041500 +0200" channel="RaiSport.it">
-    <title lang="it">Pallavolo Maschile: Superlega Credem Ban</title>
-    <desc lang="it">Pallavolo Maschile: Superlega Credem Banca 2026/27 11a giornata: Modena - Milano</desc>
+    <title lang="it">Pallavolo: SuperLega Credem Banca 2026-2027 - 11a giornata: Valsa Group Modena - Allianz Milano</title>
+    <desc lang="it">Nell'11ª giornata della SuperLega Credem Banca 2026-2027, Valsa Group Modena e Allianz Milano si affrontano in una nuova sfida del massimo campionato italiano di pallavolo maschile.</desc>
   </programme>
   <programme start="20261221041500 +0200" stop="20261221051000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 4. Coppa del Mondo Cortina: Disces</title>
-    <desc lang="it">Bob a 4. Coppa del Mondo Cortina: Discesa maschile - 1a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 4 Maschile (1a manche)</title>
+    <desc lang="it">A Cortina d'Ampezzo va in scena la prima manche del bob a 4 maschile di Coppa del Mondo. Sulla pista olimpica Eugenio Monti gli equipaggi cercano una discesa veloce e precisa per costruire un buon margine in vista della seconda manche.</desc>
   </programme>
   <programme start="20261221051000 +0200" stop="20261221060000 +0200" channel="RaiSport.it">
-    <title lang="it">Bob a 4. Coppa del Mondo Cortina: Disces</title>
-    <desc lang="it">Bob a 4. Coppa del Mondo Cortina: Discesa maschile - 2a manche</desc>
+    <title lang="it">Bob: Coppa del Mondo 2026-2027 - Cortina: Bob a 4 Maschile (2a manche)</title>
+    <desc lang="it">A Cortina d'Ampezzo va in scena la seconda e decisiva manche del bob a 4 maschile di Coppa del Mondo. Dopo i distacchi maturati nella prima discesa, gli equipaggi si giocano la vittoria sulla pista olimpica Eugenio Monti.</desc>
   </programme>
   <programme start="20261221060000 +0200" stop="20261221074500 +0200" channel="RaiSport.it">
     <title lang="it">Domenica Sportiva - Puntata del 20/12/2026</title>
@@ -3273,8 +3269,8 @@
     <desc lang="it">Servizi, interviste ed approfondimenti a tutto campo, cronaca ed anticipazioni sugli eventi più importanti dello Sport e sul mondo dei Motori.</desc>
   </programme>
   <programme start="20261221082000 +0200" stop="20261221102000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallacanestro Maschile: camp. Italiano Serie A2 Old Wild West 2026/27 16a giornata: Avellino - Livorno</title>
-    <desc lang="it">Pallacanestro Maschile: camp. Italiano Serie A2 Old Wild West 2026/27 16a giornata: Avellino - Livorno</desc>
+    <title lang="it">Basket: Serie A2 Old Wild West 2026-2027 - 16a giornata: Halley Campania Avellino - Libertas Livorno</title>
+    <desc lang="it">Nella 16ª giornata della Serie A2 Old Wild West 2026-2027, Halley Campania Avellino Basket e Libertas Livorno si affrontano in una nuova sfida del campionato cadetto, a caccia di punti importanti per la classifica.</desc>
   </programme>
   <programme start="20261221102000 +0200" stop="20261221122500 +0200" channel="RaiSport.it">
     <title lang="it">Rugby: Camp. Italiano Serie A Elite maschile 7a giornata</title>
