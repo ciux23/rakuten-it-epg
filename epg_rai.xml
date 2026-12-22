@@ -35,7 +35,7 @@
   </programme>
   <programme start="20261222001500 +0200" stop="20261222014500 +0200" channel="Rai1.it">
     <title lang="it">XXI Secolo. Quando il presente diventa futuro - Puntata del 21/12/2026</title>
-    <desc lang="it">Francesco Giorgino dedica la puntata al Natale, al suo significato religioso e culturale e al dibattito sulla cancel culture. Con monsignor Vincenzo Paglia, una riflessione sull'attualità del messaggio natalizio, sulla ricerca della pace, sull'attenzione agli ultimi e sul ruolo degli anziani nella società contemporanea. Spazio poi alle tradizioni delle feste e alle regole del bon ton con Laura Pranzetti Lombardini e Antonino Ubaldo Caltagirone. In chiusura, l'incontro con Amedeo Minghi, che ripercorre sessant'anni di carriera tra musica e ricordi. Ad accompagnare il confronto, l'assistente virtuale A.I.DA e le domande dei giovani della Generazione Z.</desc>
+    <desc lang="it">Francesco Giorgino dedica la puntata al Natale e al suo significato religioso e culturale nell'era del politicamente corretto, e ai tentativi di ridimensionare il valore e il senso di questa ricorrenza.  Nell'intervista con monsignor Vincenzo Paglia, arcivescovo e presidente emerito della Pontificia Accademia per la Vita, si riflette sull'attualità del messaggio natalizio in un mondo alla difficile ricerca della pace, sull'attenzione agli ultimi e ai dimenticati e sul ruolo degli anziani nella società contemporanea. A seguire, viene dedicato uno spazio alle tradizioni e alle consuetudini delle feste, con Laura Pranzetti Lombardini, giornalista di costume ed esperta di galateo ,e Antonino Ubaldo Caltagirone, scrittore, esperto di eleganza e "filosofo dello stile": cosa fare e cosa evitare a Natale, tra abbigliamento, scelta dei regali, convivialità e regole del bon ton. Ospite della puntata anche Amedeo Minghi, che festeggia i sessant'anni di carriera: un incontro per ripercorrere la storia artistica di uno dei protagonisti della musica italiana d'autore, attraverso le canzoni, i ricordi e gli incontri che hanno segnato il suo percorso musicale. I giovani della Generazione Z presenti in studio si confronteranno con gli ospiti mentre Aida, l'assistente vocale creata con l'intelligenza artificiale, affiancherà Francesco Giorgino nell'approfondimento dei temi della puntata.</desc>
   </programme>
   <programme start="20261222014500 +0200" stop="20261222024000 +0200" channel="Rai1.it">
     <title lang="it">La Nottatanza - Puntata del 21/12/2026</title>
@@ -135,10 +135,6 @@
   <programme start="20261222234500 +0200" stop="20261223004500 +0200" channel="Rai1.it">
     <title lang="it">The Journey - Andrea Bocelli</title>
     <desc lang="it">Un viaggio di 400 chilometri a cavallo, da Roma a Lajatico, lungo l'antica Via Francigena. Il Maestro Andrea Bocelli ripercorre le strade della propria terra, tra paesaggi, incontri, musica e momenti di riflessione. Partendo da Città del Vaticano, il viaggio diventa un percorso intimo e spirituale, un'occasione per riscoprire il valore della fede, della famiglia, dell'amicizia e del legame con le proprie origini. Lungo il cammino, Andrea Bocelli condivide esperienze ed emozioni con amici, familiari e artisti di fama internazionale, tra cui Michael W. Smith, Tori Kelly, 2CELLOS ed Eros Ramazzotti. Le loro testimonianze e le performance musicali accompagnano il racconto, intrecciandosi alla bellezza dei luoghi attraversati. The Journey è un documentario in cui la musica diventa il linguaggio universale di un viaggio alla scoperta di ciò che conta davvero. Regia Paolo Sodi. Direzione Intrattenimento Prime Time In collaborazione con TBN.</desc>
-  </programme>
-  <programme start="20261223004500 +0200" stop="20261223014000 +0200" channel="Rai1.it">
-    <title lang="it">La Nottatanza</title>
-    <desc lang="it">INTRATTENIMENTO - L'appuntamento radiofonico de La Pennicanza, condotto da Rosario Fiorello con Fabrizio Biggio, diventa anche un appuntamento televisivo, ogni notte in replica su Rai Uno in terza serata.. - Conduce Rosario Fiorello Con Fabrizio Biggio Regia di Piergiorgio Camilli </desc>
   </programme>
   <programme start="20261223004500 +0200" stop="20261223014000 +0200" channel="Rai1.it">
     <title lang="it">La Nottatanza - Puntata del 22/12/2026</title>
@@ -248,12 +244,8 @@
     <title lang="it">TG1 Sera</title>
   </programme>
   <programme start="20261223233500 +0200" stop="20261224003500 +0200" channel="Rai1.it">
-    <title lang="it">Dentro la truffa</title>
-    <desc lang="it">APPROFONDIMENTO - Roberta Bruzzone ed il suo team investigativo, formato da un avvocato penalista, un investigatore privato e un perito di informatica forense, svelano i meccanismi delle truffe più diffuse e danno un aiuto per ri - conoscere i segnali d'allarme ed evitare comportamenti rischiosi... - Un programma realizzato in collaborazione con La Casa Rossa Srl</desc>
-  </programme>
-  <programme start="20261224003500 +0200" stop="20261224013000 +0200" channel="Rai1.it">
-    <title lang="it">La Nottatanza</title>
-    <desc lang="it">INTRATTENIMENTO - L'appuntamento radiofonico de La Pennicanza, condotto da Rosario Fiorello con Fabrizio Biggio, diventa anche un appuntamento televisivo, ogni notte in replica su Rai Uno in terza serata.. - Conduce Rosario Fiorello Con Fabrizio Biggio Regia di Piergiorgio Camilli </desc>
+    <title lang="it">Dentro la truffa - L'illusione delle criptovalute - 23/12/2026</title>
+    <desc lang="it">Si intitola "L'illusione delle criptovalute" la quinta puntata di "Dentro la truffa", il programma condotto da Roberta Bruzzone. Al centro della puntata, le truffe online che si nascondono dietro promesse di guadagni facili: una vittima di raggiro racconta come è caduta nella trappola di una falsa piattaforma di investimento in criptovalute. Roberta Bruzzone, psicologa e criminologa forense, interverrà con il suo team, composto da Serena Gasperini, avvocato penalista, Fabio Di Venosa, investigatore privato, e Paolo Reale, ingegnere ed esperto di informatica forense, per aiutare la vittima e spiegare come riconoscere le false piattaforme e come evitarle. Il programma si avvale della collaborazione della Polizia di Stato. Una produzione Direzione Approfondimento e La Casa Rossa.</desc>
   </programme>
   <programme start="20261224003500 +0200" stop="20261224013000 +0200" channel="Rai1.it">
     <title lang="it">La Nottatanza - Puntata del 23/12/2026</title>
@@ -348,7 +340,7 @@
     <desc lang="it">Stefano De Martino conduce "Affari tuoi": 20 concorrenti, uno per regione d'Italia, sfidano la fortuna e il "Dottore" per trovare il pacco contenente 300.000 euro.</desc>
   </programme>
   <programme start="20261224215000 +0200" stop="20261224233000 +0200" channel="Rai1.it">
-    <title lang="it">Dalla Basilica di San Pietro, Santa Messa della Notte di Natale presieduta da Papa Leone XIV - 24/12/2026</title>
+    <title lang="it">Santa Messa della Notte di Natale presieduta da Papa Leone XIV - 24/12/2026</title>
     <desc lang="it">Dalla Basilica di San Pietro, Santa Messa della Notte di Natale presieduta da Papa Leone XIV. Diretta a cura del TG1 e Rai Vaticano in collegamento con Vatican Media. Telecronaca di Ignazio Ingrao, Regia di Brunella Olivari.</desc>
   </programme>
   <programme start="20261224233000 +0200" stop="20261224234500 +0200" channel="Rai1.it">
@@ -386,13 +378,13 @@
     <title lang="it">Piloti</title>
     <desc lang="it">Il commendator Aurelio è il titolare della compagnia aerea low-cost "Piccione AirLines". Sull'aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
   </programme>
-  <programme start="20261222052500 +0200" stop="20261222060000 +0200" channel="Rai2.it">
+  <programme start="20261222052500 +0200" stop="20261222061500 +0200" channel="Rai2.it">
     <title lang="it">Medici in corsia S4E25 - Seconde possibilità</title>
     <desc lang="it"> Niklas e Julia devono gestire la paziente Laura Decker, accompagnata al Pronto Soccorso dal fidanzato Daniel dopo essere caduta dalla sedia a rotelle.</desc>
   </programme>
   <programme start="20261222060000 +0200" stop="20261222061500 +0200" channel="Rai2.it">
-    <title lang="it">Medici in corsia S4E25 - Seconde possibilità</title>
-    <desc lang="it"> Niklas e Julia devono gestire la paziente Laura Decker, accompagnata al Pronto Soccorso dal fidanzato Daniel dopo essere caduta dalla sedia a rotelle.</desc>
+    <title lang="it">Medici in corsia Seconde possibilità</title>
+    <desc lang="it">TELEFILM - Niklas e Julia devono gestire la paziente Laura Decker, accompagnata al Pronto Soccorso dal fidanzato Daniel dopo essere caduta dalla sedia a rotelle.... - 4^ stagione Con Roy Peter Link, Jane Chirwa, Katharina Nesytowa, Mike Adle, Philipp Danne 2^ parte</desc>
   </programme>
   <programme start="20261222061500 +0200" stop="20261222070500 +0200" channel="Rai2.it">
     <title lang="it">La Grande Vallata S3E14 - Un'esplosione di violenza Episodio 74</title>
@@ -414,8 +406,8 @@
     <desc lang="it">La principessa Violet di Wingravia è costretta a un duro addestramento in Colorado per affinare le sue doti di leadership. Sotto la guida di un istruttore rigoroso, dovrà superare i propri limiti per dimostrare di essere degna della corona. Se fallirà, il trono passerà nelle mani del suo ambizioso zio, pronto a tutto pur di spodestarla.</desc>
   </programme>
   <programme start="20261222100500 +0200" stop="20261222105500 +0200" channel="Rai2.it">
-    <title lang="it">TG2 Dossier</title>
-    <desc lang="it">Approfondimento del Tg2. Direttore Antonio Preziosi Vicedirettore Elisabetta Migliorelli A cura di Francesco Vitale  </desc>
+    <title lang="it">Tg2 Dossier - Parlami ancora la tua lingua - Puntata del 04/10/2026</title>
+    <desc lang="it">L'inviato Antonio Farnè attraversa l'Italia alla scoperta delle comunità linguistiche storiche che custodiscono idiomi, tradizioni e identità legate ai territori. Dai Walser in Valle d'Aosta ai Mòcheni in Trentino, dagli Occitani di Guardia Piemontese ai Galluresi in Sardegna, Tg2 Dossier racconta un patrimonio culturale che continua a vivere nelle parole e nella memoria delle comunità.</desc>
   </programme>
   <programme start="20261222105500 +0200" stop="20261222110000 +0200" channel="Rai2.it">
     <title lang="it">TG2 Flash</title>
@@ -598,12 +590,12 @@
     <desc lang="it">A cura di Rai Sport</desc>
   </programme>
   <programme start="20261223185000 +0200" stop="20261223194500 +0200" channel="Rai2.it">
-    <title lang="it">Dentro la truffa</title>
-    <desc lang="it">APPROFONDIMENTO - Roberta Bruzzone ed il suo team investigativo, formato da un avvocato penalista, un investigatore privato e un perito di informatica forense, svelano i meccanismi delle truffe più diffuse e danno un aiuto per ri - conoscere i segnali d'allarme ed evitare comportamenti rischiosi... - Un programma realizzato in collaborazione con La Casa Rossa Srl</desc>
+    <title lang="it">Dentro la truffa - La magia dell'inganno - 15/12/2026</title>
+    <desc lang="it">Una donna, finita nella rete di una presunta maga, si allontana da famiglia e amici, pagando a caro prezzo l'illusione della salvezza. Roberta Bruzzone e il suo team spezzano le catene e svelano i meccanismi della manipolazione.</desc>
   </programme>
   <programme start="20261223194500 +0200" stop="20261223203000 +0200" channel="Rai2.it">
-    <title lang="it">Blue Bloods Buone azioni</title>
-    <desc lang="it">TELEFILM - Una donna confessa a Frank di aver ucciso il marito violento. Frank prende a cuore il caso e scopre che le richieste di aiuto della donna erano state ripetutamente ignorate dalla polizia.... - 13^ stagione Con Tom Selleck, Bridget Moynahan, Donnie Wahlberg</desc>
+    <title lang="it">Blue Bloods S13E12 - Buone azioni</title>
+    <desc lang="it"> Jamie indaga su un furto in un cantiere. Una donna confessa a Frank di aver ucciso il marito violento. Frank scopre che le precedenti richieste di aiuto della donna erano state ripetutamente ignorate dalla Polizia.</desc>
   </programme>
   <programme start="20261223203000 +0200" stop="20261223210000 +0200" channel="Rai2.it">
     <title lang="it">TG2 20.30</title>
@@ -783,16 +775,16 @@
     <desc lang="it">A cura delle redazioni regionali della TGR</desc>
   </programme>
   <programme start="20261222080000 +0200" stop="20261222095000 +0200" channel="Rai3.it">
-    <title lang="it">Agorà - Puntata del 22/12/2026</title>
-    <desc lang="it">Annalisa Bruchi approfondisce i temi di stretta attualità e segue il dibattito politico con ospiti in studio, inviati, servizi, inchieste, collegamenti e contributi video dai social.</desc>
+    <title lang="it">Campo Felice - Agorà</title>
+    <desc lang="it">Il bilancio di fine 2026, tra gli equilibri internazionali ridisegnati dalle mosse della Casa Bianca, i conflitti ancora aperti e la corsa all'intelligenza artificiale, si intreccia con le sfide che attendono l'Italia: dalla gestione dei flussi migratori, dopo la tragedia di Lampedusa, alla manovra 2027, con il nuovo condono edilizio in discussione in Parlamento. Ospiti: Stefano Benigni, FI; Michele Gubitosa - M5S; Aldo Cazzullo, Corriere della Sera; Paolo Del Debbio, giornalista e conduttore; Francesco Pionati, editorialista Il Tempo; Alfonso Pecorario Scanio, Presidente Fondazione Univerde; Corradino Mineo, giornalista; Alessandro Campi, Politologo Università di Perugia; Flaminia Camilletti, La Verità; Daniela Tagliafico, giornalista; Paolo Cuozzo, Corriere della Sera; Michele Pignotti, amministratore delegato Sace.</desc>
   </programme>
   <programme start="20261222095000 +0200" stop="20261222104500 +0200" channel="Rai3.it">
-    <title lang="it">Agorà Extra - Puntata del 22/12/2026</title>
-    <desc lang="it">Giulia Di Stefano racconta l'attualità attraverso analisi, interviste e dibattiti con i protagonisti della politica e del giornalismo per comprendere i cambiamenti dell'Italia e del mondo.</desc>
+    <title lang="it">Buon Natale Made in Italy - Agorà Extra</title>
+    <desc lang="it">Il Made in Italy a tavola, tra tradizioni, prodotti del territorio e identità gastronomica. Con il cenone di Natale alle porte, quanto spendono gli italiani per portare in tavola i piatti della festa e valorizzare la cucina tradizionale?. Ospiti: Luca De Carlo, FdI;  Toni Ricciardi, Pd; Massimiliano Lenzi, giornalista e scrittore; Sara Manfuso, giornalista; Sandro Bottega, imprenditore.</desc>
   </programme>
   <programme start="20261222104500 +0200" stop="20261222115500 +0200" channel="Rai3.it">
     <title lang="it">Elisir - Puntata del 22/12/2026</title>
-    <desc lang="it">Michele Mirabella, Francesca Parisella e Benedetta Rinaldi presentano nuovi approfondimenti su benessere fisico e psicologico, alimentazione, stili di vita e attualità medico-scientifica, grazie al contributo di esperti e a servizi sempre aggiornati.</desc>
+    <desc lang="it">La miopia è il primo approfondimento di questa puntata di "Elisir". La miopia è un difetto della vista che rende difficile mettere a fuoco gli oggetti e che si presenta sempre più frequentemente anche tra bambini e adolescenti. Quali sono le cause dell'insorgenza della miopia? Quali possibilità esistono oggi per correggere questo disturbo o rallentarne la progressione? A parlarne sarà il professor Stanislao Rizzo, Direttore della Clinica Oculistica della Fondazione Policlinico Universitario Agostino Gemelli IRCC e ordinario di oculistica presso l'Università Cattolica del Sacro Cuore di Roma. Nella rubrica "Mangiarsano" si parla di dolci di Natale, protagonisti assoluti delle tavole durante le festività. Dal panettone al pandoro, quali sono le loro caratteristiche nutrizionali e come consumarli senza rinunciare al piacere della tradizione e senza compromettere l'equilibrio alimentare? A fornire consigli sarà la dottoressa Maria Grazia Carbonelli, Direttrice dell'Unità Operativa di Diabetologia dell'ospedale San Camillo Forlanini di Roma. In chiusura, lo spazio "Come si fa" è dedicato all'ecografia dell'addome, un esame diagnostico non invasivo che, attraverso gli ultrasuoni, consente di osservare diversi organi interni. Quando è indicata e quali informazioni può fornire sullo stato di salute? A spiegarlo sarà il professor Vito Cantisani, ordinario di Radiologia presso la Sapienza Università di Roma. </desc>
   </programme>
   <programme start="20261222115500 +0200" stop="20261222120000 +0200" channel="Rai3.it">
     <title lang="it">Meteo 3</title>
@@ -842,11 +834,7 @@
     <title lang="it">Cinema e Luce - Calabria. Orizzonti del Nord dal Pollino a Cosenza - 22/12/2026</title>
     <desc lang="it">Elena Ballerini presenta un itinerario tra le tante anime di una terra sorprendente e tutta da valorizzare, dove il mare incontra i monti e l'entroterra, dal Pollino alla Sila, passando per coste, borghi e campagna, alla scoperta di un territorio incredibile e ricco di creatività, bellezza e suggestioni. Scenari straordinari che diventano protagonisti sotto l'occhio di grandi registi. </desc>
   </programme>
-  <programme start="20261222161500 +0200" stop="20261222170000 +0200" channel="Rai3.it">
-    <title lang="it">Aspettando Geo</title>
-    <desc lang="it">DOCUMENTARIO - GEO, il programma pomeridiano di Rai Cultura sulla natura, l'ambiente e le culture del mondo, di totale produzione interna, condotto dagli studi di Via Teulada in Roma da Sveva Sagramola ed Emanuele Biggi, in onda tu - tti i giorni in diretta, dal lunedì al venerdì, dalle 16 alle 19.00 su Rai3. - Sveva Sagramola ed Emanuele Biggi Un programma di Marco Castellazzi, Rosario Cutolo, Luigi Felicetti, Chiara Romano, Sveva Sagramola Produttore esecutivo: Sara Mellone Capo progetto: Fausta Vannutelli Coordinamento editoriale: Caterina Manganella  Regia: Michelangelo Pepe</desc>
-  </programme>
-  <programme start="20261222170000 +0200" stop="20261222190000 +0200" channel="Rai3.it">
+  <programme start="20261222161500 +0200" stop="20261222190000 +0200" channel="Rai3.it">
     <title lang="it">Geo - Puntata del 22/12/2026</title>
     <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo".</desc>
   </programme>
@@ -959,8 +947,8 @@
     <desc lang="it">Direttore Roberto Pacchetti. Vicedirettrice Ines Maggiolini. Caporedattore centrale Francesco Marino. A cura della TGR Piemonte</desc>
   </programme>
   <programme start="20261223150000 +0200" stop="20261223160000 +0200" channel="Rai3.it">
-    <title lang="it">Camera dei Deputati. "Question Time" Int</title>
-    <desc lang="it">Camera dei Deputati. "Question Time" Interrogazioni a risposta immediata - a cura di Rai Parlamento</desc>
+    <title lang="it">Rai Parlamento - Question Time</title>
+    <desc lang="it">In diretta dalla Camera dei Deputati "Question Time" - Interrogazioni a risposta immediata. A cura di Rai Parlamento</desc>
   </programme>
   <programme start="20261223160000 +0200" stop="20261223161000 +0200" channel="Rai3.it">
     <title lang="it">TGR Piazza Affari</title>
@@ -973,7 +961,7 @@
     <title lang="it">Rai Parlamento Telegiornale</title>
   </programme>
   <programme start="20261223162000 +0200" stop="20261223164500 +0200" channel="Rai3.it">
-    <title lang="it">Geografie di sapori. Il Lazio</title>
+    <title lang="it">Geografie di sapori. Il Lazio - S1E1</title>
     <desc lang="it">Il documentario propone un viaggio immersivo nella varietà e nella bellezza delle biodiversità nella filiera agroalimentare della Regione Lazio, evidenziando ruolo primario del territorio laziale nel tessuto italiano in termini di biodiversità, ricchezza ambientale e patrimonio culturale.</desc>
   </programme>
   <programme start="20261223164500 +0200" stop="20261223170000 +0200" channel="Rai3.it">
@@ -1906,15 +1894,15 @@
     <title lang="it">Biancaneve</title>
     <desc lang="it">Alla morte del Re, la perfida Regina usurpa il trono destinato alla Principessa Biancaneve. La fanciulla, abbandonata nella foresta, si allea con 7 nani che l'aiuteranno a contrastare i piani della Regina cattiva e a trovare l'amore con il Principe.</desc>
   </programme>
-  <programme start="20261223005000 +0200" stop="20261223005500 +0200" channel="RaiMovie.it">
+  <programme start="20261223005000 +0200" stop="20261223005300 +0200" channel="RaiMovie.it">
     <title lang="it">Anica - Appuntamento al cinema</title>
     <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
-  <programme start="20261223005500 +0200" stop="20261223024500 +0200" channel="RaiMovie.it">
+  <programme start="20261223005300 +0200" stop="20261223024600 +0200" channel="RaiMovie.it">
     <title lang="it">9 Settimane e ½</title>
     <desc lang="it">La bella gallerista Elizabeth si invaghisce dell'affascinante e ambiguo agente di borsa John, che la trascina in un vortice di esperienze sessuali proibite. Di fronte a richieste sempre più ardite e perverse, la donna inizierà a dubitare del loro rapporto.</desc>
   </programme>
-  <programme start="20261223024500 +0200" stop="20261223043500 +0200" channel="RaiMovie.it">
+  <programme start="20261223024600 +0200" stop="20261223043500 +0200" channel="RaiMovie.it">
     <title lang="it">Il mio nome è Nessuno</title>
     <desc lang="it">West, 1899. Un celebre pistolero vorrebbe partire per l'Europa, ma un giovane ammiratore gli si mette alle costole, e i due si dedicano allora a un'ultima, memorabile impresa.</desc>
   </programme>
@@ -2667,26 +2655,26 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223074000 +0200" stop="20261223075000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA ESTERA</title>
+    <title lang="it">MATTINA 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223075000 +0200" stop="20261223080000 +0200" channel="RaiNews24.it">
     <title lang="it">MATTINA 24 + ISORADIO + METEO LIVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223080000 +0200" stop="20261223082500 +0200" channel="RaiNews24.it">
+  <programme start="20261223080000 +0200" stop="20261223082400 +0200" channel="RaiNews24.it">
     <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223082500 +0200" stop="20261223083000 +0200" channel="RaiNews24.it">
+  <programme start="20261223082400 +0200" stop="20261223083000 +0200" channel="RaiNews24.it">
     <title lang="it">CISS</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223083000 +0200" stop="20261223085500 +0200" channel="RaiNews24.it">
+  <programme start="20261223083000 +0200" stop="20261223085400 +0200" channel="RaiNews24.it">
     <title lang="it">RASSEGNA STAMPA + OSPITE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223085500 +0200" stop="20261223090000 +0200" channel="RaiNews24.it">
+  <programme start="20261223085400 +0200" stop="20261223090000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
@@ -2711,7 +2699,7 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223110000 +0200" stop="20261223113000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNI</title>
+    <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223113000 +0200" stop="20261223113500 +0200" channel="RaiNews24.it">
@@ -2730,24 +2718,28 @@
     <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223123000 +0200" stop="20261223130000 +0200" channel="RaiNews24.it">
-    <title lang="it">SPORT 24</title>
+  <programme start="20261223123000 +0200" stop="20261223124400 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223130000 +0200" stop="20261223132800 +0200" channel="RaiNews24.it">
+  <programme start="20261223124400 +0200" stop="20261223130000 +0200" channel="RaiNews24.it">
+    <title lang="it">FOCUS24</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261223130000 +0200" stop="20261223132600 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223132800 +0200" stop="20261223133000 +0200" channel="RaiNews24.it">
+  <programme start="20261223132600 +0200" stop="20261223133000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223133000 +0200" stop="20261223134000 +0200" channel="RaiNews24.it">
+  <programme start="20261223133000 +0200" stop="20261223133900 +0200" channel="RaiNews24.it">
     <title lang="it">TG IN INGLESE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223134000 +0200" stop="20261223140000 +0200" channel="RaiNews24.it">
-    <title lang="it">BASTA LA SALUTE</title>
+  <programme start="20261223133900 +0200" stop="20261223140000 +0200" channel="RaiNews24.it">
+    <title lang="it">FUTURO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223140000 +0200" stop="20261223143000 +0200" channel="RaiNews24.it">
@@ -2755,15 +2747,19 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223143000 +0200" stop="20261223144500 +0200" channel="RaiNews24.it">
-    <title lang="it">NEWS + SPAZIO RAINEWS.IT</title>
+    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223144500 +0200" stop="20261223150000 +0200" channel="RaiNews24.it">
     <title lang="it">FOCUS 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223150000 +0200" stop="20261223153000 +0200" channel="RaiNews24.it">
+  <programme start="20261223150000 +0200" stop="20261223152600 +0200" channel="RaiNews24.it">
     <title lang="it">Pomeriggio 24 - Puntata del 23/12/2026</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261223152600 +0200" stop="20261223153000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223153000 +0200" stop="20261223160000 +0200" channel="RaiNews24.it">
@@ -2806,27 +2802,27 @@
     <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223193000 +0200" stop="20261223194500 +0200" channel="RaiNews24.it">
+  <programme start="20261223193000 +0200" stop="20261223194600 +0200" channel="RaiNews24.it">
     <title lang="it">SERA 24 OFF</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223194500 +0200" stop="20261223200000 +0200" channel="RaiNews24.it">
-    <title lang="it">RULLO SPORT 24</title>
+  <programme start="20261223194600 +0200" stop="20261223200000 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223200000 +0200" stop="20261223202600 +0200" channel="RaiNews24.it">
-    <title lang="it">TG LIS + TG SERA</title>
+    <title lang="it">TG LIS + SERA 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223202600 +0200" stop="20261223203000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223203000 +0200" stop="20261223204500 +0200" channel="RaiNews24.it">
+  <programme start="20261223203000 +0200" stop="20261223204400 +0200" channel="RaiNews24.it">
     <title lang="it">SOMMARIO + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223204500 +0200" stop="20261223210000 +0200" channel="RaiNews24.it">
+  <programme start="20261223204400 +0200" stop="20261223210000 +0200" channel="RaiNews24.it">
     <title lang="it">FOCUS 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
@@ -2834,12 +2830,12 @@
     <title lang="it">TITOLI + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223213000 +0200" stop="20261223214500 +0200" channel="RaiNews24.it">
+  <programme start="20261223213000 +0200" stop="20261223214600 +0200" channel="RaiNews24.it">
     <title lang="it">FOCUS ESTERI DIRETTA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261223214500 +0200" stop="20261223220000 +0200" channel="RaiNews24.it">
-    <title lang="it">BASTA LA SALUTE</title>
+  <programme start="20261223214600 +0200" stop="20261223220000 +0200" channel="RaiNews24.it">
+    <title lang="it">FUTURO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223220000 +0200" stop="20261223223000 +0200" channel="RaiNews24.it">
@@ -2847,7 +2843,7 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223223000 +0200" stop="20261223230000 +0200" channel="RaiNews24.it">
-    <title lang="it">FACCIA A FACCIA</title>
+    <title lang="it">SPOTLIVE STORIE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261223230000 +0200" stop="20261223233000 +0200" channel="RaiNews24.it">
@@ -2867,7 +2863,7 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261224003000 +0200" stop="20261224010000 +0200" channel="RaiNews24.it">
-    <title lang="it">FACCIA A FACCIA</title>
+    <title lang="it">SPOTLIVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261224010000 +0200" stop="20261224013000 +0200" channel="RaiNews24.it">
@@ -2887,7 +2883,7 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261224024500 +0200" stop="20261224030000 +0200" channel="RaiNews24.it">
-    <title lang="it">BASTA LA SALUTE</title>
+    <title lang="it">FUTURO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261224030000 +0200" stop="20261224031500 +0200" channel="RaiNews24.it">
@@ -2915,7 +2911,7 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261224053000 +0200" stop="20261224055400 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+    <title lang="it">RASSEGNA STAMPA REPLICA 4.30</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261224055400 +0200" stop="20261224060000 +0200" channel="RaiNews24.it">
@@ -3231,24 +3227,24 @@
     <desc lang="it">Proseguono alla Fiera Ice Arena di Rho i Campionati Italiani di pattinaggio di figura 2026-2027. La seconda giornata assegna i titoli nazionali delle coppie di artistico, della danza su ghiaccio e del pattinaggio sincronizzato, mentre gli uomini si esibiscono nel programma corto.</desc>
   </programme>
   <programme start="20261223013000 +0200" stop="20261223030000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallanuoto Maschile: Final Four Coppa Italia 2026 Finalissima</title>
-    <desc lang="it">Pallanuoto Maschile: Final Four Coppa Italia 2026 Finalissima</desc>
+    <title lang="it">Pallanuoto: Coppa Italia 2026-2027 - Finale: Pro Recco - AN Brescia</title>
+    <desc lang="it">Pro Recco e AN Brescia si contendono la Coppa Italia 2026-2027 di pallanuoto maschile al polo natatorio Sciorba di Genova. I liguri, campioni in carica e vincitori delle ultime due edizioni, vanno a caccia del loro ventesimo titolo</desc>
   </programme>
   <programme start="20261223030000 +0200" stop="20261223040000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Courchevel Slalom femminile - 1a manche</title>
-    <desc lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Courchevel Slalom femminile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Courchevel: Slalom (1a manche)</title>
+    <desc lang="it">A Courchevel, sulle Alpi francesi, va in scena lo slalom speciale femminile della Coppa del Mondo di sci alpino 2026-2027. Le atlete si sfidano in notturna nella prima manche sul tecnico tracciato dello stadio Émile-Allais.</desc>
   </programme>
   <programme start="20261223040000 +0200" stop="20261223050000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Courchevel Slalom femminile - 2a manche</title>
-    <desc lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Courchevel Slalom femminile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Courchevel: Slalom (2a manche)</title>
+    <desc lang="it">Seconda e decisiva manche dello slalom speciale femminile di Courchevel, quarto appuntamento stagionale tra i pali stretti della Coppa del Mondo 2026-2027. Le migliori sciatrici si contendono la vittoria sul tracciato illuminato dello stadio Émile-Allais.</desc>
   </programme>
   <programme start="20261223050000 +0200" stop="20261223053000 +0200" channel="RaiSport.it">
-    <title lang="it">Salto con gli Sci: Coppa del Mondo 2026/27 - Engelberg gara 1</title>
-    <desc lang="it">Salto con gli Sci: Coppa del Mondo 2026/27 - Engelberg gara 1</desc>
+    <title lang="it">Salto con gli sci: Coppa del Mondo 2026-2027 - Engelberg: gara 1</title>
+    <desc lang="it">A Engelberg, in Svizzera, va in scena la prima gara individuale della tappa di Coppa del Mondo 2026-2027 di salto con gli sci. Gli atleti si sfidano sul trampolino Gross-Titlis-Schanze (HS 140).</desc>
   </programme>
   <programme start="20261223053000 +0200" stop="20261223060000 +0200" channel="RaiSport.it">
-    <title lang="it">Salto con gli Sci: Coppa del Mondo 2026/27 - Engelberg gara 2</title>
-    <desc lang="it">Salto con gli Sci: Coppa del Mondo 2026/27 - Engelberg gara 2</desc>
+    <title lang="it">Salto con gli sci: Coppa del Mondo 2026-2027 - Engelberg: gara 2</title>
+    <desc lang="it">Seconda gara individuale sul trampolino Gross-Titlis-Schanze di Engelberg, ultima tappa della Coppa del Mondo di salto con gli sci prima del tradizionale Torneo dei Quattro Trampolini.</desc>
   </programme>
   <programme start="20261223060000 +0200" stop="20261223065000 +0200" channel="RaiSport.it">
     <title lang="it">Sci Alpino: Coppa Europa 2026 - Obereggen Slalom Maschile - 1a manche</title>
@@ -3290,8 +3286,8 @@
     <title lang="it">Memory</title>
   </programme>
   <programme start="20261223173000 +0200" stop="20261223185500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Madonna di Campiglio: Slalom Gigante maschile - 1a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Madonna di Campiglio: Slalom Gigante maschile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Madonna di Campiglio: Slalom (1a manche)</title>
+    <desc lang="it">La Coppa del Mondo di sci alpino 2026-2027 fa tappa a Madonna di Campiglio per la 73ª edizione della 3Tre, lo storico slalom speciale maschile in notturna sul Canalone Miramonti.</desc>
   </programme>
   <programme start="20261223185500 +0200" stop="20261223193000 +0200" channel="RaiSport.it">
     <title lang="it">Combinata Nordica. Coppa del Mondo Ramsau - gara 1</title>
@@ -3306,8 +3302,8 @@
     <desc lang="it">Bob a 2: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Discesa Maschile - 2a manche</desc>
   </programme>
   <programme start="20261223204500 +0200" stop="20261223220000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino. Coppa del Mondo Madonna di Campiglio: Slalom Gigante maschile - 2a manche</title>
-    <desc lang="it">Sci Alpino. Coppa del Mondo Madonna di Campiglio: Slalom Gigante maschile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Madonna di Campiglio: Slalom (2a manche)</title>
+    <desc lang="it">Seconda e decisiva manche dello slalom speciale maschile di Madonna di Campiglio. Sotto le luci del Canalone Miramonti, gli atleti si contendono la vittoria in una delle gare più prestigiose della Coppa del Mondo di sci alpino.</desc>
   </programme>
   <programme start="20261223220000 +0200" stop="20261223224500 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di Figura: Camp. Italiani 2026 - Rho 3a giornata: Programma Corto Sincro</title>
@@ -3362,8 +3358,8 @@
     <desc lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Madonna di Campiglio Slalom Gigante Maschile - 2a manche</desc>
   </programme>
   <programme start="20261224122000 +0200" stop="20261224131500 +0200" channel="RaiSport.it">
-    <title lang="it">Skeleton: Coppa del Mondo 2026/27 - Cort</title>
-    <desc lang="it">Skeleton: Coppa del Mondo 2026/27 - Cortina d'Ampezzo Team Event</desc>
+    <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Mixed Team</title>
+    <desc lang="it">A Cortina va in scena il Mixed Team di Coppa del Mondo di skeleton. Sulla pista olimpica Eugenio Monti le coppie composte da un uomo e una donna si sfidano in una prova a squadre, con la somma dei tempi decisiva per la classifica finale.</desc>
   </programme>
   <programme start="20261224131500 +0200" stop="20261224133000 +0200" channel="RaiSport.it">
     <title lang="it">Passaggi Replay un tuffo nell'oro</title>
@@ -3388,7 +3384,7 @@
     <title lang="it">Passaggi Replay Cassius Clay</title>
   </programme>
   <programme start="20261224190000 +0200" stop="20261224200000 +0200" channel="RaiSport.it">
-    <title lang="it">Radiocorsa</title>
+    <title lang="it">Radiocorsa del 24/12/2026</title>
     <desc lang="it">Uno sguardo sul ciclismo, dalle corse dilettantistiche, alle gare professionistiche delle varie categorie (pista, ciclocross, mountain bike, etc.), fino al ricordo degli eventi storici più importanti.</desc>
   </programme>
   <programme start="20261224200000 +0200" stop="20261224214000 +0200" channel="RaiSport.it">
@@ -3404,7 +3400,7 @@
     <desc lang="it">Combinata Nordica: Coppa del Mondo 2026/27 - Ramsau gara 2</desc>
   </programme>
   <programme start="20261224233000 +0200" stop="20261225000000 +0200" channel="RaiSport.it">
-    <title lang="it">Tender</title>
+    <title lang="it">Tender del 24/12/2026</title>
     <desc lang="it">Il mare, la vela, lo sport e molto altro ancora: benvenuti a Tender.</desc>
   </programme>
   <programme start="20261222010000 +0200" stop="20261222060000 +0200" channel="RaiRadio2Visual.it">
@@ -3498,7 +3494,7 @@
   </programme>
   <programme start="20261223083500 +0200" stop="20261223090000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">GOOD MORNING RADIO2</title>
-    <desc lang="it">Con Max Zoara e Luca Abbrescia de Il milanese Imbruttito. Regia di Francesca Dal Cero. A cura di Francesca Dal Cero e Giulia Laura Ferrari.</desc>
+    <desc lang="it">Con Max Zoara e Luca Abbrescia de Il milanese Imbruttito. Regia di Enrico Magli. A cura di Francesca Dal Cero e Giulia Laura Ferrari.</desc>
   </programme>
   <programme start="20261223090000 +0200" stop="20261223103000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">IL RUGGITO DEL CONIGLIO</title>
@@ -3565,7 +3561,7 @@
   </programme>
   <programme start="20261224083500 +0200" stop="20261224090000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">GOOD MORNING RADIO2</title>
-    <desc lang="it">Con Max Zoara e Luca Abbrescia de Il milanese Imbruttito. Regia di Francesca Dal Cero. A cura di Francesca Dal Cero e Giulia Laura Ferrari.</desc>
+    <desc lang="it">Con Max Zoara e Luca Abbrescia de Il milanese Imbruttito. Regia di Enrico Magli. A cura di Francesca Dal Cero e Giulia Laura Ferrari.</desc>
   </programme>
   <programme start="20261224090000 +0200" stop="20261224103000 +0200" channel="RaiRadio2Visual.it">
     <title lang="it">IL RUGGITO DEL CONIGLIO</title>
