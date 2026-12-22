@@ -12,21 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261222113000 +0200" stop="20261222151521 +0200" channel="pluto_film_tv">
+  <programme start="20261222170000 +0200" stop="20261222204221 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261222151521 +0200" stop="20261222170621 +0200" channel="pluto_film_tv">
-    <title lang="it">Signori, il delitto è servito</title>
-    <desc lang="it">Incontrate tutti i famosi sospetti e scoprite tutte le loro armi del delitto. Amerete le loro azioni ignobili come i corpi e le risate che si accumuleranno davanti ai vostri occhi.</desc>
-  </programme>
-  <programme start="20261222170621 +0200" stop="20261222185121 +0200" channel="pluto_film_tv">
-    <title lang="it">Date And Switch</title>
-    <desc lang="it">Michael e Matty, studenti dell'ultimo anno delle superiori, sono amici del cuore dalle elementari. Sono ancora vergini, così decidono di fare un patto per aiutarsi a vicenda ad avere il loro primo rapporto prima del ballo di fine anno.</desc>
-  </programme>
-  <programme start="20261222185121 +0200" stop="20261222204221 +0200" channel="pluto_film_tv">
-    <title lang="it">Signori, il delitto è servito</title>
-    <desc lang="it">Incontrate tutti i famosi sospetti e scoprite tutte le loro armi del delitto. Amerete le loro azioni ignobili come i corpi e le risate che si accumuleranno davanti ai vostri occhi.</desc>
   </programme>
   <programme start="20261222204221 +0200" stop="20261222223121 +0200" channel="pluto_film_tv">
     <title lang="it">Twilight</title>
@@ -76,33 +64,33 @@
     <title lang="it">I Re del Mambo</title>
     <desc lang="it">Dazzling dancing e una canzone nominata all' Oscar evidenziano questa storia di due fratelli musicisti che fuggono dalla loro nativa Cuba per trovare successo nella scena musicale latina della New York del 1950.</desc>
   </programme>
-  <programme start="20261223182511 +0200" stop="20261223233000 +0200" channel="pluto_film_tv">
+  <programme start="20261223182511 +0200" stop="20261223203311 +0200" channel="pluto_film_tv">
+    <title lang="it">Chiedi Alla Polvere</title>
+    <desc lang="it">Nella Los Angeles della Grande Depressione si incontrano lo scrittore italo-americano Arturo e la cameriera messicana Camilla. Lui sogna di scrivere il romanzo della vita, lei di sposare un uomo ricco e cambiare le sue umili sorti.</desc>
+  </programme>
+  <programme start="20261223203311 +0200" stop="20261223223011 +0200" channel="pluto_film_tv">
+    <title lang="it">I Re del Mambo</title>
+    <desc lang="it">Dazzling dancing e una canzone nominata all' Oscar evidenziano questa storia di due fratelli musicisti che fuggono dalla loro nativa Cuba per trovare successo nella scena musicale latina della New York del 1950.</desc>
+  </programme>
+  <programme start="20261223223011 +0200" stop="20261224000511 +0200" channel="pluto_film_tv">
+    <title lang="it">Ingenious</title>
+    <desc lang="it">Matt, piccolo inventore, continua a mettere a punto prodotti intelligenti ma senza mercato. Sam, suo amico e partner d'affari, è un venditore nato. Quando a Matt arriva un'idea brillante l'aiuto di Sam si renderà indispensabile.</desc>
+  </programme>
+  <programme start="20261224000511 +0200" stop="20261224050000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261223233000 +0200" stop="20261224113000 +0200" channel="pluto_film_tv">
+  <programme start="20261224050000 +0200" stop="20261224170000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261224113000 +0200" stop="20261224173000 +0200" channel="pluto_film_tv">
+  <programme start="20261224170000 +0200" stop="20261224230000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261222113000 +0200" stop="20261222152108 +0200" channel="pluto_film_azione">
+  <programme start="20261222170000 +0200" stop="20261222194225 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261222152108 +0200" stop="20261222162141 +0200" channel="pluto_film_azione">
-    <title lang="it">Lupin the 3rd: La bugia di Mine Fujiko</title>
-    <desc lang="it">Fujiko fugge con Gene, che conosce la posizione di 500 milioni sottratti a Godfrey Mining. Sono braccati da Binkam, assassino della società, coinvolgendo Lupin e Jigen in una sfida mortale per il bottino.</desc>
-  </programme>
-  <programme start="20261222162141 +0200" stop="20261222175541 +0200" channel="pluto_film_azione">
-    <title lang="it">Bad blood - Debito di sangue</title>
-    <desc lang="it">Hannah è bionda, carina e incastrata in una vita buia e sporca, fatta di droghe, spaccio e illegalità in tutte le sue declinazioni. Sulle sue spalle, grava la responsabilità dell'intera famiglia, coinvolta in affari illeciti e amori impossibili.</desc>
-  </programme>
-  <programme start="20261222175541 +0200" stop="20261222194225 +0200" channel="pluto_film_azione">
-    <title lang="it">Dead Heat</title>
-    <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
   </programme>
   <programme start="20261222194225 +0200" stop="20261222223018 +0200" channel="pluto_film_azione">
     <title lang="it">Noryang</title>
@@ -148,49 +136,37 @@
     <title lang="it">Dead Heat</title>
     <desc lang="it">Un duro poliziotto di Boston, Pally LeMarr, costretto a ritirarsi, non vuole essere trasformato in un criminale da suo fratello Ray, un ladruncolo collegato alla mafia.</desc>
   </programme>
-  <programme start="20261223171423 +0200" stop="20261223233000 +0200" channel="pluto_film_azione">
+  <programme start="20261223171423 +0200" stop="20261223185629 +0200" channel="pluto_film_azione">
+    <title lang="it">Borning</title>
+    <desc lang="it">Un appassionato di auto sta preparando la sua Mustang gialla per competere in una gara illegale attraverso il paese. Tuttavia, sua figlia adolescente arriva inaspettatamente per trascorrere le vacanze con lui.</desc>
+  </programme>
+  <programme start="20261223185629 +0200" stop="20261223204249 +0200" channel="pluto_film_azione">
+    <title lang="it">Borning 2 - Corsa Tra I Ghiacci</title>
+    <desc lang="it">Dopo due anni di prigione per corse illegali, Roy vuole rifarsi e fare da modello a sua figlia Nina. Rifiuta di correre ancora, ma quando scopre che Nina gareggerà col fidanzato, cambia idea e si prepara a sfidare di nuovo la strada.</desc>
+  </programme>
+  <programme start="20261223204249 +0200" stop="20261223223049 +0200" channel="pluto_film_azione">
+    <title lang="it">A prova di idiota</title>
+    <desc lang="it">Sam, Rob e Kevin (Ryan Reynolds) sono i fondatori di una banda che progetta rapine “a prova di idiota” senza commetterle davvero, fino a quando un gangster di nome Leo ricatta il trio per mettere a segno un vero colpo da un milione di dollari.</desc>
+  </programme>
+  <programme start="20261223223049 +0200" stop="20261224000849 +0200" channel="pluto_film_azione">
+    <title lang="it">Drone - Scegli il tuo nemico</title>
+    <desc lang="it">Neil è un contractor che pilota droni e divide i suoi giorni tra missioni segrete e vita di periferia. La moglie e il figlio non conoscono la sua reale professione, finché un enigmatico imprenditore pakistano non si mette sulle sue tracce...</desc>
+  </programme>
+  <programme start="20261224000849 +0200" stop="20261224050000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261223233000 +0200" stop="20261224113000 +0200" channel="pluto_film_azione">
+  <programme start="20261224050000 +0200" stop="20261224170000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261224113000 +0200" stop="20261224173000 +0200" channel="pluto_film_azione">
+  <programme start="20261224170000 +0200" stop="20261224230000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261222113000 +0200" stop="20261222155003 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261222170000 +0200" stop="20261222211946 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261222155003 +0200" stop="20261222163856 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Viaggio Nel Tempo</title>
-    <desc lang="it">Adam Worth distrugge Praxis e viaggia indietro nel tempo fino al 1890 per salvare sua figlia. La dottoressa Magnus viaggia indietro nel tempo per fermarlo prima che danneggi la linea del tempo e distrugga con essa il suo futuro.</desc>
-  </programme>
-  <programme start="20261222163856 +0200" stop="20261222172544 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: La Rivolta</title>
-    <desc lang="it">Con Magnus scomparso, Will viene nominato capo della Rete dei Santuari. La rivolta degli anormali continua a peggiorare. Biggie e Kate vengono rapiti. Come previsto, i governi di superficie rispondono alla rivolta con la forza mortale.</desc>
-  </programme>
-  <programme start="20261222172544 +0200" stop="20261222181232 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Intoccabile</title>
-    <desc lang="it">Il Consiglio di Sicurezza dell'ONU invia una task force guidata da un uomo subdolo, Greg Addison, per indagare sul Santuario. Il suo disprezzo per gli anormali è pari al disprezzo che Magnus e la squadra hanno per lui.</desc>
-  </programme>
-  <programme start="20261222181232 +0200" stop="20261222185920 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Monsone</title>
-    <desc lang="it">Dato che l'ONU non appoggia più il Santuario, Magnus prende altri accordi per le sue finanze. Un incontro in Africa con un banchiere si trasforma in una situazione di ostaggio. Will e Henry cercano un anormale nei tunnel della Città Vecchia.</desc>
-  </programme>
-  <programme start="20261222185920 +0200" stop="20261222194608 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Resistenza</title>
-    <desc lang="it">Helen e Henry irrompono in una struttura governativa di ricerca sugli anormali chiamata SCIU - solo per scoprire che è gestita da Tesla. Biggie e Will hanno a che fare con un fastidioso anormale di nome Galvo.</desc>
-  </programme>
-  <programme start="20261222194608 +0200" stop="20261222203257 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Ritorno A Casa</title>
-    <desc lang="it">Il viaggio di Will in Liberia si mette male quando subisce un trauma cranico da un'aggressione. Il trauma fa emergere potenti ricordi sulla morte di sua madre e le inadeguatezze di suo padre. Magnus si occupa di un artista della truffa con le ali.</desc>
-  </programme>
-  <programme start="20261222203257 +0200" stop="20261222211946 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: Rompighiaccio</title>
-    <desc lang="it">Henry e Declan guidano una squadra per salvare l'equipaggio di un rompighiaccio russo e i passeggeri anomali.</desc>
   </programme>
   <programme start="20261222211946 +0200" stop="20261222220634 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Sanctuary: Il Contagio</title>
@@ -292,15 +268,43 @@
     <title lang="it">Andromeda: Il miele offerto</title>
     <desc lang="it">Dylan tenta di portare la pace tra due fazioni avversarie di Nietzscheani scortando la principessa di un gruppo al matrimonio organizzato con il principe dell'altro.</desc>
   </programme>
-  <programme start="20261223173138 +0200" stop="20261223233000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261223173138 +0200" stop="20261223182038 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Attraversato dalle stelle</title>
+    <desc lang="it">L'avatar di Rommie s’innamora di quello che si rivela essere l'avatar di una nave da guerra di nome Gabriel. Gabriel cerca d’infettare Rommie con un virus capace di trasmettere i suoi piani alla nave da guerra.</desc>
+  </programme>
+  <programme start="20261223182038 +0200" stop="20261223190938 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Fa una bella luce</title>
+    <desc lang="it">Beka conduce l'Andromeda a Tarn-Vedra, ma rimanere a lungo nello slipstream ha degli effetti collaterali. Beka inizia a usare Flash per combatterli e ne diventa presto dipendente.</desc>
+  </programme>
+  <programme start="20261223190938 +0200" stop="20261223195838 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: È ora di fare vista finalmente</title>
+    <desc lang="it">Una vecchia memoria dell'Andromeda viene accidentalmente attivata, lanciando la nave in missione. Dylan e l'equipaggio non sanno come annullare il comando.</desc>
+  </programme>
+  <programme start="20261223195838 +0200" stop="20261223204738 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il vortice che si allarga</title>
+    <desc lang="it">Dylan e Rommie devono salvare Tyr, Harper e Rev dal mondo dei Magog.</desc>
+  </programme>
+  <programme start="20261223204738 +0200" stop="20261223213638 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Strategie di uscita</title>
+    <desc lang="it">Dylan, Beka, Rev e Tyr fanno un brusco atterraggio dopo essere scappati da una banda di Nietzscheani, ma dovranno presto affrontare una nuova minaccia: Rev ha fame.</desc>
+  </programme>
+  <programme start="20261223213638 +0200" stop="20261223222538 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Come incastrare un bugiardo</title>
+    <desc lang="it">L'equipaggio deve rubare un gioiello che è al centro di una faida tra un proprietario di Drift e il Than. Beka s’innamora di un capo della sicurezza con un passato da ladro.</desc>
+  </programme>
+  <programme start="20261223222538 +0200" stop="20261223231438 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Spietato come il sole</title>
+    <desc lang="it">L’Andromeda risponde a una chiamata di soccorso mentre una nave da carico viene attaccata.</desc>
+  </programme>
+  <programme start="20261223231438 +0200" stop="20261224050000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261223233000 +0200" stop="20261224113000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261224050000 +0200" stop="20261224170000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261224113000 +0200" stop="20261224173000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261224170000 +0200" stop="20261224230000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
