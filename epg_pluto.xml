@@ -12,29 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261223013000 +0200" stop="20261223053729 +0200" channel="pluto_film_tv">
+  <programme start="20261223113000 +0200" stop="20261223144101 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261223053729 +0200" stop="20261223070701 +0200" channel="pluto_film_tv">
-    <title lang="it">Born killers</title>
-    <desc lang="it">John e Michael sono due fratelli assassini. Michael prova piacere a torturare e uccidere giovani donne, John si trasforma in un assassino solo in caso di necessità. Le loro vite cambiano dopo l'incontro con Archer, una donna di cui entrambi si innamorano.</desc>
-  </programme>
-  <programme start="20261223070701 +0200" stop="20261223091601 +0200" channel="pluto_film_tv">
-    <title lang="it">Interstate 60</title>
-    <desc lang="it">Dal creatore di Ritorno al Futuro. Neil è un pittore ostacolato dal padre che vorrebbe vederlo laureato in legge. La situazione cambia all'improvviso quando incontra One Wish Grant (premio Oscar Gary Oldman), uomo in grado di esaudire ogni desiderio.</desc>
-  </programme>
-  <programme start="20261223091601 +0200" stop="20261223110701 +0200" channel="pluto_film_tv">
-    <title lang="it">Signori, il delitto è servito</title>
-    <desc lang="it">Incontrate tutti i famosi sospetti e scoprite tutte le loro armi del delitto. Amerete le loro azioni ignobili come i corpi e le risate che si accumuleranno davanti ai vostri occhi.</desc>
-  </programme>
-  <programme start="20261223110701 +0200" stop="20261223125601 +0200" channel="pluto_film_tv">
-    <title lang="it">Twilight</title>
-    <desc lang="it">La leggenda del cinema Paul Newman guida un brillante cast in questo poliziesco pieno di stelle e suspense.</desc>
-  </programme>
-  <programme start="20261223125601 +0200" stop="20261223144101 +0200" channel="pluto_film_tv">
-    <title lang="it">Date And Switch</title>
-    <desc lang="it">Michael e Matty, studenti dell'ultimo anno delle superiori, sono amici del cuore dalle elementari. Sono ancora vergini, così decidono di fare un patto per aiutarsi a vicenda ad avere il loro primo rapporto prima del ballo di fine anno.</desc>
   </programme>
   <programme start="20261223144101 +0200" stop="20261223162811 +0200" channel="pluto_film_tv">
     <title lang="it">Edie</title>
@@ -72,45 +52,45 @@
     <title lang="it">Gangster No. 1</title>
     <desc lang="it">Cronaca dell'ascesa e del declino di un noto gangster inglese particolarmente spietato.</desc>
   </programme>
-  <programme start="20261224072434 +0200" stop="20261224133000 +0200" channel="pluto_film_tv">
+  <programme start="20261224072434 +0200" stop="20261224090934 +0200" channel="pluto_film_tv">
+    <title lang="it">Love shooting</title>
+    <desc lang="it">Charlie è un produttore cinematografico che si lascia convincere a realizzare un film su Benjamin Disraeli, a patto che il protagonista sia un attore di grande fama che però verrà rapito, costringendo Charlie ad escogitare una soluzione creativa.</desc>
+  </programme>
+  <programme start="20261224090934 +0200" stop="20261224105734 +0200" channel="pluto_film_tv">
+    <title lang="it">L'odio</title>
+    <desc lang="it">Una giornata in una delle tante banlieue parigine. Un giorno uguale a molti altri per l'ebreo Vinz, il maghrebino Said e il nero Hubert, se non fosse che un loro amico, Abdel, è stato pestato dalla polizia in seguito agli scontri della notte precedente.</desc>
+  </programme>
+  <programme start="20261224105734 +0200" stop="20261224125434 +0200" channel="pluto_film_tv">
+    <title lang="it">I Re del Mambo</title>
+    <desc lang="it">Dazzling dancing e una canzone nominata all' Oscar evidenziano questa storia di due fratelli musicisti che fuggono dalla loro nativa Cuba per trovare successo nella scena musicale latina della New York del 1950.</desc>
+  </programme>
+  <programme start="20261224125434 +0200" stop="20261224144134 +0200" channel="pluto_film_tv">
+    <title lang="it">Il richiamo del grande nord</title>
+    <desc lang="it">Un orfano adolescente bianco e un ragazzo indiano Cree devono mettere da parte le loro differenze per poter sopravvivere dopo essersi persi nella natura selvaggia del Canada.</desc>
+  </programme>
+  <programme start="20261224144134 +0200" stop="20261224165234 +0200" channel="pluto_film_tv">
+    <title lang="it">Kingpin</title>
+    <desc lang="it">Una star del bowling la cui carriera è stata prematuramente stroncata spera di trovare nuova fama e successo grazie a un prodigio.</desc>
+  </programme>
+  <programme start="20261224165234 +0200" stop="20261224182734 +0200" channel="pluto_film_tv">
+    <title lang="it">They Came Together</title>
+    <desc lang="it">Quando Joel (Paul Rudd) e Molly (Amy Poehler) si incontrano, è odio a prima vista: la grande azienda produttrice di dolciumi di lui minaccia di far chiudere la piccola impresa indipendente di lei.</desc>
+  </programme>
+  <programme start="20261224182734 +0200" stop="20261224233000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261224133000 +0200" stop="20261225013000 +0200" channel="pluto_film_tv">
+  <programme start="20261224233000 +0200" stop="20261225113000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261225013000 +0200" stop="20261225073000 +0200" channel="pluto_film_tv">
+  <programme start="20261225113000 +0200" stop="20261225173000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261223013000 +0200" stop="20261223050355 +0200" channel="pluto_film_azione">
+  <programme start="20261223113000 +0200" stop="20261223152739 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261223050355 +0200" stop="20261223063921 +0200" channel="pluto_film_azione">
-    <title lang="it">April Rain - Pioggia di proiettili</title>
-    <desc lang="it">In questo film d'azione, un eclettico gruppo di terroristi pianifica di attaccare gli Stati Uniti dall'interno. Spetterà ad un'unità speciale sventare l'attentato.</desc>
-  </programme>
-  <programme start="20261223063921 +0200" stop="20261223082425 +0200" channel="pluto_film_azione">
-    <title lang="it">Taffin</title>
-    <desc lang="it">Quando un imprenditore senza scrupoli manda i suoi scagnozzi per ridurre in silenzio gli oppositori alla costruzione di uno stabilimento chimico vicino alla loro comunità, la gente chiede aiuto a un tosto esattore per scongiurare la minaccia.</desc>
-  </programme>
-  <programme start="20261223082425 +0200" stop="20261223103025 +0200" channel="pluto_film_azione">
-    <title lang="it">The Knight Of Shadows</title>
-    <desc lang="it">Pu Songling è un leggendario cacciatore di demoni a cui viene chiesto di indagare sulle sparizioni di alcune ragazze del villaggio. Quando scopre che i crimini sono stati commessi da delle entità malvagie, Pu Songling combatte contro i demoni.</desc>
-  </programme>
-  <programme start="20261223103025 +0200" stop="20261223121325 +0200" channel="pluto_film_azione">
-    <title lang="it">Mega Shark Vs Kolossus</title>
-    <desc lang="it">Mentre sta cercando una nuova fonte di energia, la Russia risveglia involontariamente un gigantesco robot di nome Kolossus creato ai tempi della guerra fredda. Intanto dal fondo dell'oceano emerge un nuovo Mega Shark che minaccia la terra.</desc>
-  </programme>
-  <programme start="20261223121325 +0200" stop="20261223135330 +0200" channel="pluto_film_azione">
-    <title lang="it">Jack Hunter e il tesoro perduto di Ugarit</title>
-    <desc lang="it">L'archeologo Jack Hunter intraprende un avventuroso viaggio in Siria alla ricerca del tesoro che suo padre cercò di trovare, rimanendo però ucciso. In compagnia di Nadia, l'uomo si trova ad affrontare un temibile nemico alleato con la mafia russa.</desc>
-  </programme>
-  <programme start="20261223135330 +0200" stop="20261223152739 +0200" channel="pluto_film_azione">
-    <title lang="it">Finding Steve McQueen</title>
-    <desc lang="it">Ohio, 1972. Harry ama la guida spericolata e Steve McQueen, e pianifica insieme allo zio e ad un gruppo di amici la rapina più grande della storia americana. Pennsylvania, 1980. Harry è ricercato ma ama Molly tanto da volerle raccontare tutta la verità.</desc>
   </programme>
   <programme start="20261223152739 +0200" stop="20261223171423 +0200" channel="pluto_film_azione">
     <title lang="it">Dead Heat</title>
@@ -148,73 +128,45 @@
     <title lang="it">Codice 51</title>
     <desc lang="it">Uno specialista della chimica americano prevede grandi guadagni con una vendita di droga che capita una volta nella vita. Non tutto va come previsto e presto si ritrova invischiato in una rete di inganni.</desc>
   </programme>
-  <programme start="20261224070501 +0200" stop="20261224133000 +0200" channel="pluto_film_azione">
+  <programme start="20261224070501 +0200" stop="20261224084101 +0200" channel="pluto_film_azione">
+    <title lang="it">Fury</title>
+    <desc lang="it">Dopo venti anni di carcere, Foley ha chiuso con la vita da truffatore. L'incontro con Iris lo spinge a credere che cambiar vita sia possibile ma il suo passato ritorna in superficie.</desc>
+  </programme>
+  <programme start="20261224084101 +0200" stop="20261224101501 +0200" channel="pluto_film_azione">
+    <title lang="it">Che botte ragazzi!</title>
+    <desc lang="it">Un losco boss della città, Pat Barnes, ha sfruttato quasi tutti gli abitanti della città. Chi non cede alle sue richieste di solito finisce per morire. Barnes viene finalmente sconfitto da Shanghai Joe.</desc>
+  </programme>
+  <programme start="20261224101501 +0200" stop="20261224120401 +0200" channel="pluto_film_azione">
+    <title lang="it">Otto secondi di gloria</title>
+    <desc lang="it">Pellicola biografica sulla vita di Lane Frost, celebre campione del rodeo. Dalla gioventù, quando Lane, grazie agli insegnamenti del padre, inizia a frequentare le gare, fino a diventare il migliore del mondo.</desc>
+  </programme>
+  <programme start="20261224120401 +0200" stop="20261224134401 +0200" channel="pluto_film_azione">
+    <title lang="it">Martian Land</title>
+    <desc lang="it">Nel futuro, la razza umana vive su Marte, in città protette da enormi campi di forza. Quando una gigantesca tempesta di sabbia sfonda la cupola e distrugge Mars New York, gli abitanti di Mars Los Angeles dovranno cercare di fermare la tempesta.</desc>
+  </programme>
+  <programme start="20261224134401 +0200" stop="20261224151901 +0200" channel="pluto_film_azione">
+    <title lang="it">Lavalantula</title>
+    <desc lang="it">Una violenta eruzione vulcanica sulle montagne di Santa Monica dà vita a una serie di crateri da cui non esce solo lava incandescente, ma anche giganteschi ragni dotati della capacità di sputare fuoco.</desc>
+  </programme>
+  <programme start="20261224151901 +0200" stop="20261224170652 +0200" channel="pluto_film_azione">
+    <title lang="it">Dance to death - Sfida l'arena</title>
+    <desc lang="it">Il mondo è stato distrutto da una catastrofe nucleare. I pochi superstiti devono combattere quotidianamente. Alcuni decidono di scendere nella misteriosa arena di un torneo di ballo ipertecnologico in cui competere per energia vitale.</desc>
+  </programme>
+  <programme start="20261224170652 +0200" stop="20261224233000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261224133000 +0200" stop="20261225013000 +0200" channel="pluto_film_azione">
+  <programme start="20261224233000 +0200" stop="20261225113000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261225013000 +0200" stop="20261225073000 +0200" channel="pluto_film_azione">
+  <programme start="20261225113000 +0200" stop="20261225173000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261223013000 +0200" stop="20261223051638 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261223113000 +0200" stop="20261223155338 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261223051638 +0200" stop="20261223060538 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Doppia elica</title>
-    <desc lang="it">L'Andromeda è coinvolta in una faida tra un pianeta Than e una colonia nietzscheana.</desc>
-  </programme>
-  <programme start="20261223060538 +0200" stop="20261223065438 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Angelo oscuro, demone luminoso</title>
-    <desc lang="it">Uno slipstream catapulta l'Andromeda indietro nel tempo a poco prima della caduta del Commonwealth. L'equipaggio deve intervenire per proteggere la storia.</desc>
-  </programme>
-  <programme start="20261223065438 +0200" stop="20261223074338 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: I legami che accecano</title>
-    <desc lang="it">Dopo aver risposto a una chiamata di soccorso, l'equipaggio raccoglie il fratello di Beka, ora un Wayista, e il suo amico.</desc>
-  </programme>
-  <programme start="20261223074338 +0200" stop="20261223083238 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Le sponde del Lete</title>
-    <desc lang="it">Grazie a un buco nero Dylan riesce a comunicare con la sua ex compagna, 300 anni fa.</desc>
-  </programme>
-  <programme start="20261223083238 +0200" stop="20261223092138 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Una rosa nelle ceneri</title>
-    <desc lang="it">Dylan è prigioniero su un pianeta-prigione e deve trovare una via di fuga mentre l’equipaggio organizza il suo salvataggio.</desc>
-  </programme>
-  <programme start="20261223092138 +0200" stop="20261223101038 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Tutto l'oceano del grande Nettuno</title>
-    <desc lang="it">I Castaliani salgono a bordo dell'Andromeda per ultimare la costituzione del Nuovo Commonwealth. Quando il loro leader viene trovato morto, tutti i sospetti ricadono su Tyr.</desc>
-  </programme>
-  <programme start="20261223101038 +0200" stop="20261223105938 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Le perle che erano i suoi occhi</title>
-    <desc lang="it">Beka viene a sapere che l'ex socio in affari di suo padre è coinvolto nello spaccio di una droga  che da forte dipendenza chiamata Flash.</desc>
-  </programme>
-  <programme start="20261223105938 +0200" stop="20261223114838 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: La matematica delle lacrime</title>
-    <desc lang="it">L'Andromeda scopre la sua nave sorella, la Pax Magellanic. L'equipaggio a bordo della Pax ha 300 anni... ma non è invecchiato di un giorno.</desc>
-  </programme>
-  <programme start="20261223114838 +0200" stop="20261223123738 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Musica di un tamburo distante</title>
-    <desc lang="it">Tyr fa un atterraggio di fortuna  con l'Eureka Maru su un pianeta nietzscheano e perde la memoria. Deve ricordarsi di quello che stava facendo prima che i Nietzscheani scoprano lui e la sua cassa di merci rubate.</desc>
-  </programme>
-  <programme start="20261223123738 +0200" stop="20261223132638 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Harper 2.0</title>
-    <desc lang="it">Dopo aver ricevuto il dono della conoscenza da un Perseide morente, Harper scopre che il Perseide era ricercato da un cacciatore di taglie, il quale ora ha spostato la sua attenzione su Harper.</desc>
-  </programme>
-  <programme start="20261223132638 +0200" stop="20261223141538 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Prospettiva forzata</title>
-    <desc lang="it">Dylan viene arrestato per aver assassinato un dittatore 300 anni fa.</desc>
-  </programme>
-  <programme start="20261223141538 +0200" stop="20261223150438 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: La somma delle parti</title>
-    <desc lang="it">L’Andromeda viene affondata da un drone del Consenso delle Parti, una mitica società meccanica. Nonostante si dimostri inizialmente amichevole, il drone tenta di costringere la nave a unirsi al Consenso.</desc>
-  </programme>
-  <programme start="20261223150438 +0200" stop="20261223155338 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Paura e disgusto nella Via Lattea</title>
-    <desc lang="it">Gerentex è tornato e chiede a Trance e Harper di aiutarlo nel suo nuovo piano: trovare Tarn-Vedra.</desc>
   </programme>
   <programme start="20261223155338 +0200" stop="20261223164238 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Andromeda: Abbandonarsi al destino</title>
@@ -292,15 +244,63 @@
     <title lang="it">Andromeda: Ricordati di tutti i miei peccati</title>
     <desc lang="it">Qualcosa va storto durante l’identificazione di un corpo quando si scopre che l'ex collega di Beka non è affatto morto.</desc>
   </programme>
-  <programme start="20261224072438 +0200" stop="20261224133000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261224072438 +0200" stop="20261224081338 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Danza delle effimere</title>
+    <desc lang="it">L’Andromeda soccorre dei vagabondi in fin di vita che presto si trasformano in zombie controllati da una mente collettiva.</desc>
+  </programme>
+  <programme start="20261224081338 +0200" stop="20261224090238 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: In cielo ora sono tre</title>
+    <desc lang="it">Il motore della creazione è in grado di riscrivere l'universo secondo i desideri del proprietario. Dylan, Beka e Trance devono fare in modo di ottenerlo prima che qualcuno con piani loschi ne entri in possesso.</desc>
+  </programme>
+  <programme start="20261224090238 +0200" stop="20261224095138 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Le cose che non possiamo cambiare</title>
+    <desc lang="it">Dylan perde conoscenza a causa di un buco nero e si ritrova in una realtà alternativa con una moglie e un figlio.</desc>
+  </programme>
+  <programme start="20261224095138 +0200" stop="20261224104038 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Lealtà sconosciuta</title>
+    <desc lang="it">L'equipaggio salva una dei vecchi fondatori del Commonwealth, ma scopre che ciò potrebbe creare più problemi di quanto possa valerne la pena.</desc>
+  </programme>
+  <programme start="20261224104038 +0200" stop="20261224112938 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: La pancia della bestia</title>
+    <desc lang="it">Un mostro spaziale mitologico cerca di divorare l'Andromeda.</desc>
+  </programme>
+  <programme start="20261224112938 +0200" stop="20261224121838 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il cavaliere, la morte e il diavolo</title>
+    <desc lang="it">Dylan tenta di liberare una flotta di navi prigioniere, ma la flotta non sembra che voglia essere liberata. I loro AI temono di essere fatti schiavi dai nuovi capitani.</desc>
+  </programme>
+  <programme start="20261224121838 +0200" stop="20261224130738 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Percezione immacolata</title>
+    <desc lang="it">I Geniti attaccano la moglie di Tyr e la colonia.</desc>
+  </programme>
+  <programme start="20261224130738 +0200" stop="20261224135638 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il tunnel alla fine della luce</title>
+    <desc lang="it">Dylan accoglie a bordo cinquanta partiti per la firma della costituzione del Nuovo Commonwealth, ma scopre presto che ci sono degli intrusi che vogliono ostacolare la firma.</desc>
+  </programme>
+  <programme start="20261224135638 +0200" stop="20261224144538 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Se la ruota è aggiustata</title>
+    <desc lang="it">Beka e Tyr vengono catturati dall'energia di un tunnel dimensionale. Dylan, Trance e Harper devono salvarli prima che distruggano la nave.</desc>
+  </programme>
+  <programme start="20261224144538 +0200" stop="20261224153438 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Frammenti di Rimni</title>
+    <desc lang="it">Dylan viene incastrato per omicidio e deve ripulire la propria reputazione mentre è alla ricerca dei pezzi di un vaso che si dice possa donare al possessore le "benedizioni del cosmo".</desc>
+  </programme>
+  <programme start="20261224153438 +0200" stop="20261224162338 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Pazzi da salvare</title>
+    <desc lang="it">L'equipaggio salva un gruppo di rifugiati ma scopre che sono stati sottoposti a degli esperimenti del governo e sono estremamente instabili.</desc>
+  </programme>
+  <programme start="20261224162338 +0200" stop="20261224171238 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Cui Bono</title>
+    <desc lang="it">Lo zio di Beka si candida per governare il Nuovo Commonwealth, ma l'equipaggio deve proteggerlo a seguito di un tentato omicidio.</desc>
+  </programme>
+  <programme start="20261224171238 +0200" stop="20261224233000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261224133000 +0200" stop="20261225013000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261224233000 +0200" stop="20261225113000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261225013000 +0200" stop="20261225073000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261225113000 +0200" stop="20261225173000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
