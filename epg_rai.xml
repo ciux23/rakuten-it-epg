@@ -200,7 +200,7 @@
   </programme>
   <programme start="20261225123500 +0200" stop="20261225133000 +0200" channel="Rai1.it">
     <title lang="it">Concerto di Natale da Assisi 2026 - 25/12/2026</title>
-    <desc lang="it">Il tradizionale concerto di Natale dalla Basilica Superiore di San Francesco ad Assisi giunge alla sua quarantunesima edizione. Protagonista come ogni anno l'Orchestra Sinfonica Nazionale della Rai diretta in questa occasione dal Maestro David Gimenez. In programma brani musicali tratti dal repertorio sinfonico e altri più popolari della tradizione natalizia. Il concerto sarà arricchito dalla presenza di Roberto Ranfaldi, violino solista e la cantante Amii Stewart. Orchestra Sinfonica Nazionale della Rai. Direttore David Gimenez. Coro di voci bianche I Piccoli Musici. Maestro del coro Mario Mora. Tenori e bassi del Coro Maghini. Maestro del coro Claudio Chiavazza. Con la partecipazione di Roberto Ranfaldi, Violino solista ed Amii Stewart. Produttore esecutivo Eleonora De Angelis. A cura di Claudia Tarantino. Fabrizio Guttuso Alaimo.</desc>
+    <desc lang="it">Il tradizionale concerto di Natale dalla Basilica Superiore di San Francesco ad Assisi giunge alla sua quarantunesima edizione. Protagonista come ogni anno l'Orchestra Sinfonica Nazionale della Rai diretta in questa occasione dal Maestro David Gimenez. In programma brani musicali tratti dal repertorio sinfonico e altri più popolari della tradizione natalizia. Il concerto sarà arricchito dalla presenza di Roberto Ranfaldi, violino solista e la cantante Amii Stewart. Orchestra Sinfonica Nazionale della Rai. Direttore David Gimenez. Coro di voci bianche I Piccoli Musici. Maestro del coro Mario Mora. Tenori e bassi del Coro Maghini. Maestro del coro Claudio Chiavazza. Con la partecipazione di Roberto Ranfaldi, Violino solista ed Amii Stewart. </desc>
   </programme>
   <programme start="20261225133000 +0200" stop="20261225140500 +0200" channel="Rai1.it">
     <title lang="it">TELEGIORNALE</title>
@@ -273,8 +273,12 @@
     <title lang="it">UnoMattina in famiglia - Puntata del 26/12/2026</title>
     <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare.</desc>
   </programme>
-  <programme start="20261226085500 +0200" stop="20261226090000 +0200" channel="Rai1.it">
+  <programme start="20261226085500 +0200" stop="20261226085500 +0200" channel="Rai1.it">
     <title lang="it">Che tempo fa</title>
+  </programme>
+  <programme start="20261226085500 +0200" stop="20261226090000 +0200" channel="Rai1.it">
+    <title lang="it">UnoMattina in famiglia - Puntata del 26/12/2026</title>
+    <desc lang="it">Puntata speciale dedicata alla maratona di Fondazione Telethon per sostenere la ricerca scientifica sulle malattie genetiche rare.</desc>
   </programme>
   <programme start="20261226090000 +0200" stop="20261226090400 +0200" channel="Rai1.it">
     <title lang="it">TG1</title>
@@ -317,7 +321,7 @@
     <title lang="it">Passaggio a Nord-Ovest - Puntata del 26/12/2026</title>
     <desc lang="it">Un lungo viaggio alla scoperta di continenti lontani, di antiche civiltà e di spettacolari fenomeni naturali. Ancora una volta seguiamo l'essere umano e la sua capacità di adattarsi e di trasformare il mondo che lo circonda, e di dare vita, attraverso il proprio ingegno e la propria creatività, a meraviglie dell'arte e della scienza. Un programma di Alberto Angela. Con la collaborazione di Vito Lamberti ed Emilio Quinto. </desc>
   </programme>
-  <programme start="20261226161000 +0200" stop="20261226164800 +0200" channel="Rai1.it">
+  <programme start="20261226161000 +0200" stop="20261226165300 +0200" channel="Rai1.it">
     <title lang="it">A Sua immagine - Puntata del 26/12/2026</title>
     <desc lang="it">Un viaggio tra fede, tradizioni e devozioni con Lorena Bianchetti, commento al Vangelo di Fra Emanuele Gelmi. Al termine In Punta di Matita l'arte con Rodolfo Papa. Conduce Lorena Bianchetti.</desc>
   </programme>
@@ -352,7 +356,7 @@
   </programme>
   <programme start="20261224001000 +0200" stop="20261224013500 +0200" channel="Rai2.it">
     <title lang="it">Natale a Biltmore</title>
-    <desc lang="it">TV MOVIE - Lucy deve realizzare il remake di un vecchio film natalizio. Per trovare l'ispirazione, si reca a Biltmore, dov'era stato girato il film e quando rovescia una clessidra, si trova catapultata nel 1946 sul set originale - ... - (USA, 2023) Commedia Regia di John Putch Con Bethany Joy Lenz, Kristoffer Polaha, Robert Picardo, Annabelle Borke</desc>
+    <desc lang="it">Lucy Hargrove viene ingaggiata per riscrivere la sceneggiatura di un classico natalizio girato nella storica dimora Biltmore. Durante una visita alla tenuta, rovescia una clessidra e si ritrova catapultata nel 1946, sul set originale, in cerca d'ispirazione. Riuscirà a far ritorno nel presente e finire il film?</desc>
   </programme>
   <programme start="20261224013500 +0200" stop="20261224030400 +0200" channel="Rai2.it">
     <title lang="it">Feliz NaviDAD</title>
@@ -377,13 +381,13 @@
     <title lang="it">Piloti</title>
     <desc lang="it">Il commendator Aurelio è il titolare della compagnia aerea low-cost "Piccione AirLines". Sull'aereo e nella cabina di pilotaggio, può accadere di tutto.</desc>
   </programme>
-  <programme start="20261224052500 +0200" stop="20261224060000 +0200" channel="Rai2.it">
+  <programme start="20261224052500 +0200" stop="20261224061500 +0200" channel="Rai2.it">
     <title lang="it">Medici in corsia S4E27 - Sogni e bisogni</title>
     <desc lang="it"> Il parsimonioso direttore della clinica non vuole assumere nuovi assistenti in soccorso di quelli già presenti, i quali si dichiarano sempre più stanchi per il super lavoro.</desc>
   </programme>
   <programme start="20261224060000 +0200" stop="20261224061500 +0200" channel="Rai2.it">
-    <title lang="it">Medici in corsia S4E27 - Sogni e bisogni</title>
-    <desc lang="it"> Il parsimonioso direttore della clinica non vuole assumere nuovi assistenti in soccorso di quelli già presenti, i quali si dichiarano sempre più stanchi per il super lavoro.</desc>
+    <title lang="it">Medici in corsia Sogni e bisogni</title>
+    <desc lang="it">TELEFILM - Il parsimonioso direttore della clinica non vuole assumere nuovi assistenti in soccorso di quelli già presenti, i quali si dichiarano sempre più stanchi per il super lavoro.... - 4^ stagione Con Roy Peter Link, Jane Chirwa, Katharina Nesytowa, Mike Adle, Philipp Danne 2^ parte</desc>
   </programme>
   <programme start="20261224061500 +0200" stop="20261224070500 +0200" channel="Rai2.it">
     <title lang="it">La Grande Vallata S3E16 - Il buon ladrone Episodio 76</title>
@@ -401,8 +405,8 @@
     <desc lang="it">Claire è un'agente di sicurezza a cui viene affidato il compito di vestire i panni della tata della famiglia reale sotto copertura. L'infanzia passata in un orfanotrofio le permetterà, contro ogni previsione, di ritrovare sé stessa in questo ruolo inedito di tata.</desc>
   </programme>
   <programme start="20261224101000 +0200" stop="20261224105500 +0200" channel="Rai2.it">
-    <title lang="it">TG2 Storie. I racconti della settimana</title>
-    <desc lang="it">Le storie e i protagonisti di fatti di cronaca e di costume che si raccontano nella loro quotidianità. Direttore Antonio Preziosi Vicedirettore Alfonso Samengo  Curato e condotto da Adriana Pannitteri</desc>
+    <title lang="it">Tg2 Storie. I racconti della settimana - Puntata del 19/12/2026</title>
+    <desc lang="it">Adriana Pannitteri incontra Arturo Brachetti, artista dalle mille trasformazioni, che racconta gli esordi e il suo percorso artistico. Spazio poi alla storia di Cesidio Perruzza, emigrante italiano che nel 1931 contribuì ad allestire l'albero di Natale del Rockefeller Center, attraverso la testimonianza dei suoi discendenti. Tra gli altri racconti, un reportage dall'Ucraina al seguito dei volontari, la memoria della guerra in Bosnia attraverso l'artista Nebojsa Dimovski e il percorso di riscatto delle donne di una cooperativa di Caserta. E ancora, la storia di un insegnante e artista di strada, quella di un giovane enologo di origini indiane e una mostra a Cinecittà dedicata ai gioielli del cinema. In chiusura, l'incontro con il musicista Max Corfini.</desc>
   </programme>
   <programme start="20261224105500 +0200" stop="20261224110000 +0200" channel="Rai2.it">
     <title lang="it">TG2 Flash</title>
@@ -559,20 +563,16 @@
     <desc lang="it">Il viaggio parte da Ischia, dove la showgirl Cecilia Capriotti guida i telespettatori tra le strade e le piazze dell'incantevole isola campana, svelandone il fascino invernale, le usanze e i volti. Dalle atmosfere marine si passa ai panorami innevati di Madonna di Campiglio: qui Barbara Francesca Ovieni racconta la vita, i sapori e le abitudini di una delle mete alpine più amate dagli italiani. Il viaggio tocca poi Santa Severa, nei pressi di Civitavecchia, dove, tra le mura del suggestivo Castello, Roberta Fiore intreccia storie e aneddoti locali, dimostrando come anche nei piccoli borghi sul mare le festività sappiano accendersi di un'atmosfera incantata.</desc>
   </programme>
   <programme start="20261225175000 +0200" stop="20261225180000 +0200" channel="Rai2.it">
-    <title lang="it">La guerra dei pop corn</title>
-    <desc lang="it">CARTONI ANIMATI - I migliori classici di animazione Disney, con i personaggi più amati da grandi e piccoli.... - Classici Disney</desc>
-  </programme>
-  <programme start="20261225175000 +0200" stop="20261225180000 +0200" channel="Rai2.it">
     <title lang="it">La guerra dei popcorn</title>
     <desc lang="it">Paperino inganna Cip e Ciop facendogli spalare la neve al posto suo mentre prepara i popcorn in casa. Scoperto il trucco, gli scoiattoli entrano e rubano lo snack. Dopo una zuffa per il bottino, i due fanno scoppiare l'intera scatola di mais, costringendo Paperino a spalare una montagna di popcorn!</desc>
   </programme>
   <programme start="20261225180000 +0200" stop="20261225180500 +0200" channel="Rai2.it">
     <title lang="it">Tutti a tavola</title>
-    <desc lang="it">CARTONI ANIMATI - I migliori classici di animazione Disney, con i personaggi più amati da grandi e piccoli.... - Classici Disney</desc>
+    <desc lang="it">I nipoti di Paperino arrivano a pranzo sporchi per aver giocato all'aperto. Paperino li manda a lavarsi; quando scopre che hanno fatto un lavoro poco convincente, li manda a letto senza cena. I ragazzi progettano di procurarsi del cibo; Paperino li raggiunge, ma cade da un dirupo mentre li insegue</desc>
   </programme>
   <programme start="20261225180500 +0200" stop="20261225181500 +0200" channel="Rai2.it">
     <title lang="it">I pompieri di Topolino</title>
-    <desc lang="it">CARTONI ANIMATI - I migliori classici di animazione Disney, con i personaggi più amati da grandi e piccoli.... - Classici Disney</desc>
+    <desc lang="it">Topolino, Paperino e Pippo sono pompieri. Come ci si potrebbe aspettare, i loro tentativi di domare un incendio in una pensione non sono particolarmente efficaci. Sentono Clarabella cantare nella vasca da bagno e la salvano, vasca e tutto, contro la sua volontà</desc>
   </programme>
   <programme start="20261225181500 +0200" stop="20261225181700 +0200" channel="Rai2.it">
     <title lang="it">TG2 L.I.S.</title>
@@ -616,7 +616,7 @@
   </programme>
   <programme start="20261225213000 +0200" stop="20261225232500 +0200" channel="Rai2.it">
     <title lang="it">Elf Me</title>
-    <desc lang="it">1^ Visione Rai - Trip, un elfo costruttore di giocattoli magici, fa amicizia con Elia, un ragazzino vittima di bullismo e riescono insieme a rilanciare il negozio di giocattoli della mamma di Elia, ma un imprenditore senza scrupoli cerca di ostacolarli.</desc>
+    <desc lang="it">Elia, un bambino dislessico vittima dei bulli, vive con la madre che gestisce un negozio di giocattoli in difficoltà. La sua vita cambia quando incontra Trip, un elfo pasticcione e geniale. Insieme affrontano mille avventure per salvare la magia del Natale dai piani del perfido Ciocca, deciso a imporre il suo peluche parlante.</desc>
   </programme>
   <programme start="20261225232500 +0200" stop="20261226000000 +0200" channel="Rai2.it">
     <title lang="it">Techegram Speciale Natale</title>
@@ -838,11 +838,7 @@
     <title lang="it">Caffè Italia - Puntata del 24/12/2026</title>
     <desc lang="it">Greta Mauro e Pino Strabioli danno voce alle figure più interessanti ed emergenti del mondo della letteratura, della musica, del teatro, dell'arte, del cinema e della cultura.</desc>
   </programme>
-  <programme start="20261224164500 +0200" stop="20261224170000 +0200" channel="Rai3.it">
-    <title lang="it">Aspettando Geo</title>
-    <desc lang="it">DOCUMENTARIO - GEO, il programma pomeridiano di Rai Cultura sulla natura, l'ambiente e le culture del mondo, di totale produzione interna, condotto dagli studi di Via Teulada in Roma da Sveva Sagramola ed Emanuele Biggi, in onda tu - tti i giorni in diretta, dal lunedì al venerdì, dalle 16 alle 19.00 su Rai3. - Sveva Sagramola ed Emanuele Biggi Un programma di Marco Castellazzi, Rosario Cutolo, Luigi Felicetti, Chiara Romano, Sveva Sagramola Produttore esecutivo: Sara Mellone Capo progetto: Fausta Vannutelli Coordinamento editoriale: Caterina Manganella  Regia: Michelangelo Pepe</desc>
-  </programme>
-  <programme start="20261224170000 +0200" stop="20261224190000 +0200" channel="Rai3.it">
+  <programme start="20261224164500 +0200" stop="20261224190000 +0200" channel="Rai3.it">
     <title lang="it">Geo - Puntata del 24/12/2026</title>
     <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo".</desc>
   </programme>
@@ -867,33 +863,33 @@
     <title lang="it">Un posto al sole - Puntata del 24/12/2026 EP7099</title>
     <desc lang="it">È la vigilia di Natale, e per tutti sarà un momento di raccoglimento in famiglia: per Raffaele, che troverà il modo, dall'Argentina, di far sentire la sua presenza; per Nunzio e Rossella che, tornati da Madrid, vedranno la loro nuova casa alla Terrazza; per Silvia e Michele, con un'inattesa novità; per Rosa e Damiano, purtroppo ancora in freddo; e per Roberto e Marina, la cui distanza sembra di nuovo enorme.</desc>
   </programme>
-  <programme start="20261224211500 +0200" stop="20261224223500 +0200" channel="Rai3.it">
-    <title lang="it">Kina e Yuk alla scoperta del mondo</title>
-    <desc lang="it">Nel Grande Nord canadese, Kina e Yuk, due volpi artiche dal carattere diverso, affrontano insieme le sfide della vita selvaggia. Tra distese ghiacciate e paesaggi spettacolari, la loro sopravvivenza è minacciata dal riscaldamento globale e dalla presenza umana, che trasformano il loro fragile habitat. Disponibile anche in lingua originale</desc>
+  <programme start="20261224211500 +0200" stop="20261224230500 +0200" channel="Rai3.it">
+    <title lang="it">Anastasia</title>
+    <desc lang="it">Parigi, 1928. Un gruppo di esuli russi incontra una giovane donna senza memoria che potrebbe essere Anastasia, figlia dello zar Nicola II e presunta superstite del massacro dei Romanov. Presentata alla famiglia imperiale, la misteriosa donna si ritrova al centro di intrighi, dubbi sulla sua identità e sentimenti inattesi.</desc>
   </programme>
-  <programme start="20261224223500 +0200" stop="20261224224500 +0200" channel="Rai3.it">
+  <programme start="20261224230500 +0200" stop="20261224231500 +0200" channel="Rai3.it">
     <title lang="it">RaiNews24</title>
   </programme>
-  <programme start="20261224224500 +0200" stop="20261224225000 +0200" channel="Rai3.it">
+  <programme start="20261224231500 +0200" stop="20261224232000 +0200" channel="Rai3.it">
     <title lang="it">Meteo 3</title>
   </programme>
-  <programme start="20261224225000 +0200" stop="20261225002000 +0200" channel="Rai3.it">
+  <programme start="20261224232000 +0200" stop="20261225004000 +0200" channel="Rai3.it">
     <title lang="it">Polar Bear</title>
     <desc lang="it">Narrato nella versione originale dalla due volte candidata all'Oscar Catherine Keener, "Polar Bear" racconta la storia di una neomamma, i cui ricordi d'infanzia la preparano a guidare sé stessa e i suoi cuccioli nel mondo sempre più difficile che, oggigiorno, devono affrontare gli orsi polari.</desc>
   </programme>
-  <programme start="20261225002000 +0200" stop="20261225011000 +0200" channel="Rai3.it">
+  <programme start="20261225004000 +0200" stop="20261225013500 +0200" channel="Rai3.it">
     <title lang="it">Salvador Dalí. Tra Spagna e Italia</title>
     <desc lang="it">La vita, l'opera e il profondo legame con l'Italia di Salvador Dalí, uno dei grandi geni del Novecento. Tra Catalogna e Italia, il documentario ripercorre le sue fonti d'ispirazione, le influenze artistiche e l'eredità di un artista che ha trasformato l'immaginario contemporaneo.</desc>
   </programme>
-  <programme start="20261225011000 +0200" stop="20261225014500 +0200" channel="Rai3.it">
+  <programme start="20261225013500 +0200" stop="20261225020500 +0200" channel="Rai3.it">
     <title lang="it">Save the Date - Puntata del 18/12/2026</title>
     <desc lang="it">Torna in scena Peter Pan – Il Musical; Art is Light al Gazometro di Roma; l'arte di Song Dong; la mostra Dal vivo a Milano – La città come Palcoscenico; a teatro con Un Marito Ideale; Magnus e i suoi fumetti; Lo Schiaccianoci di Mauro Bigonzetti e il libro Saba che danza la speranza di Federico Taddia e Saba Poori. Ed Mondadori.</desc>
   </programme>
-  <programme start="20261225014500 +0200" stop="20261225023500 +0200" channel="Rai3.it">
+  <programme start="20261225020500 +0200" stop="20261225024000 +0200" channel="Rai3.it">
     <title lang="it">Tappeto Rosso - Puntata del 22/12/2026</title>
     <desc lang="it">Cosa propone il cinema durante le festività natalizie? Quali sono i titoli da non perdere? Tappeto Rosso saluta il 2026 con un appuntamento speciale dedicato al cinema delle feste, tra nuove uscite, luoghi simbolo della settima arte, teatro e mostre. Ad aprire la serata è Federico Pontiggia, con il suo consueto corsivo dedicato ai film in uscita: da Salute! di Riccardo Milani a Bentornati al Sud di Luca Miniero, da Just an Illusion - La mia famiglia quasi perfetta di Olivier Nakache ed Éric Toledano a Werwulf di Robert Eggers, fino a Vietato ai minorati con Angelo Duro. E a proposito di sale cinematografiche, "Tappeto Rosso" va alla scoperta dello storico Cinema Fulgor di Rimini, dove Federico Fellini scoprì la passione per il grande schermo. Un luogo simbolo della storia del cinema, tornato al suo antico splendore grazie a un importante restauro e agli allestimenti firmati dal premio Oscar Dante Ferretti. Dal cinema al teatro con "Figli" di Mattia Torre, che dopo le rappresentazioni al Teatro Ambra Jovinelli di Roma prosegue la tournée nei teatri italiani, nell'adattamento e con la regia di Fausto Paravidino. Protagonisti Edoardo Pesce e Silvia D'Amico, affiancati da Carlo De Ruggieri e Cristina Pellegrino. L'arte è protagonista di un servizio dedicato alla mostra "Pontormo", ospitata alle Scuderie del Quirinale di Roma. Matteo Lafranconi, direttore delle Scuderie del Quirinale, ci accompagna alla scoperta dell'originalità e della modernità di uno dei maggiori esponenti del Manierismo italiano. E infine, l'incontro con "I Criticoni", Francesco Alò, Davide Marra e Mattia Ferrari, impegnati in un tour nelle sale italiane tra proiezioni, commenti dal vivo e dibattiti con gli spettatori, per conoscere i film più attesi del nuovo anno.</desc>
   </programme>
-  <programme start="20261225023500 +0200" stop="20261225060000 +0200" channel="Rai3.it">
+  <programme start="20261225024000 +0200" stop="20261225060000 +0200" channel="Rai3.it">
     <title lang="it">RaiNews24</title>
   </programme>
   <programme start="20261225060000 +0200" stop="20261225080000 +0200" channel="Rai3.it">
@@ -1613,39 +1609,39 @@
     <title lang="it">Il Borgo dei Borghi - 4^ Edizione</title>
     <desc lang="it">RUBRICA - Come sempre Camila Raznovich ci guiderà in questo splendido viaggio alla scoperta dei luoghi più affascinanti della nostra penisola, insieme a giurati d'eccezione che incontreremo in location ricche di -  storia e panorami mozzafiato... -  2015 ITA</desc>
   </programme>
-  <programme start="20261225233200 +0200" stop="20261226000600 +0200" channel="Rai5.it">
+  <programme start="20261225233200 +0200" stop="20261226000500 +0200" channel="Rai5.it">
     <title lang="it">Save the Date - Puntata del 25/12/2026</title>
-    <desc lang="it">"Save the Date": gli appuntamenti culturali più importanti, raccontati attraverso i loro protagonisti dalla voce del narratore Nino Graziano Luca, che entra nel merito delle proposte con puntuali commenti. </desc>
+    <desc lang="it">Immancabile a Natale il balletto Lo Schiaccianoci dal Teatro alla Scala; la mostra Nel segno di Leonardo. Allievi e seguaci a Milano; il circo con Le Nozze di Alfonse; L'anno che verrà l'opera pop su Lucio Dalla; a teatro con Storie di Natale; la comicità di Maurizio Lastrico; la fotografia di Fan Ho e il libro di Vladimiro Polchi Webnauti.</desc>
   </programme>
-  <programme start="20261226000600 +0200" stop="20261226010400 +0200" channel="Rai5.it">
+  <programme start="20261226000500 +0200" stop="20261226010300 +0200" channel="Rai5.it">
     <title lang="it">Notti Jazz - Marcus Miller Band</title>
     <desc lang="it">Prima Visione RAI - Il grande Jazz internazionale ha una storia in Italia, fatta di performance uniche. Dalle teche Rai tornano in onda concerti e momenti fuori dal palco, interviste e rarità di archivio che fanno da cornice alle spettacolari esibizioni dei grandi della storia del Jazz.</desc>
   </programme>
-  <programme start="20261226010400 +0200" stop="20261226010600 +0200" channel="Rai5.it">
+  <programme start="20261226010300 +0200" stop="20261226010400 +0200" channel="Rai5.it">
     <title lang="it">Rai News - Notte</title>
     <desc lang="it">Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. -  2025 ITA</desc>
   </programme>
-  <programme start="20261226010600 +0200" stop="20261226015800 +0200" channel="Rai5.it">
+  <programme start="20261226010400 +0200" stop="20261226015700 +0200" channel="Rai5.it">
     <title lang="it">La storia di Freddie Mercury in dieci scatti </title>
     <desc lang="it">Un format che racconta la vita professionale e personale di alcune delle icone pop del nostro tempo partendo da dieci scatti. Repertorio, interviste dirette ai protagonisti, amici e collaboratori. In questo episodio, la storia di Mercury, dalla nascita a Zanzibar alla tragica scomparsa nel 1991.</desc>
   </programme>
-  <programme start="20261226015800 +0200" stop="20261226024500 +0200" channel="Rai5.it">
+  <programme start="20261226015700 +0200" stop="20261226024300 +0200" channel="Rai5.it">
     <title lang="it">Rock Legends: Prince</title>
     <desc lang="it">La storia dell'impareggiabile compositore e polistrumentista scomparso il 21 aprile 2016 all'età di 57 anni. </desc>
   </programme>
-  <programme start="20261226024500 +0200" stop="20261226033800 +0200" channel="Rai5.it">
+  <programme start="20261226024300 +0200" stop="20261226033700 +0200" channel="Rai5.it">
     <title lang="it">Overland 19 - Le Indie di Overland - Colori e riti in Rajasthan - 20/08/2018</title>
     <desc lang="it">Il Rajasthan è quella regione nella quale il più fiabesco degli immaginari collettivi sull'India appare in tutta la sua realtà: in questa straordinaria regione approda la spedizione di Overland 19. L'impressione, in Rajasthan, è di vivere fuori dal mondo in un Eden di bellezza nascosta, di storia passata, di debordante ricchezza millenaria, di battaglie e guerre, di popolazioni miti e devote che vivono nel nulla del deserto. Le fantastiche città incontrate sulla strada avvolgono di magia il team con i loro colori: Jodhpur, la città blu, e Jaipur, la città rosa. La carovana si spinge poi in un villaggio lontano dalle grandi città alla scoperta dei Bishnoi, una tribù di ambientalisti tra i più determinati al mondo. Infine la carovana giunge a Delhi, la maestosa capitale divisa tra modernità e tradizione con molto da offrire. Dalle fortezze ai negozi di lusso, da chef e hotel 5 stelle, alla storia di Ghandi e delle sue lotte per l'abolizione delle caste. Appuntamento lunedì con Overland 19, alla scoperta di "un'altra via per le Indie".</desc>
   </programme>
-  <programme start="20261226033800 +0200" stop="20261226042800 +0200" channel="Rai5.it">
+  <programme start="20261226033700 +0200" stop="20261226042600 +0200" channel="Rai5.it">
     <title lang="it">Grandi migrazioni, un'avventura straordinaria - S1E3 - Zebre</title>
     <desc lang="it">Grandi migrazioni, un'avventura straordinaria - S1E3 - Zebre</desc>
   </programme>
-  <programme start="20261226042800 +0200" stop="20261226045900 +0200" channel="Rai5.it">
+  <programme start="20261226042600 +0200" stop="20261226045800 +0200" channel="Rai5.it">
     <title lang="it">Fano tra terra e mare - Geo 04/04/2023</title>
     <desc lang="it">Fano rappresenta in maniera esemplare la fusione di due culture differenti ma qui diventate complementari: quella del mare che ha contraddistinto la sua storia secolare; e quella di una terra feconda, laboriosa e intraprendente nella quale il cibo è considerato ancora un atto agricolo e l'agricoltura è un atto d'amore. </desc>
   </programme>
-  <programme start="20261226045900 +0200" stop="20261226060400 +0200" channel="Rai5.it">
+  <programme start="20261226045800 +0200" stop="20261226060400 +0200" channel="Rai5.it">
     <title lang="it">Camargue, la terra dai mille contrasti</title>
     <desc lang="it">Terra selvaggia nel territorio francese, dove il Mediterraneo incontra il Rodano e disegna scenari diversi in base alla presenza di acqua dolce o salata.</desc>
   </programme>
@@ -1783,7 +1779,7 @@
   </programme>
   <programme start="20261225011000 +0200" stop="20261225011500 +0200" channel="RaiMovie.it">
     <title lang="it">Anica - Appuntamento al cinema</title>
-    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
   <programme start="20261225011500 +0200" stop="20261225032500 +0200" channel="RaiMovie.it">
     <title lang="it">Sulle ali della musica</title>
@@ -1835,7 +1831,7 @@
   </programme>
   <programme start="20261226003500 +0200" stop="20261226004000 +0200" channel="RaiMovie.it">
     <title lang="it">Anica - Appuntamento al cinema</title>
-    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
   <programme start="20261226004000 +0200" stop="20261226050000 +0200" channel="RaiMovie.it">
     <title lang="it">C'era una volta in America</title>
@@ -1851,7 +1847,7 @@
   </programme>
   <programme start="20261226082500 +0200" stop="20261226083000 +0200" channel="RaiMovie.it">
     <title lang="it">Anica - Appuntamento al cinema</title>
-    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
   <programme start="20261226083000 +0200" stop="20261226101500 +0200" channel="RaiMovie.it">
     <title lang="it">Rumba therapy</title>
@@ -1983,7 +1979,7 @@
   </programme>
   <programme start="20261225045000 +0200" stop="20261225050000 +0200" channel="RaiPremium.it">
     <title lang="it">Piloti 2</title>
-    <desc lang="it">SIT COM - Max Tortora e Enrico Bertolino sono i due piloti della 'Piccione Airlines' nella sitcom ambientata in un aereo in volo.. - di C. Laudisio con M. Tortora, E. Bertolino 2009 ITA</desc>
+    <desc lang="it">Max Tortora e Enrico Bertolino sono i due piloti della 'Piccione Airlines' nella sitcom ambientata in un aereo in volo.</desc>
   </programme>
   <programme start="20261225050000 +0200" stop="20261225063500 +0200" channel="RaiPremium.it">
     <title lang="it">Terapia d'urgenza - S1E15 - La bella e la bestia</title>
@@ -2485,12 +2481,8 @@
     <title lang="it">Mattina 24 - Puntata del 25/12/2026</title>
     <desc lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDIO DIRETTA - , - ,</desc>
   </programme>
-  <programme start="20261225060000 +0200" stop="20261225061500 +0200" channel="RaiNews24.it">
+  <programme start="20261225060000 +0200" stop="20261225063000 +0200" channel="RaiNews24.it">
     <title lang="it">TG PRIMO GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225061500 +0200" stop="20261225063000 +0200" channel="RaiNews24.it">
-    <title lang="it">MATTINA 24 + METEO IN DIRETTA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225063000 +0200" stop="20261225064500 +0200" channel="RaiNews24.it">
@@ -2498,7 +2490,7 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225064500 +0200" stop="20261225065700 +0200" channel="RaiNews24.it">
-    <title lang="it">MATTINA 24</title>
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225065700 +0200" stop="20261225070000 +0200" channel="RaiNews24.it">
@@ -2509,16 +2501,12 @@
     <title lang="it">TITOLI + RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225073000 +0200" stop="20261225074000 +0200" channel="RaiNews24.it">
-    <title lang="it">MATTINA 24</title>
+  <programme start="20261225073000 +0200" stop="20261225074400 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG ALBA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225074000 +0200" stop="20261225075000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA ESTERA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225075000 +0200" stop="20261225080000 +0200" channel="RaiNews24.it">
-    <title lang="it">MATTINA 24 + ISORADIO + METEO LIVE</title>
+  <programme start="20261225074400 +0200" stop="20261225080000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225080000 +0200" stop="20261225082500 +0200" channel="RaiNews24.it">
@@ -2529,11 +2517,11 @@
     <title lang="it">CISS</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225083000 +0200" stop="20261225085500 +0200" channel="RaiNews24.it">
+  <programme start="20261225083000 +0200" stop="20261225085300 +0200" channel="RaiNews24.it">
     <title lang="it">RASSEGNA STAMPA + OSPITE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225085500 +0200" stop="20261225090000 +0200" channel="RaiNews24.it">
+  <programme start="20261225085300 +0200" stop="20261225090000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
@@ -2541,20 +2529,20 @@
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225093000 +0200" stop="20261225094700 +0200" channel="RaiNews24.it">
-    <title lang="it">CRONACHE DALL'ITALIA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225094700 +0200" stop="20261225100000 +0200" channel="RaiNews24.it">
-    <title lang="it">REPLICA RASSEGNA ESTERA</title>
+  <programme start="20261225093000 +0200" stop="20261225100000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI DI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225100000 +0200" stop="20261225103000 +0200" channel="RaiNews24.it">
-    <title lang="it">Inside 24 - Puntata del 25/12/2026</title>
+    <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225103000 +0200" stop="20261225110000 +0200" channel="RaiNews24.it">
-    <title lang="it">INSIDE 24</title>
+  <programme start="20261225103000 +0200" stop="20261225104400 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261225104400 +0200" stop="20261225110000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225110000 +0200" stop="20261225113000 +0200" channel="RaiNews24.it">
@@ -2565,36 +2553,36 @@
     <title lang="it">TG LIS</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225113500 +0200" stop="20261225115000 +0200" channel="RaiNews24.it">
-    <title lang="it">CRONACHE DALL'ITALIA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225115000 +0200" stop="20261225120000 +0200" channel="RaiNews24.it">
-    <title lang="it">FOCUS 24</title>
+  <programme start="20261225113500 +0200" stop="20261225120000 +0200" channel="RaiNews24.it">
+    <title lang="it">FACCIA A FACCIA (REPLICHE)</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225120000 +0200" stop="20261225123000 +0200" channel="RaiNews24.it">
     <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225123000 +0200" stop="20261225130000 +0200" channel="RaiNews24.it">
-    <title lang="it">SPORT 24</title>
+  <programme start="20261225123000 +0200" stop="20261225124500 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225130000 +0200" stop="20261225132800 +0200" channel="RaiNews24.it">
+  <programme start="20261225124500 +0200" stop="20261225130000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261225130000 +0200" stop="20261225132500 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225132800 +0200" stop="20261225133000 +0200" channel="RaiNews24.it">
+  <programme start="20261225132500 +0200" stop="20261225133000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225133000 +0200" stop="20261225134000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG IN INGLESE</title>
+    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225134000 +0200" stop="20261225140000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTIFRUTTI</title>
+    <title lang="it">SAPORI E COLORI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225140000 +0200" stop="20261225143000 +0200" channel="RaiNews24.it">
@@ -2602,31 +2590,27 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225143000 +0200" stop="20261225144500 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+    <title lang="it">SOMMARIO + TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225144500 +0200" stop="20261225150000 +0200" channel="RaiNews24.it">
-    <title lang="it">RUBRICA SUPERCINEMA + LA VIA DEI LIBRI</title>
+    <title lang="it">RUBRICA IN SCENA + LA VIA DEI LIBRI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225150000 +0200" stop="20261225153000 +0200" channel="RaiNews24.it">
-    <title lang="it">Pomeriggio 24 - Puntata del 25/12/2026</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225153000 +0200" stop="20261225155300 +0200" channel="RaiNews24.it">
-    <title lang="it">POMERIGGIO 24</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225155300 +0200" stop="20261225160000 +0200" channel="RaiNews24.it">
-    <title lang="it">NON SOLO 8 MARZO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225160000 +0200" stop="20261225162300 +0200" channel="RaiNews24.it">
+  <programme start="20261225150000 +0200" stop="20261225152600 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225162300 +0200" stop="20261225162600 +0200" channel="RaiNews24.it">
-    <title lang="it">TG UCRAINO</title>
+  <programme start="20261225152600 +0200" stop="20261225153000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261225153000 +0200" stop="20261225160000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261225160000 +0200" stop="20261225162600 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225162600 +0200" stop="20261225163000 +0200" channel="RaiNews24.it">
@@ -2634,55 +2618,50 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225163000 +0200" stop="20261225170000 +0200" channel="RaiNews24.it">
-    <title lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIA</title>
-    <desc lang="it">POMERIGGIO 24 + RUBR. LIVE + RUBR. SOCIAL ROOM - , - ,</desc>
+    <title lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (R</title>
+    <desc lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (REPLICHE) - , - ,</desc>
   </programme>
   <programme start="20261225170000 +0200" stop="20261225173000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225173000 +0200" stop="20261225173300 +0200" channel="RaiNews24.it">
-    <title lang="it">Sera 24 - Puntata del 25/12/2026</title>
+  <programme start="20261225173000 +0200" stop="20261225174500 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225173300 +0200" stop="20261225180000 +0200" channel="RaiNews24.it">
-    <title lang="it">ECONOMIA 24</title>
-    <desc lang="it">,. - ,</desc>
+  <programme start="20261225174500 +0200" stop="20261225180000 +0200" channel="RaiNews24.it">
+    <title lang="it">SAPORI E COLORI</title>
   </programme>
   <programme start="20261225180000 +0200" stop="20261225183000 +0200" channel="RaiNews24.it">
-    <title lang="it">SERA 24</title>
+    <title lang="it">TITOLI + TG SERA EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225183000 +0200" stop="20261225190000 +0200" channel="RaiNews24.it">
-    <title lang="it">SERA 24</title>
-    <desc lang="it">,. - ,</desc>
+    <title lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (R</title>
+    <desc lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (REPLICHE) - , - ,</desc>
   </programme>
   <programme start="20261225190000 +0200" stop="20261225193000 +0200" channel="RaiNews24.it">
     <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225193000 +0200" stop="20261225194500 +0200" channel="RaiNews24.it">
-    <title lang="it">SERA 24 OFF</title>
+  <programme start="20261225193000 +0200" stop="20261225200000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225194500 +0200" stop="20261225200000 +0200" channel="RaiNews24.it">
-    <title lang="it">RULLO SPORT 24</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20261225200000 +0200" stop="20261225202600 +0200" channel="RaiNews24.it">
+  <programme start="20261225200000 +0200" stop="20261225202500 +0200" channel="RaiNews24.it">
     <title lang="it">TG LIS + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225202600 +0200" stop="20261225203000 +0200" channel="RaiNews24.it">
+  <programme start="20261225202500 +0200" stop="20261225203000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225203000 +0200" stop="20261225204500 +0200" channel="RaiNews24.it">
+  <programme start="20261225203000 +0200" stop="20261225204400 +0200" channel="RaiNews24.it">
     <title lang="it">SOMMARIO + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261225204500 +0200" stop="20261225210000 +0200" channel="RaiNews24.it">
-    <title lang="it">RUBRICA SUPERCINEMA + LA VIA DEI LIBRI</title>
+  <programme start="20261225204400 +0200" stop="20261225210000 +0200" channel="RaiNews24.it">
+    <title lang="it">RUBRICA IN SCENA + LA VIA DEI LIBRI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225210000 +0200" stop="20261225213000 +0200" channel="RaiNews24.it">
@@ -2690,11 +2669,11 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225213000 +0200" stop="20261225214500 +0200" channel="RaiNews24.it">
-    <title lang="it">WORLD 24 - I REPORTAGE DI RAINEWS24</title>
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225214500 +0200" stop="20261225220000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTIFRUTTI</title>
+    <title lang="it">SAPORI E COLORI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225220000 +0200" stop="20261225223000 +0200" channel="RaiNews24.it">
@@ -2702,31 +2681,31 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225223000 +0200" stop="20261225230000 +0200" channel="RaiNews24.it">
-    <title lang="it">AMARCORD</title>
+    <title lang="it">OMELIA DI NATALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225230000 +0200" stop="20261225233000 +0200" channel="RaiNews24.it">
-    <title lang="it">NOTTE 24 - RASSEGNA STAMPA</title>
+    <title lang="it">TG NOTTE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261225233000 +0200" stop="20261226000000 +0200" channel="RaiNews24.it">
-    <title lang="it">NOTTE 24 - RASSEGNA STAMPA</title>
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261226000000 +0200" stop="20261226002700 +0200" channel="RaiNews24.it">
-    <title lang="it">TG EDIZIONE PRINCIPALE CON GERENZA</title>
+  <programme start="20261226000000 +0200" stop="20261226002500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG NOTTE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261226002700 +0200" stop="20261226003000 +0200" channel="RaiNews24.it">
+  <programme start="20261226002500 +0200" stop="20261226003000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226003000 +0200" stop="20261226010000 +0200" channel="RaiNews24.it">
-    <title lang="it">AMARCORD</title>
+    <title lang="it">24 MM</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226010000 +0200" stop="20261226013000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA BREVE</title>
+    <title lang="it">TG NOTTE + RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226013000 +0200" stop="20261226020000 +0200" channel="RaiNews24.it">
@@ -2738,19 +2717,23 @@
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226023000 +0200" stop="20261226024500 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA BREVE</title>
+    <title lang="it">RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226024500 +0200" stop="20261226030000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTIFRUTTI BREVE</title>
+    <title lang="it">SAPORI E COLORI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226030000 +0200" stop="20261226031500 +0200" channel="RaiNews24.it">
     <title lang="it">TG NOTTE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261226031500 +0200" stop="20261226040000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA LUNGA - REPLICA DELLE 23</title>
+  <programme start="20261226031500 +0200" stop="20261226033000 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261226033000 +0200" stop="20261226040000 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20261226040000 +0200" stop="20261226043000 +0200" channel="RaiNews24.it">
@@ -2765,9 +2748,13 @@
     <title lang="it">TG ALBA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20261226053000 +0200" stop="20261226060000 +0200" channel="RaiNews24.it">
-    <title lang="it">FOCUS 24</title>
+  <programme start="20261226053000 +0200" stop="20261226055400 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA</title>
     <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20261226055400 +0200" stop="20261226060000 +0200" channel="RaiNews24.it">
+    <title lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDI</title>
+    <desc lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDIO DIRETTA - , - ,</desc>
   </programme>
   <programme start="20261226060000 +0200" stop="20261226062500 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
@@ -3033,29 +3020,29 @@
     <title lang="it">Skeleton: Coppa del Mondo 2026-2027 - Cortina: Mixed Team</title>
     <desc lang="it">A Cortina va in scena il Mixed Team di Coppa del Mondo di skeleton. Sulla pista olimpica Eugenio Monti le coppie composte da un uomo e una donna si sfidano in una prova a squadre, con la somma dei tempi decisiva per la classifica finale.</desc>
   </programme>
-  <programme start="20261224131500 +0200" stop="20261224133000 +0200" channel="RaiSport.it">
+  <programme start="20261224131500 +0200" stop="20261224134000 +0200" channel="RaiSport.it">
     <title lang="it">Passaggi - 27/11/2026</title>
     <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere. A cura della Redazione Speciali di Rai Sport</desc>
   </programme>
-  <programme start="20261224133000 +0200" stop="20261224140500 +0200" channel="RaiSport.it">
+  <programme start="20261224134000 +0200" stop="20261224141000 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di Figura: Campionati Italiani 2026-2027 - 3a giornata: Synchro9 (prima parte)</title>
     <desc lang="it">La terza giornata dei Campionati Italiani di pattinaggio di figura si apre con il Synchro9, il nuovo formato del pattinaggio sincronizzato in cui squadre di nove atlete si esibiscono tra coreografie, precisione tecnica e coordinazione.</desc>
   </programme>
-  <programme start="20261224140500 +0200" stop="20261224151500 +0200" channel="RaiSport.it">
+  <programme start="20261224141000 +0200" stop="20261224151500 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di Figura: Campionati Italiani 2026-2027 - 3a giornata: Programma libero uomini</title>
     <desc lang="it">Sul ghiaccio della Fiera Ice Arena di Rho, i migliori pattinatori italiani si esibiscono nel programma libero maschile, decisivo per l'assegnazione del titolo nazionale.</desc>
   </programme>
-  <programme start="20261224151500 +0200" stop="20261224181500 +0200" channel="RaiSport.it">
+  <programme start="20261224151500 +0200" stop="20261224170000 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di Figura: Campionati Italiani 2026-2027 - 3a giornata: Programma libero donne</title>
     <desc lang="it">Le protagoniste del pattinaggio artistico femminile italiano si sfidano nel programma libero, tra salti, trottole e interpretazione musicale, per conquistare il titolo tricolore.</desc>
   </programme>
-  <programme start="20261224181500 +0200" stop="20261224183500 +0200" channel="RaiSport.it">
-    <title lang="it">Pattinaggio di Figura: Campionati Italiani 2026-2027 -3a giornata: Synchro9 (seconda parte)</title>
-    <desc lang="it">Fase conclusiva della competizione di Synchro9 ai Campionati Italiani di pattinaggio di figura. Le squadre tornano sul ghiaccio della Fiera Ice Arena di Rho per contendersi il titolo nazionale.</desc>
+  <programme start="20261224170000 +0200" stop="20261224174500 +0200" channel="RaiSport.it">
+    <title lang="it">Pattinaggio di Figura: Camp. Italiani 20</title>
+    <desc lang="it">Pattinaggio di Figura: Camp. Italiani 2026 - Rho 3a giornata: Programma Libero Sincro</desc>
   </programme>
-  <programme start="20261224183500 +0200" stop="20261224190000 +0200" channel="RaiSport.it">
-    <title lang="it">Passaggi del 11/12/2026</title>
-    <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere.</desc>
+  <programme start="20261224174500 +0200" stop="20261224190000 +0200" channel="RaiSport.it">
+    <title lang="it">Ciclocross: Coppa del Mondo, Koksijde </title>
+    <desc lang="it">.</desc>
   </programme>
   <programme start="20261224190000 +0200" stop="20261224200000 +0200" channel="RaiSport.it">
     <title lang="it">Radiocorsa del 24/12/2026</title>
