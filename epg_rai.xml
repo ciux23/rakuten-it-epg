@@ -484,7 +484,7 @@
   </programme>
   <programme start="20261225005500 +0200" stop="20261225021900 +0200" channel="Rai2.it">
     <title lang="it">Un Natale tra i fiordi</title>
-    <desc lang="it">TV MOVIE - In cerca di ispirazione per la tesi, JJ incontra Henrik, un ragazzo di Bergen che riconosce in un suo troll intagliato un oggetto della propria città. Per scoprire il segreto della nonna legato a quella statuetta -  e ottenere una proroga per la laurea, JJ parte con lui per la Norvegia durante le festività... - (USA, 2023) Romantico Regia di David Mackay Con Rhiannon Fish, David Elsendoorn, Conor Mullen, Deirdre Monaghan </desc>
+    <desc lang="it">JJ, in lutto per la nonna, e in cerca di ispirazione per la tesi, trova una svolta inaspettata in una statuetta di troll e di una nuova "amicizia", Henrik, un norvegese di Bergen. Accompagnandolo in Norvegia, JJ si immerge nelle tradizioni natalizie della sua famiglia, riscoprendo se stessa e, forse, anche l'amore.</desc>
   </programme>
   <programme start="20261225021900 +0200" stop="20261225022000 +0200" channel="Rai2.it">
     <title lang="it">Meteo 2</title>
@@ -642,16 +642,20 @@
     <desc lang="it">APPUNTAMENTO CINEMA.</desc>
   </programme>
   <programme start="20261226043500 +0200" stop="20261226050500 +0200" channel="Rai2.it">
-    <title lang="it">SKAM Italia Mykonos</title>
-    <desc lang="it">TELEFILM - Le vicende di un gruppo di liceali del J. F. Kennedy di Roma. Diversi per carattere e per situazione personale alle spalle, i ragazzi affrontano le problematiche tipiche dell'adolescenza.... - 4^ stagione Con Ludovica Martino, Federico Cesari, Benedetta Gargari, Beatrice Bruschi -  PROGRAMMA ADATTO AD UNA VISIONE CONGIUNTA CON UN ADULTO</desc>
+    <title lang="it">Skam Italia S4E2 - Mykonos</title>
+    <desc lang="it">Chicco propone una vacanza a Mykonos in una villa con piscina. L'idea piace anche alle rivali UFB, creando nuove dinamiche tra i gruppi. </desc>
   </programme>
-  <programme start="20261226050500 +0200" stop="20261226051500 +0200" channel="Rai2.it">
-    <title lang="it">Zio Gianni - Couchsurfing - Fiorella</title>
-    <desc lang="it">SIT COM - Perso il lavoro e cacciato di casa dalla moglie, Gianni Coletti, a cinquant'anni, si ritrova a dover reinventare la sua vita. Va a vivere in un piccolo appartamento, ma lo deve condividere con tre ra - gazzi ventenni... - Da un'idea di The Pills Con Paolo Calabresi, Luca Di Capua, Cristel Checca, Francesco Russo Regia di Sydney Sibilia e Daniele Grassetti Prodotta da Andrea Paris e Matteo Rovere per IFF</desc>
+  <programme start="20261226050500 +0200" stop="20261226051000 +0200" channel="Rai2.it">
+    <title lang="it">Zio Gianni S1E26 - Il couchsurfing</title>
+    <desc lang="it">I coinquilini di Zio Gianni a sua insaputa hanno ospitato nella loro abitazione una coppia di coniugi stranieri, mediante il servizio di scambio di ospitalità definito "Couchsurfing". La presenza di questi coniugi causerà a Gianni problemi inaspettati.</desc>
+  </programme>
+  <programme start="20261226051000 +0200" stop="20261226051500 +0200" channel="Rai2.it">
+    <title lang="it">Zio Gianni S1E27 - Fiorella</title>
+    <desc lang="it">Zio Gianni è in crisi perché è arrivato il giorno di firmare le carte della separazione da sua moglie Fiorella, così si affida ai consigli dei suoi coinquilini, che escogitano un piano per farli riavvicinare.</desc>
   </programme>
   <programme start="20261226051500 +0200" stop="20261226052000 +0200" channel="Rai2.it">
-    <title lang="it">Impazienti - Malatissimi - Uso personale</title>
-    <desc lang="it">Impazienti - Malatissimi - Uso personale - Il modello - Passatempo - SIT COM - Una manovra imprevista e crash... un incidente! Nessuna ferita, per fortuna, ma ha inizio di un'interminabile controversia tra -  due automobilisti coll'unico obiettivo d'incassare un risarcimento... - Da un'idea di Massimiliano Tortora Con Enrico Bertolino e Max Tortora Regia di Celeste Laudisio</desc>
+    <title lang="it">Impazienti - S1E12 - Malatissimi - Uso personale - Il modello - Passatempo</title>
+    <desc lang="it">Dolori intercostali e una sanità che lascia un po' a desiderare.</desc>
   </programme>
   <programme start="20261226052000 +0200" stop="20261226053000 +0200" channel="Rai2.it">
     <title lang="it">Piloti</title>
@@ -952,11 +956,7 @@
     <title lang="it">Geo - Gusto Italiano - 25/12/2026</title>
     <desc lang="it">Introdotti da Sveva Sagramola, i documentari di Marita Langella per la rubrica "Gusto Italiano" sono dedicati alla nostra cultura agroalimentare e realizzati con il ministero dell'Agricoltura, della Sovranità alimentare e delle Foreste.</desc>
   </programme>
-  <programme start="20261225153500 +0200" stop="20261225170000 +0200" channel="Rai3.it">
-    <title lang="it">Aspettando Geo</title>
-    <desc lang="it">DOCUMENTARIO - GEO, il programma pomeridiano di Rai Cultura sulla natura, l'ambiente e le culture del mondo, di totale produzione interna, condotto dagli studi di Via Teulada in Roma da Sveva Sagramola ed Emanuele Biggi, in onda tu - tti i giorni in diretta, dal lunedì al venerdì, dalle 16 alle 19.00 su Rai3. - Sveva Sagramola ed Emanuele Biggi Un programma di Marco Castellazzi, Rosario Cutolo, Luigi Felicetti, Chiara Romano, Sveva Sagramola Produttore esecutivo: Sara Mellone Capo progetto: Fausta Vannutelli Coordinamento editoriale: Caterina Manganella  Regia: Michelangelo Pepe</desc>
-  </programme>
-  <programme start="20261225170000 +0200" stop="20261225190000 +0200" channel="Rai3.it">
+  <programme start="20261225153500 +0200" stop="20261225190000 +0200" channel="Rai3.it">
     <title lang="it">Geo - Puntata del 25/12/2026</title>
     <desc lang="it">Sveva Sagramola ed Emanuele Biggi raccontano le persone, le meraviglie e le fragilità del nostro pianeta, grazie agli esperti in studio e i grandi documentari di "Geo".</desc>
   </programme>
