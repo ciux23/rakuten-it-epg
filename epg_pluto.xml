@@ -12,21 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261225113000 +0200" stop="20261225141236 +0200" channel="pluto_film_tv">
+  <programme start="20261225170000 +0200" stop="20261225204729 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261225141236 +0200" stop="20261225163836 +0200" channel="pluto_film_tv">
-    <title lang="it">L'eccezione alla regola</title>
-    <desc lang="it">Nella Hollywood del 1958, due aspiranti amanti lottano con la propria fede religiosa e le regole imposte dall'eccentrico capo Howard Hughes che ostacolano la loro relazione.</desc>
-  </programme>
-  <programme start="20261225163836 +0200" stop="20261225182129 +0200" channel="pluto_film_tv">
-    <title lang="it">Mr. Magorium e la bottega delle meraviglie</title>
-    <desc lang="it">Molly Mahoney è la goffa e insicura della Bottega delle Meraviglie di Mr. Magorium, il negozio di giocattoli più strano e fantastico del mondo.</desc>
-  </programme>
-  <programme start="20261225182129 +0200" stop="20261225204729 +0200" channel="pluto_film_tv">
-    <title lang="it">L'eccezione alla regola</title>
-    <desc lang="it">Nella Hollywood del 1958, due aspiranti amanti lottano con la propria fede religiosa e le regole imposte dall'eccentrico capo Howard Hughes che ostacolano la loro relazione.</desc>
   </programme>
   <programme start="20261225204729 +0200" stop="20261225223040 +0200" channel="pluto_film_tv">
     <title lang="it">La storia infinita</title>
@@ -72,33 +60,37 @@
     <title lang="it">Acchiappa la stella cadente</title>
     <desc lang="it">Sydney Clarke (Sela Ward), una famosa attrice viziata, sta girando un film quando scopre il tradimento del suo fidanzato. Dopo aver lasciato il set infuriata si ritrova bloccata da sola in una piccola cittadina, dove si rifugia per un po’.</desc>
   </programme>
-  <programme start="20261226170910 +0200" stop="20261226233000 +0200" channel="pluto_film_tv">
+  <programme start="20261226170910 +0200" stop="20261226185221 +0200" channel="pluto_film_tv">
+    <title lang="it">La storia infinita</title>
+    <desc lang="it">Un ragazzino di 10 anni, prende un libro intitolato La storia infinita in una vecchia libreria, e inizia a sfogliarlo. Legge la storia di Fantasia, una terra magica governata dall'Imperatrice Bambina e abitata da tutti i tipi di creature meravigliose.</desc>
+  </programme>
+  <programme start="20261226185221 +0200" stop="20261226204441 +0200" channel="pluto_film_tv">
+    <title lang="it">Uncle Drew</title>
+    <desc lang="it">Il giovane proprietario di una squadra e Uncle Drew (L’All-Star NBA Kyrie Irving) riuniscono la vecchia squadra di Drew per dimostrare che un gruppo di settuagenari può ancora vincere un grande torneo.</desc>
+  </programme>
+  <programme start="20261226204441 +0200" stop="20261226223041 +0200" channel="pluto_film_tv">
+    <title lang="it">Girl In Progress</title>
+    <desc lang="it">Mentre Grace, una mamma single, si divide tra il lavoro, i conti e la sua relazione con un medico sposato, sua figlia Ansiedad trova una scorciatoia per diventare adulta prendendo ispirazione da un romanzo di formazione che sta leggendo per la scuola.</desc>
+  </programme>
+  <programme start="20261226223041 +0200" stop="20261227002309 +0200" channel="pluto_film_tv">
+    <title lang="it">The Humbling</title>
+    <desc lang="it">Simon Axler, celebre attore ormai in crisi, ha perso fiducia nel proprio talento e nella vita. L’incontro con la giovane e imprevedibile Pegeen riaccende in lui passione e desiderio, dando vita a una relazione destinata a sconvolgere ogni certezza.</desc>
+  </programme>
+  <programme start="20261227002309 +0200" stop="20261227050000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261226233000 +0200" stop="20261227113000 +0200" channel="pluto_film_tv">
+  <programme start="20261227050000 +0200" stop="20261227170000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261227113000 +0200" stop="20261227173000 +0200" channel="pluto_film_tv">
+  <programme start="20261227170000 +0200" stop="20261227230000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261225113000 +0200" stop="20261225153026 +0200" channel="pluto_film_azione">
+  <programme start="20261225170000 +0200" stop="20261225203815 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261225153026 +0200" stop="20261225170259 +0200" channel="pluto_film_azione">
-    <title lang="it">Trading Paint - Oltre La Leggenda</title>
-    <desc lang="it">Cam, figlio di Sam Munroe (John Travolta), lascia la squadra del padre per correre con i rivali guidati da Linsky (Michael Madsen). Tra padre e figlio nasce una forte rivalità che si sfoga in una gara mozzafiato per il titolo di campione</desc>
-  </programme>
-  <programme start="20261225170259 +0200" stop="20261225184615 +0200" channel="pluto_film_azione">
-    <title lang="it">Jack Hunter e la tomba di Akhenaton</title>
-    <desc lang="it">Mentre è sulle tracce del tesoro di Ugarit, Jack Hunter si reca in Turchia, dove viene informato su un presunto complotto tra americani e mafiosi russi per impossessarsi della Stella del Cielo, un artefatto dagli straordinari poteri.</desc>
-  </programme>
-  <programme start="20261225184615 +0200" stop="20261225203815 +0200" channel="pluto_film_azione">
-    <title lang="it">Gli irriducibili</title>
-    <desc lang="it">Due fratelli ereditano una fattoria dal padre, ma dopo qualche anno la difficile situazione economica spinge i due ad appiccare un incendio alla proprietà e mettendosi però contro la legge, con la quale lotteranno fino alla fine.</desc>
   </programme>
   <programme start="20261225203815 +0200" stop="20261225223015 +0200" channel="pluto_film_azione">
     <title lang="it">Furious Speed - Curve Pericolose</title>
@@ -148,53 +140,33 @@
     <title lang="it">Pressione in cabina</title>
     <desc lang="it">Un jet commerciale totalmente automatizzato viene hackerato durante il viaggio inaugurale e un pilota della Marina caduto in disgrazia e un eccentrico tecnico devono correre contro il tempo per trovare il sabotatore.</desc>
   </programme>
-  <programme start="20261226180143 +0200" stop="20261226233000 +0200" channel="pluto_film_azione">
+  <programme start="20261226180143 +0200" stop="20261226204043 +0200" channel="pluto_film_azione">
+    <title lang="it">T-34 Eroi D'Acciaio</title>
+    <desc lang="it">Nel 1944, un coraggioso gruppo di soldati russi riuscì a fuggire dalla prigionia tedesca in un leggendario carro armato T-34 semidistrutto. Erano tempi di coraggio indimenticabile, feroci combattimenti, amore e miracoli leggendari.</desc>
+  </programme>
+  <programme start="20261226204043 +0200" stop="20261226223043 +0200" channel="pluto_film_azione">
+    <title lang="it">Striscia Vincente</title>
+    <desc lang="it">Un padre di famiglia riesce a escogitare un sistema per vincere alla roulette grazie ad abili trucchi mentali e calcoli matematici.</desc>
+  </programme>
+  <programme start="20261226223043 +0200" stop="20261227003205 +0200" channel="pluto_film_azione">
+    <title lang="it">The Grey</title>
+    <desc lang="it">Con Liam Neeson, un thriller d’azione sulla sopravvivenza in natura selvaggia. Dopo un incidente aereo, operai di una piattaforma petrolifera si ritrovano sperduti in Alaska. Per sopravvivere devono affrontare il clima estremo e un branco di lupi affamati</desc>
+  </programme>
+  <programme start="20261227003205 +0200" stop="20261227050000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261226233000 +0200" stop="20261227113000 +0200" channel="pluto_film_azione">
+  <programme start="20261227050000 +0200" stop="20261227170000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261227113000 +0200" stop="20261227173000 +0200" channel="pluto_film_azione">
+  <programme start="20261227170000 +0200" stop="20261227230000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261225113000 +0200" stop="20261225151538 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261225170000 +0200" stop="20261225214738 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261225151538 +0200" stop="20261225160438 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Esaltazione della ragione, figlia gloriosa</title>
-    <desc lang="it">L'equipaggio viene ingaggiato per salvare una principessa da un famigerato fuorilegge. Ma la principessa in verità sta scappando dal padre che vuole ucciderla.</desc>
-  </programme>
-  <programme start="20261225160438 +0200" stop="20261225165338 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Il tormento, il rilascio</title>
-    <desc lang="it">Il Commonwealth è sotto il controllo dei Collector, i quali mettono sotto processo l'equipaggio dell’Andromeda.</desc>
-  </programme>
-  <programme start="20261225165338 +0200" stop="20261225174238 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: La strategia del ragno</title>
-    <desc lang="it">L'Andromeda scopre un carico di bio-armature.</desc>
-  </programme>
-  <programme start="20261225174238 +0200" stop="20261225183138 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Il calore di una luce invisibile</title>
-    <desc lang="it">Un dispositivo sperimentale che permette di nascondersi catapulta Dylan in un universo alternativo.</desc>
-  </programme>
-  <programme start="20261225183138 +0200" stop="20261225192038 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Gli altri</title>
-    <desc lang="it">L'Andromeda si ritrova nel mezzo di una guerra tra due navi, oltre che una malattia mortale.</desc>
-  </programme>
-  <programme start="20261225192038 +0200" stop="20261225200938 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: La paura brucia fino ad incenerire</title>
-    <desc lang="it">Dylan cade in un tranello e viene rapito da Rev. Un Collector si rivela inaspettatamente un alleato dell’equipaggio.</desc>
-  </programme>
-  <programme start="20261225200938 +0200" stop="20261225205838 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Perso in uno spazio inesistente</title>
-    <desc lang="it">L'Abisso ha infettato Beka. L'equipaggio deve cercare di salvarla.</desc>
-  </programme>
-  <programme start="20261225205838 +0200" stop="20261225214738 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Accorciando il divario del diavolo</title>
-    <desc lang="it">Dopo che alcuni membri dell'equipaggio sono stati catturati, Harper deve studiare un ponte temporale per conto del Patriarca.</desc>
   </programme>
   <programme start="20261225214738 +0200" stop="20261225223638 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Andromeda: Fidarsi del labirinto gordiano</title>
@@ -292,15 +264,43 @@
     <title lang="it">Andromeda: La luce di un nuovo giorno</title>
     <desc lang="it">Un capo militare convince i suoi seguaci che l'imminente distruzione dei pianeti esterni è un complotto per saccheggiare il loro pianeta.</desc>
   </programme>
-  <programme start="20261226172338 +0200" stop="20261226233000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261226172338 +0200" stop="20261226181238 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il caos e la sua calma</title>
+    <desc lang="it">Dylan, Rhade e Beka uniscono le forze per salvare Trance da Methus-2 e Harper dal Generale Burma.</desc>
+  </programme>
+  <programme start="20261226181238 +0200" stop="20261226190138 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il cuore del viaggio (Parte 1)</title>
+    <desc lang="it">L'equipaggio lascia finalmente il sistema Seefra e scopre che Dylan è l'ultimo Paradine.</desc>
+  </programme>
+  <programme start="20261226190138 +0200" stop="20261226195038 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il cuore del viaggio (Parte 2)</title>
+    <desc lang="it">Nell’ultimo episodio della serie, la battaglia finale per salvare il Nuovo Commonwealth del Sistema ha inizio.</desc>
+  </programme>
+  <programme start="20261226195038 +0200" stop="20261226203938 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Lo shock del nuovo (puntata pilota)</title>
+    <desc lang="it">Un mutante psionico in fuga da misteriosi agenti governativi viene salvato da una squadra di compagni "Nuovi Mutanti", il gruppo noto come Mutant X.</desc>
+  </programme>
+  <programme start="20261226203938 +0200" stop="20261226212838 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Io urlo con il corpo elettrico</title>
+    <desc lang="it">Brennan viene catturato e cade sotto il controllo di Eckhart, ed è costretto a lavorare contro i Nuovi Mutanti.</desc>
+  </programme>
+  <programme start="20261226212838 +0200" stop="20261226221738 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Roulette russa</title>
+    <desc lang="it">Mutant X viene in aiuto di un'adolescente Nuovo Mutante inseguita dai russi perché possiede il segreto di una nuova arma progettata contro i mutanti.</desc>
+  </programme>
+  <programme start="20261226221738 +0200" stop="20261226230638 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Mutant X: Pazza d'amore</title>
+    <desc lang="it">Shalimar si avvicina a un altro feral quando è "lussuria a prima vista", ma le cose si complicano quando il suo nuovo ragazzo cerca di trovare una cura per la sua condizione.</desc>
+  </programme>
+  <programme start="20261226230638 +0200" stop="20261227050000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261226233000 +0200" stop="20261227113000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261227050000 +0200" stop="20261227170000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261227113000 +0200" stop="20261227173000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20261227170000 +0200" stop="20261227230000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
