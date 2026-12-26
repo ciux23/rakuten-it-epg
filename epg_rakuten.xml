@@ -25,56 +25,9 @@
     <icon src="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/2571a4fa-c9b2-48db-bfef-ece8f3846316.jpeg"></icon>
   </channel>
   <channel id="crime-rakuten-tv">
-    <display-name lang="it">crime-rakuten-tv</display-name>
+    <display-name lang="it">Serie Crime - Rakuten TV</display-name>
+    <icon src="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f9577d8c-bbb7-4055-919a-66c9ad8ee701.jpeg"></icon>
   </channel>
-  <programme start="20261225002201 +0100" stop="20261225024716 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">The Balkan line</title>
-    <desc lang="it">Dopo il bombardamento di Belgrado da parte della NATO, l'esercito kosovaro è costretto a ritirarsi, lasciando il territorio in balia dei terroristi. Un manipolo scelto di soldati russi riceve l'incarico di difendere l'aeroporto di Pristina.</desc>
-  </programme>
-  <programme start="20261225024717 +0100" stop="20261225043247 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Babadook</title>
-    <desc lang="it">Sei anni dopo la violenta morte del marito, Amelia deve fare i conti con gli incubi di Samuel, il figlio di sei anni. I sogni del bambino sono tormentati dalla presenza di un mostro che ha intenzione di uccidere lui e sua madre.</desc>
-  </programme>
-  <programme start="20261225043248 +0100" stop="20261225061238 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">The Runner</title>
-    <desc lang="it">Ambientato dopo il disastro della piattaforma petrolifera Deepwater Horizon, il film racconta la storia del deputato Colin Price, un membro idealista del Congresso di New Orleans che è costretto a scendere a patti con le industrie coinvolte che lo ricattano per la sua relazione extra-coniugale.</desc>
-  </programme>
-  <programme start="20261225061239 +0100" stop="20261225081315 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Mortdecai</title>
-    <desc lang="it">Alle prese con alcuni russi arrabbiati, con l'MI5 inglese, con sua moglie e con un terrorista internazionale, il disinvolto trafficante d'arte e piccola canaglia Charlie Mortdecai deve attraversare il mondo armato solo della sua bellezza e del suo fascino mentre cerca di recuperare un quadro rubato.</desc>
-  </programme>
-  <programme start="20261225081316 +0100" stop="20261225103532 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Rob-B-Hood</title>
-    <desc lang="it">Fong è un ladro che ha il vizio del gioco. L'occasione per fare un po' di soldi si presenta quando un magnate gli offre l'incarico di rapire un bambino. L'uomo accetta, ma l'unico problema è che deve prendersi cura del piccolo per qualche giorno.</desc>
-  </programme>
-  <programme start="20261225103533 +0100" stop="20261225122715 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Il Fidanzato Di Mia Sorella</title>
-    <desc lang="it">Un carismatico professore di poesia di Cambridge, che vive a Los Angeles, vede la sua vita spensierata stravolta quando una studentessa con cui ha una relazione rimane incinta.</desc>
-  </programme>
-  <programme start="20261225122716 +0100" stop="20261225143935 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Byzantium</title>
-    <desc lang="it">Eleanor (Gemma Anterton) e Clara (Saoirse Ronan), due misteriose e giovani donne senza un soldo, fuggono dalla scena di un violento crimine e trovano riparo in una localita costiera, dormendo sul lungomare o in motel fatiscenti.</desc>
-  </programme>
-  <programme start="20261225143936 +0100" stop="20261225163811 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Monte Carlo</title>
-    <desc lang="it">A Parigi, Grace e le sue amiche sono in un albergo di lusso, quando una di loro viene scambiata per una ricca ereditiera. Neanche il tempo di chiarire, che già sono verso Monte Carlo…</desc>
-  </programme>
-  <programme start="20261225163812 +0100" stop="20261225184644 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">The Imitation game</title>
-    <desc lang="it">Ritratto intenso e inquietante di un brillante e complesso uomo, THE IMITATION GAME mostra un genio che, sotto una pressione angosciante, ha contribuito a ridurre la durata della guerra e, quindi, a salvare milioni di vite.</desc>
-  </programme>
-  <programme start="20261225184645 +0100" stop="20261225203716 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Red Rock West</title>
-    <desc lang="it">Con Nicolas Cage, Dennis Hopper e Lara Flynn Boyle, RED ROCK WEST è un poliziesco che racconta la storia di un uomo qualunque scambiato per sicario professionista</desc>
-  </programme>
-  <programme start="20261225203717 +0100" stop="20261225223158 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Professore per amore</title>
-    <desc lang="it">Keith Michaels, sceneggiatore premio Oscar caduto in disgrazia, accetta un lavoro come docente di scrittura in una cittadina di provincia. L'incontro con un'intelligente studentessa gli farà riscoprire la passione per l'insegnamento e l'amore.</desc>
-  </programme>
-  <programme start="20261225223159 +0100" stop="20261226005020 +0100" channel="top-movies-rakuten-tv">
-    <title lang="it">Il lato positivo</title>
-    <desc lang="it">Adattamento cinematografico del best seller di Matthew Quick "L'orlo argenteo delle nuvole", toccante commedia sull’amore e sulle seconde occasioni della vita. Pat Peoples, ex insegnante di storia delle superiori, è stato appena dimesso da un istituto per malattie mentali.</desc>
-  </programme>
   <programme start="20261226005021 +0100" stop="20261226032036 +0100" channel="top-movies-rakuten-tv">
     <title lang="it">Amsterdam</title>
     <desc lang="it">Un giallo originale su un intrigo sconvolgente della storia americana.</desc>
@@ -176,57 +129,57 @@ e i Danesi, mentre a sud si sono stanziati i Franchi.</desc>
     <title lang="it">Fight Club</title>
     <desc lang="it">Il protagonista è un rappresentante annoiato e stanco del proprio lavoro, che non dorme più la notte. Per non cadere in depressione frequenta un gruppo di discussione di malati, grazie ai quali si sente finalmente bene.</desc>
   </programme>
-  <programme start="20261225001903 +0100" stop="20261225021225 +0100" channel="action-rakuten-tv">
-    <title lang="it">American Sicario</title>
-    <desc lang="it">Danny Trejo in un adrenalinico action. Il gangster Erik Vasquez cerca di diventare il leader assoluto della malavita messicana. Sparatorie, potere, denaro, avidità e tradimenti nella storia dell'ascesa e della caduta del primo signore della droga di origine americana in Messico.</desc>
+  <programme start="20261228010855 +0100" stop="20261228031156 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">American Pastoral</title>
+    <desc lang="it">Seymour Levov ha avuto solo successi nella sua vita. Ma il suo equilibrio perfetto si sconvolge quando la figlia è coinvolta in un attentato terroristico.</desc>
   </programme>
-  <programme start="20261225021226 +0100" stop="20261225034740 +0100" channel="action-rakuten-tv">
-    <title lang="it">Hard Night Falling</title>
-    <desc lang="it">Durante una serata di gala, una banda armata fa irruzione in una villa nel tentativo di rubare l'oro posseduto dall'uomo d'affari Giuliano Rossini. Uno degli ospiti di Rossini è un agente segreto straniero che lotterà per salvare gli ostaggi e l'oro.</desc>
+  <programme start="20261228031157 +0100" stop="20261228045759 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Urla silenziose (Eden)</title>
+    <desc lang="it">Eden è una giovane ragazza coreana-americana, rapita nel Nuovo Messico e costretta a prostituirsi nel Nevada vicino a Las Vegas. Nei due anni di prigionia, Eden unisce le forze con i suoi rapitori in una disperata lotta per la sopravvivenza, fino al riscatto finale.</desc>
   </programme>
-  <programme start="20261225034741 +0100" stop="20261225053021 +0100" channel="action-rakuten-tv">
-    <title lang="it">Morning Star</title>
-    <desc lang="it">Dopo una campale battaglia, un uomo è sulla via del ritorno a casa ma il suo è un viaggio in un universo dimenticato e buio. Lungo il percorso, lo attendono incontri con personaggi strani e malefici e battaglie per la sua libertà.</desc>
+  <programme start="20261228045800 +0100" stop="20261228065843 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Half Nelson</title>
+    <desc lang="it">Ryan Gosling è Dan, un insegnante di una scuola pubblica brillante e capace di motivare i suoi allievi. Ma giunta la sera vive un profondo tormento interiore che lo porta a consumare la sua esistenza nell'abuso di alcool e droghe. Sarà la nascita dell'amicizia con un'allieva a cambiare tutto.</desc>
   </programme>
-  <programme start="20261225053022 +0100" stop="20261225065649 +0100" channel="action-rakuten-tv">
-    <title lang="it">Big Ass Spider!</title>
-    <desc lang="it">Uno sterminatore e il suo assistente si trovano coinvolti in un'epica battaglia quando l'esercito americano si rendeconto di non riuscire a contenere un ragno gigante alieno che vaga infuriato per la città di Los Angeles.</desc>
+  <programme start="20261228065844 +0100" stop="20261228065959 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">La programmazione riprenderà a breve</title>
+    <desc lang="it">Ci stiamo concedendo un sonno riparatore per tornare più belli di prima! Resta sintonizzato e presto arriveranno altre proposte straordinarie di intrattenimento a cura di Rakuten TV.</desc>
   </programme>
-  <programme start="20261225065650 +0100" stop="20261225084156 +0100" channel="action-rakuten-tv">
-    <title lang="it">Elektra</title>
-    <desc lang="it">Elektra la femme fatale della Marvel, dimostra che l'eroina più sexy della storia dei fumetti può uccidere anche solo con uno sguardo. Riportata alla vita dopo aver subito ferite mortali in Daredevil, Elektra ora vive per uccidere: è l'assassina più abile e spietata del mondo.</desc>
+  <programme start="20261228070000 +0100" stop="20261228091219 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Byzantium</title>
+    <desc lang="it">Eleanor (Gemma Anterton) e Clara (Saoirse Ronan), due misteriose e giovani donne senza un soldo, fuggono dalla scena di un violento crimine e trovano riparo in una localita costiera, dormendo sul lungomare o in motel fatiscenti.</desc>
   </programme>
-  <programme start="20261225084157 +0100" stop="20261225104233 +0100" channel="action-rakuten-tv">
-    <title lang="it">Mortdecai</title>
-    <desc lang="it">Alle prese con alcuni russi arrabbiati, con l'MI5 inglese, con sua moglie e con un terrorista internazionale, il disinvolto trafficante d'arte e piccola canaglia Charlie Mortdecai deve attraversare il mondo armato solo della sua bellezza e del suo fascino mentre cerca di recuperare un quadro rubato.</desc>
+  <programme start="20261228091220 +0100" stop="20261228105934 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Quel momento imbarazzante</title>
+    <desc lang="it">Tre migliori amici si fanno una promessa: quella di restare tutti single. Hanno infatti timore che le relazioni serie possano annullare le loro personalità e far cambiare il loro rapporto di amicizia. Nel momento in cui meno se lo aspettano però tre ragazze gli faranno cambiare idea.</desc>
   </programme>
-  <programme start="20261225104234 +0100" stop="20261225122652 +0100" channel="action-rakuten-tv">
-    <title lang="it">Viaggio in paradiso</title>
-    <desc lang="it">Driver è un criminale in fuga verso il Messico, ma i poliziotti messicani lo arrestano e finisce a El Pueblito. La prigione di fatto è gestita da un clan di criminali grazie ai corrotti agenti di custodia. Lo aiuteranno una donna e il suo bambino di dieci anni che nasconde un terribile segreto.</desc>
+  <programme start="20261228105935 +0100" stop="20261228124858 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Tutto su mia madre</title>
+    <desc lang="it">Esteban è alla ricerca della sua parte mancante, il padre. Ma sarà la madre ad intraprendere il viaggio che la porterà a delle scoperte sconvolgenti.</desc>
   </programme>
-  <programme start="20261225122653 +0100" stop="20261225143224 +0100" channel="action-rakuten-tv">
-    <title lang="it">Pharaoh's War: Battaglia nel deserto</title>
-    <desc lang="it">Rick, un militare dal passato misterioso, guida e protegge un gruppo di rifugiati egiziani attraverso città bombardate nella terra del deserto per proteggerli da un gruppo di mercenari, guidati da Frank.</desc>
+  <programme start="20261228124859 +0100" stop="20261228145105 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Dylan Dog</title>
+    <desc lang="it">Deciso a lasciare mostri e non morti al loro mondo, l'indagatore dell'incubo Dylan Dog viene richiamato suo malgrado in servizio dalla bionda Elizabeth, per far luce sulla misteriosa morte di suo padre.</desc>
   </programme>
-  <programme start="20261225143225 +0100" stop="20261225163751 +0100" channel="action-rakuten-tv">
-    <title lang="it">Nato campione</title>
-    <desc lang="it">Mickey Kelley, ex marine degli USA, si rivela un prodigio nelle arti marziali miste. Nonostante venga screditato per la sua età, Kelley diventa una delle prime cinture nere americane di jiu-jitsu brasiliano, sfidando in prima persona sé stesso iscrivendosi ad un torneo MMA non autorizzato.</desc>
+  <programme start="20261228145106 +0100" stop="20261228164523 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Equals</title>
+    <desc lang="it">In un mondo privo di avidità, povertà, violenza e sentimenti, una malattia minaccia di risvegliare emozioni sopite, instillando l'amore, la sensibilità e la paura in chi ne viene colpito. In tale contesto, i giovani Nia e Silas vivranno sulla loro pelle i dilemmi generati da una relazione proibita.</desc>
   </programme>
-  <programme start="20261225163752 +0100" stop="20261225183549 +0100" channel="action-rakuten-tv">
-    <title lang="it">Renegades - Commando d'assalto</title>
-    <desc lang="it">Un team di Navy Seals, in missione in Bosnia durante la guerra, viene a sapere di un tesoro d’inestimabile valore nascosto dai nazisti sul fondo di un lago locale e rimasto lì per decenni. Decisi a recuperarlo, il gruppo s’imbarca in una difficile missione non autorizzata.</desc>
+  <programme start="20261228164524 +0100" stop="20261228190335 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Regole d'onore</title>
+    <desc lang="it">Il colonnello Terry Childers (Samuel L. Jackson), eroe di guerra del Vietnam, si trova a proteggere l’ambasciatore statunitense (Ben Kingsley) in Yemen, dove l’ambasciata è stata presa d’assedio dai cecchini e una protesta nasconde tra i manifestanti terroristi armati.</desc>
   </programme>
-  <programme start="20261225183550 +0100" stop="20261225201047 +0100" channel="action-rakuten-tv">
-    <title lang="it">Sharknado 4</title>
-    <desc lang="it">Quarto capitolo della saga sui famelici squali volanti. Dopo cinque anni di pace, un terrificante tornado si abbatte su Las Vegas, ma questa volta gli ingordi pescecani non saranno gli unici animali ad invadere la citta' del peccato.</desc>
+  <programme start="20261228190336 +0100" stop="20261228204752 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">We die young</title>
+    <desc lang="it">Il quattordicenne Lucas è entrato nel sottobosco criminale di Washington ma non desidera che il fratello di dieci anni segua le sue orme. Quando un veterano della guerra in Afghanistan si trasferisce nel suo quartiere, intravede in lui la possibilità di un futuro diverso.</desc>
   </programme>
-  <programme start="20261225201048 +0100" stop="20261225221751 +0100" channel="action-rakuten-tv">
-    <title lang="it">The Informer: Tre secondi per sopravvivere</title>
-    <desc lang="it">Pete Koslow è un ex soldato specializzato in operazioni speciali che lavora come informatore per l’FBI per smantellare il traffico di droga della mafia polacca a New York.</desc>
+  <programme start="20261228204753 +0100" stop="20261228223233 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">Premonition</title>
+    <desc lang="it">La vita di Linda viene sconvolta da una terribile notizia: suo marito è morto in un incidente stradale. La mattina dopo però Linda si risveglia trovando suo marito vivo e vegeto accanto a lei. Le giornate si susseguono senza più un apparente ordine temporale e Linda è sull’orlo della follia…</desc>
   </programme>
-  <programme start="20261225221752 +0100" stop="20261226002047 +0100" channel="action-rakuten-tv">
-    <title lang="it">Son of a Gun</title>
-    <desc lang="it">Arrestato per un reato minore, il diciannovenne JR si scontra rapidamente con la dura vita del carcere. Brendan Lynch, il nemico pubblico numero uno australiano, gli offre protezione a patto che quando sarà a piede libero aiuti Lynch ad evadere.</desc>
+  <programme start="20261228223234 +0100" stop="20261229010101 +0100" channel="top-movies-rakuten-tv">
+    <title lang="it">American Hustle - L'apparenza inganna</title>
+    <desc lang="it">Ambientato nel seducente mondo di uno dei più sbalorditivi scandali che hanno scosso gli Stati Uniti. American Hustle racconta la storia di un brillante impostore che, insieme alla sua scaltra amante, viene obbligato a lavorare per un agente dell’FBI fuori controllo.</desc>
   </programme>
   <programme start="20261226002048 +0100" stop="20261226020512 +0100" channel="action-rakuten-tv">
     <title lang="it">Everly</title>
@@ -340,57 +293,57 @@ e i Danesi, mentre a sud si sono stanziati i Franchi.</desc>
     <title lang="it">Rogue Hostage</title>
     <desc lang="it">Kyle Snowden, padre single ed ex marine, fa una sosta di routine al negozio del suo patrigno mentre si reca al lavoro. Si ritroverà coinvolto in un tentativo di rapina con un gruppo di clienti in ostaggio.</desc>
   </programme>
-  <programme start="20261225005552 +0100" stop="20261225024404 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Borat - seguito di film cinema</title>
-    <desc lang="it">In questo sequel, il quarto miglior reporter del Kazakistan, Borat Sagdiyev, deve consegnare un “dono” al Vicepresidente degli Stati Uniti.</desc>
+  <programme start="20261228021312 +0100" stop="20261228035517 +0100" channel="action-rakuten-tv">
+    <title lang="it">Io sono vendetta</title>
+    <desc lang="it">Stanley Hill è un ingegnere disoccupato. Un giorno, in un parcheggio, assiste impotente all'omicidio della moglie Vivian. Gibson e gli altri poliziotti coinvolti nel caso non sono interessati realmente a cercare di capire chi possa essere l'assassino e così Stanley decide di rivolgersi al vecchio.</desc>
   </programme>
-  <programme start="20261225024405 +0100" stop="20261225042743 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Goon</title>
-    <desc lang="it">Doug viene ingaggiato da una squadra di hockey su ghiaccio per rispondere al gioco duro degli avversari quando gli animi si surriscaldano. Il suo apporto si rivelerà fondamentale.</desc>
+  <programme start="20261228035518 +0100" stop="20261228055109 +0100" channel="action-rakuten-tv">
+    <title lang="it">I 5 della squadra d'assalto</title>
+    <desc lang="it">Cinque giovani per cause perse vengono inviati nelle Everglades dove un veterano di guerra cerca di riformarli usando tattiche di sopravvivenza.</desc>
   </programme>
-  <programme start="20261225042744 +0100" stop="20261225061100 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Date and Switch</title>
-    <desc lang="it">Michael e Matty, studenti dell'ultimo anno delle superiori, sono amici del cuore dalle elementari. Sono ancora vergini, così decidono di fare un patto per aiutarsi a vicenda ad avere il loro primo rapporto prima del ballo di fine anno.</desc>
+  <programme start="20261228055110 +0100" stop="20261228073528 +0100" channel="action-rakuten-tv">
+    <title lang="it">Viaggio in paradiso</title>
+    <desc lang="it">Driver è un criminale in fuga verso il Messico, ma i poliziotti messicani lo arrestano e finisce a El Pueblito. La prigione di fatto è gestita da un clan di criminali grazie ai corrotti agenti di custodia. Lo aiuteranno una donna e il suo bambino di dieci anni che nasconde un terribile segreto.</desc>
   </programme>
-  <programme start="20261225061101 +0100" stop="20261225075837 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">I Love My Dad</title>
-    <desc lang="it">Chuck è un padre incorreggibile, allontanato dal travagliato figlio Franklin, al quale vorrebbe disperatamente riconnettersi. Bloccato sui social media e preoccupato per la vita del figlio, Chuck assume i panni di una cameriera online e comincia a confrontarsi con Franklin.</desc>
+  <programme start="20261228073529 +0100" stop="20261228092319 +0100" channel="action-rakuten-tv">
+    <title lang="it">Terre Selvagge</title>
+    <desc lang="it">Irlanda, 1209. Un gruppo di monaci è in marcia verso Roma per consegnare una preziosa reliquia. Attraversando un territorio tra accesi conflitti e il pericolo di una possibile invasione normanna, scoprono che il vero significato del reperto che custodiscono potrebbe condurli ad una tragica fine...</desc>
   </programme>
-  <programme start="20261225075838 +0100" stop="20261225092915 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">10 cose di noi</title>
-    <desc lang="it">Un famoso attore di Hollywood passa le sue giornate in un supermercato per studiare un nuovo personaggio per un’audizione.</desc>
+  <programme start="20261228092320 +0100" stop="20261228112057 +0100" channel="action-rakuten-tv">
+    <title lang="it">Combustion</title>
+    <desc lang="it">Durante la festa di fidanzamento con Julia, l'ereditiera di una famiglia di gioiellieri, Mikel incontra l'affascinante cameriera Ari. Nonostante cerchi di tenere a freno l'improvvisa infatuazione, il destino fa sì che insieme i due sperimentino la notte più appassionata della loro vita</desc>
   </programme>
-  <programme start="20261225092916 +0100" stop="20261225111934 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Viva la Muerte…tua!</title>
-    <desc lang="it">Franco Nero ed Eli Wallach in un cult dello spaghetti western tra truffe, sparatorie e caccia al tesoro sullo sfondo della rivoluzione messicana.</desc>
+  <programme start="20261228112058 +0100" stop="20261228133028 +0100" channel="action-rakuten-tv">
+    <title lang="it">Assassin's Creed</title>
+    <desc lang="it">Michael Fassbender, candidato all'Oscar, è la star sul grande schermo di questo film d'azione e d'avventura, tratto da una famosa saga di videogiochi.</desc>
   </programme>
-  <programme start="20261225111935 +0100" stop="20261225130244 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Freak Show</title>
-    <desc lang="it">La storia dell'adolescente Billy Bloom, che decide di candidarsi come reginetta del ballo nonostante la sua scuola ultra conservatrice.</desc>
+  <programme start="20261228133029 +0100" stop="20261228153105 +0100" channel="action-rakuten-tv">
+    <title lang="it">Mortdecai</title>
+    <desc lang="it">Alle prese con alcuni russi arrabbiati, con l'MI5 inglese, con sua moglie e con un terrorista internazionale, il disinvolto trafficante d'arte e piccola canaglia Charlie Mortdecai deve attraversare il mondo armato solo della sua bellezza e del suo fascino mentre cerca di recuperare un quadro rubato.</desc>
   </programme>
-  <programme start="20261225130245 +0100" stop="20261225150054 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Io vivo altrove!</title>
-    <desc lang="it">Un'improvvisa eredità spinge Fausto a proporre ad un amico di mollare tutto e trasferirsi nelle campagne del Friuli, praticando l'agricoltura e cercando l'indipendenza economica.</desc>
+  <programme start="20261228153106 +0100" stop="20261228172213 +0100" channel="action-rakuten-tv">
+    <title lang="it">American soldiers: Un giorno in Iraq</title>
+    <desc lang="it">Tyler Jackson, sergente alla guida di un giovane team dell'esercito statunitense stanziato in Iraq, deve fronteggiare un assalto da parte delle forze ribelli. Jackson e i suoi uomini dovranno fare affidamento sul lungo periodo di addestramento per tornare alla base sani e salvi.</desc>
   </programme>
-  <programme start="20261225150055 +0100" stop="20261225165454 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Il pretore</title>
-    <desc lang="it">Varese, anni Trenta. Il pretore Augusto Vanghetta, interpretato da Francesco Pannofino, è un uomo potente e impunito che divide la vita tra tribunale e numerose amanti. Il suo mondo dorato entra in crisi quando il giovane assistente Mario finisce per insidiare proprio la sua trascurata consorte.</desc>
+  <programme start="20261228172214 +0100" stop="20261228190137 +0100" channel="action-rakuten-tv">
+    <title lang="it">Triassic World</title>
+    <desc lang="it">I dinosauri sono tornati! Scappati dal laboratorio di ricerca in cui erano stati messi a servizio della scienza per la coltivazione di organi umani da trapiantare, sono diventati indistruttibili. Per il mondo è l'inizio di una nuova era triassica!</desc>
   </programme>
-  <programme start="20261225165455 +0100" stop="20261225182952 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Epic Movie</title>
-    <desc lang="it">Uno sfortunato gruppo di orfani provenienti da ambienti curiosi si riunisce per imbarcarsi in un'avventura che li porta in una speciale fabbrica di cioccolato dove cadono in un armadio incantato e finiscono in una terra magica.</desc>
+  <programme start="20261228190138 +0100" stop="20261228210841 +0100" channel="action-rakuten-tv">
+    <title lang="it">The Informer: Tre secondi per sopravvivere</title>
+    <desc lang="it">Pete Koslow è un ex soldato specializzato in operazioni speciali che lavora come informatore per l’FBI per smantellare il traffico di droga della mafia polacca a New York.</desc>
   </programme>
-  <programme start="20261225182953 +0100" stop="20261225200801 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">2 matrimoni alla volta</title>
-    <desc lang="it">La vita di Greg è diventata fin troppo tranquilla da quando ha chiuso l’agenzia specializzata nella creazione di alibi ad hoc e ha promesso a Flo una relazione priva di bugie e inganni. Ma come può mantenere la parola data quando Flo vuole conoscere la sua eccentrica famiglia in vista delle nozze?</desc>
+  <programme start="20261228210842 +0100" stop="20261228225409 +0100" channel="action-rakuten-tv">
+    <title lang="it">Hooligans sotto copertura</title>
+    <desc lang="it">Danny Harvey ha trascorso gran parte della sua esistenza tra le fila degli hooligan fino a quando ha voltato le spalle alla violenza e si è allontanato da Londra. Costretto a rientrare in città quando il fratello minore Joey viene ucciso durante uno scontro organizzato...</desc>
   </programme>
-  <programme start="20261225200802 +0100" stop="20261225215158 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">Provetta d'amore</title>
-    <desc lang="it">Tommy e Audrey sono pronti ad avere un bambino. Tuttavia, dopo mesi di continui tentativi andati a vuoto, a malincuore, capiscono di essere semplicemente sfortunati.</desc>
+  <programme start="20261228225410 +0100" stop="20261229005928 +0100" channel="action-rakuten-tv">
+    <title lang="it">Mob Land</title>
+    <desc lang="it">Un padre di famiglia in grandi difficoltà economiche decide di rapinare uno spaccio illegale di medicinali. Il colpo fallisce a causa della sua inesperienza e l'uomo si ritrova così tra due fuochi: la polizia da una parte e la mafia di dall'altra, entrambi sulle sue tracce.</desc>
   </programme>
-  <programme start="20261225215159 +0100" stop="20261225234553 +0100" channel="comedy-rakuten-tv">
-    <title lang="it">First Daughter</title>
-    <desc lang="it">La figlia del presidente va al college, ma i pericoli del suo titolo la seguono.</desc>
+  <programme start="20261229005929 +0100" stop="20261229030605 +0100" channel="action-rakuten-tv">
+    <title lang="it">L’ora della violenza</title>
+    <desc lang="it">John Shade è un ex marine in visita a una vecchia fiamma mentre porta a termine un’indagine su una banda pericolosa per conto della CIA.</desc>
   </programme>
   <programme start="20261225234554 +0100" stop="20261226012455 +0100" channel="comedy-rakuten-tv">
     <title lang="it">Il mio uomo è una canaglia</title>
@@ -504,53 +457,57 @@ e i Danesi, mentre a sud si sono stanziati i Franchi.</desc>
     <title lang="it">Sex Movie In 4d</title>
     <desc lang="it">Ian ha 18 anni ed è pronto a tutto pur di perdere la verginità. Ruba la macchina di suo fratello maggiore e attraversa gli Stati Uniti deciso ad andare incontro al suo destino. Il viaggio, dopo innumerevoli e spassose disavventure, si trasforma in un'esperienza capace di cambiargli la vita.</desc>
   </programme>
-  <programme start="20261225005325 +0100" stop="20261225024425 +0100" channel="drama-rakuten-tv">
-    <title lang="it">I giochi dei grandi</title>
-    <desc lang="it">Un film sulla vita matrimoniale e i suoi problemi con Mark Ruffalo, Laura Dern, Peter Krause e Naomi Watts. Il racconto dei delicati rapporti tra due coppie che finiscono per scambiarsi i partner, sconvolgendo il proprio mondo.</desc>
+  <programme start="20261228022140 +0100" stop="20261228040218 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Una bugia per amore</title>
+    <desc lang="it">Innamorato di una donna ebrea, un uomo decide di fingersi un membro della comunità ebraica allo scopo di conquistarla.</desc>
   </programme>
-  <programme start="20261225024426 +0100" stop="20261225044400 +0100" channel="drama-rakuten-tv">
-    <title lang="it">The Gift - Il Dono</title>
-    <desc lang="it">Annabelle Wilson, una donna con poteri psichici, viene incaricata di trovare Jessica King, una giovane misteriosamente scomparsa. Mentre le ricerche continuano, Annabelle inizia a sospettare degli abitanti del paese.</desc>
+  <programme start="20261228040219 +0100" stop="20261228055456 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Invitati per forza (The People We Hate at the Wedding)</title>
+    <desc lang="it">In questa esilarante commedia irriverente, i fratelli americani disfunzionali Alice e Paul – insieme alla loro mamma sempre ottimista – sono invitati al matrimonio britannico della loro sorellastra lontana, Eloise, come un’opportunità per riconnettersi come adulti e imparare ad amarsi come un tempo.</desc>
   </programme>
-  <programme start="20261225044401 +0100" stop="20261225062217 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Boulevard</title>
-    <desc lang="it">Un matrimonio lungo una vita, una vita di bugie. Nolan Mack vicino alla pensione e riceve una promozione quale premio per il suo costante impegno nel lavoro. A un marito devoto, intrappolato in un matrimonio di convenienza, fino a quando incontra per strada un giovane... e</desc>
+  <programme start="20261228055457 +0100" stop="20261228072954 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Epic Movie</title>
+    <desc lang="it">Uno sfortunato gruppo di orfani provenienti da ambienti curiosi si riunisce per imbarcarsi in un'avventura che li porta in una speciale fabbrica di cioccolato dove cadono in un armadio incantato e finiscono in una terra magica.</desc>
   </programme>
-  <programme start="20261225062218 +0100" stop="20261225081522 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Una Stagione da Ricordare</title>
-    <desc lang="it">Dopo la tragica morte della pallavolista Caroline "Line" Found, le sue compagne di squadra cercano conforto e sostegno nella loro amorevole allenatrice nella speranza di vincere il campionato.</desc>
+  <programme start="20261228072955 +0100" stop="20261228090805 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">La coppia dei campioni</title>
+    <desc lang="it">Due dipendenti della stessa multinazionale vincono alla lotteria aziendale un paio di biglietti per la finale della Champions League. Uno milanese, l'altro romano, uno benestante e l'altro nullatenente si conoscono per la prima volta all'imbarco per Praga detestandosi a prima vista.</desc>
   </programme>
-  <programme start="20261225081523 +0100" stop="20261225101919 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Gotti - Il primo padrino</title>
-    <desc lang="it">Il gangster John Joseph Gotti scala i ranghi della mafia italiana di New York senza pietà. Dopo aver organizzato un sanguinoso colpo nelle strade di Manhattan all’inizio degli anni ’80, Gotti diventò il capo della famiglia criminale dei Gambino, assicurandosi un posto nei libri di storia.</desc>
+  <programme start="20261228090806 +0100" stop="20261228111419 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Butter</title>
+    <desc lang="it">Un ragazzo obeso solitario che tutti chiamano "Butter" sta per entrare nella storia. Si mangerà a morte - in diretta su Internet - e tutti sono invitati a guardare.</desc>
   </programme>
-  <programme start="20261225101920 +0100" stop="20261225120543 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Taurus</title>
-    <desc lang="it">Fresco del suo più grande tour tutto esaurito, Cole Taurus è un DIO del rock/rap. Nonostante sia amato e adorato da milioni di fan, si sente sempre solo e isolato. Mentre lavora per creare la sua prossima canzone di successo, Taurus combatte una battaglia con i propri demoni interiori.</desc>
+  <programme start="20261228111420 +0100" stop="20261228131856 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Made in America</title>
+    <desc lang="it">Quando la diciottenne Zora scopre da un'analisi del sangue di non essere imparentata con il rispettato uomo nero deceduto da tempo che aveva creduto essere suo padre, cerca il suo padre biologico nei registri di una banca del seme.</desc>
   </programme>
-  <programme start="20261225120544 +0100" stop="20261225141012 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Palma - Un amore di cane</title>
-    <desc lang="it">Russia, anni '70. Il pastore tedesco Palma viene inavvertitamente lasciato in aeroporto dal proprietario. Il cane resta quindi ad aspettare finché viene trovato da un pilota che lo porta a casa dal figlio Nicholas. Comincia così la storia di un’indissolubile amicizia. Ispirato a fatti reali.</desc>
+  <programme start="20261228131857 +0100" stop="20261228150553 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Una Notte in Giallo</title>
+    <desc lang="it">Il sogno di una giornalista di diventare conduttrice di telegiornale  compromesso durante l arco di una sola notte. Con solo otto ore a disposizione prima di presentarsi al colloquio pi importante della sua vita, rimarr bloccata nel centro della citt di Los Angeles senza telefono, automobile...</desc>
   </programme>
-  <programme start="20261225141013 +0100" stop="20261225161633 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Open Arms - La legge del mare</title>
-    <desc lang="it">Nel 2015 due bagnini spagnoli si recano all'isola di Lesbo dopo aver visto la foto di un bimbo annegato. Scontrandosi con l'inerzia delle istituzioni, decidono di fondare un'organizzazione di soccorso per salvare i migranti in mare.</desc>
+  <programme start="20261228150554 +0100" stop="20261228165948 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">First Daughter</title>
+    <desc lang="it">La figlia del presidente va al college, ma i pericoli del suo titolo la seguono.</desc>
   </programme>
-  <programme start="20261225161634 +0100" stop="20261225180311 +0100" channel="drama-rakuten-tv">
-    <title lang="it">I Toni dell'Amore</title>
-    <desc lang="it">Ben e Jorge, due omosessuali che stanno insieme da 28 anni, decidono finalmente di sposarsi. Quando per uno dei due perde inaspettatamente il proprio lavoro in una scuola cattolica locale, Ben e Jorge si ritrovano costretti a rinunciare al loro appartamento e a vivere separati...</desc>
+  <programme start="20261228165949 +0100" stop="20261228184536 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Un tuffo nel passato 2 (Hot Tub Time Machine 2)</title>
+    <desc lang="it">Quando Lou (Rob Corddry) si caccia nei guai, Nick (Craig Robinson) e Jacob (Clark Duke) mettono in funzione la macchina del tempo della vasca idromassaggio per cercare di tornare nel passato.</desc>
   </programme>
-  <programme start="20261225180312 +0100" stop="20261225195738 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Il mistero di Donald C.</title>
-    <desc lang="it">Nell'autunno del 1968, Donald Crowhurst, padre di famiglia e uomo d'affari inglese, prende il largo. Appassionato di vela e deciso a provare il proprio valore, partecipa senza esperienza al Golden Globe Challenge, la prima corsa di vela solitaria intorno al mondo senza scalo.</desc>
+  <programme start="20261228184537 +0100" stop="20261228203551 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Ciao Brother</title>
+    <desc lang="it">Il film narra le avventure di Angelo (Pablo), quarantenne scombinato, simpatico ma un po' farabutto.</desc>
   </programme>
-  <programme start="20261225195739 +0100" stop="20261225214158 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Fallen</title>
-    <desc lang="it">Basato sulla saga di best seller mondiali scritta dall’americana Lauren Kate, FALLEN ha per protagonista Lucinda “Luce” Price, una diciassettenne dalla forte forza di volontà che apparentemente sembra vivere una vita normale, fino a quando non viene accusata di un crimine che non ha commesso.</desc>
+  <programme start="20261228203552 +0100" stop="20261228223508 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Single ma non troppo</title>
+    <desc lang="it">Alice, Robin, Lucy, Meg, Tom e David hanno tutti in comune la necessità di imparare a essere single in un mondo in cui la definizione di amore è in costante evoluzione.</desc>
   </programme>
-  <programme start="20261225214159 +0100" stop="20261225235657 +0100" channel="drama-rakuten-tv">
-    <title lang="it">Fukushima</title>
-    <desc lang="it">Giappone, 11 marzo 2011. L’intero paese è scosso da un terribile terremoto che causa danni immensi. Lo smottamento della terra, infatti, scatena un violentissimo tsunami che si abbatte sulle coste del paese lasciandosi dietro migliaia di morti.</desc>
+  <programme start="20261228223509 +0100" stop="20261229002549 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Crimen Perfecto - Finché morte non li separi</title>
+    <desc lang="it">Rafael è un uomo distinto, fascinoso e donnaiolo. Di sposarsi non ne vuol sapere e si gode il  successo come venditore di un grande magazzino dove è il re incontrastato del reparto femminile. Quando uccide involontariamente un suo collega dovrà vedersela con i ricattati di una misteriosa commessa.</desc>
+  </programme>
+  <programme start="20261229002550 +0100" stop="20261229020410 +0100" channel="comedy-rakuten-tv">
+    <title lang="it">Permanent Midnight</title>
+    <desc lang="it">La promettente carriera di uno scrittore comico è completamente deragliata dalle sue folli dipendenze da droghe che lo hanno inseguito da burattini e sparato mentre fa da babysitter alla figlia.</desc>
   </programme>
   <programme start="20261225235658 +0100" stop="20261226013648 +0100" channel="drama-rakuten-tv">
     <title lang="it">The Runner</title>
@@ -652,58 +609,53 @@ e i Danesi, mentre a sud si sono stanziati i Franchi.</desc>
     <title lang="it">Jobs</title>
     <desc lang="it">Interpretato da Ashton Kutcher nel ruolo del co-fondatore di Apple Steve Jobs, il film racconta la vita del giovane, brillante e appassionato imprenditore, la cui genialità ha dato il via alla rivoluzione digitale che ha cambiato per sempre il nostro modo di vivere e comunicare.</desc>
   </programme>
-  <programme start="20261224234352 +0100" stop="20261225014635 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Outlander - L'ultimo Vichingo</title>
-    <desc lang="it">Un'astronave si schianta nella Norvegia del 709 d.c. A bordo si trova il guerriero umanoide Kainan e, a sua insaputa, il pericoloso Moorwen. Solo, su un pianeta sconosciuto e arretrato, il guerriero deve accordarsi con il re vichingo Rothgar per sconfiggere la temibile creatura.</desc>
+  <programme start="20261228010036 +0100" stop="20261228024658 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Ingannevole è il cuore piu di ogni cosa</title>
+    <desc lang="it">Jeremiah, sette anni, è stato rimosso dalla sua famiglia adottiva e si ritrova immerso in una vita difficile in viaggio con sua madre, Sarah.</desc>
   </programme>
-  <programme start="20261225014636 +0100" stop="20261225033627 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Cell</title>
-    <desc lang="it">Siamo a Boston, la vita scorre tranquilla fino al preciso istante in cui i cellulari iniziano a squillare e un misterioso impulso annienta la volontà di chi risponde al telefono, trasformando le persone in creature sanguinarie.</desc>
+  <programme start="20261228024659 +0100" stop="20261228043958 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Natural Selection</title>
+    <desc lang="it">Tyler è un ragazzo che cerca disperatamente una direzione da un mondo che sembra averlo abbandonato. In cerca di risposte il ragazzo stringe amicizia con Indrid, un ragazzo sicuro di sé e deciso.</desc>
   </programme>
-  <programme start="20261225033628 +0100" stop="20261225051514 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">La Tomba del Dragone</title>
-    <desc lang="it">L'archeologo Travis Preston parte assieme al suo team per la Cina dopo alcune misteriorse segnalazioni di avvistamenti avvenute dagli impiegati di una compagnia petrolifera che sta trivellando nei dintorni di un giacimento.</desc>
+  <programme start="20261228043959 +0100" stop="20261228064750 +0100" channel="drama-rakuten-tv">
+    <title lang="it">My Policeman</title>
+    <desc lang="it">Storia di un amore proibito e dell'evoluzione delle convenzioni sociali, My Policeman segue le relazioni tra tre persone — il poliziotto Tom, l'insegnante Marion e il curatore museale Patrick — e il loro percorso emotivo che si snoda nel corso di diversi decenni.</desc>
   </programme>
-  <programme start="20261225051515 +0100" stop="20261225065409 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Radius</title>
-    <desc lang="it">Un uomo si risveglia da un incidente incapace d ricordare cosa sia successo. Vagando in cerca di aiuto finisce in una cittadina che sembra popolata solo da cadaveri. E l'orrore della situazione in cui si trova è destinato ad aumentare.</desc>
+  <programme start="20261228064751 +0100" stop="20261228083210 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Fallen</title>
+    <desc lang="it">Basato sulla saga di best seller mondiali scritta dall’americana Lauren Kate, FALLEN ha per protagonista Lucinda “Luce” Price, una diciassettenne dalla forte forza di volontà che apparentemente sembra vivere una vita normale, fino a quando non viene accusata di un crimine che non ha commesso.</desc>
   </programme>
-  <programme start="20261225065410 +0100" stop="20261225083113 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Termination Point</title>
-    <desc lang="it">L’agente Caleb Smith deve recuperare un’arma che permette di viaggiare nel tempo, rubata dallo scienziato Daniel Winter. Winter non vuole che questa tecnologia possa finire nelle mani sbagliate e rischierà tutto per evitare che l’arma venga usata contro il mondo intero.</desc>
+  <programme start="20261228083211 +0100" stop="20261228103238 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Nocembre - I cinque giorni dopo il Bataclan</title>
+    <desc lang="it">Subito dopo gli attentati del 13 novembre 2015 a Parigi, la squadra antiterrorismo francese inizia una caccia all'uomo contro il tempo per individuare e catturare i responsabili prima che colpiscano ancora.</desc>
   </programme>
-  <programme start="20261225083114 +0100" stop="20261225102625 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">The Last Days</title>
-    <desc lang="it">Una misteriosa epidemia si diffonde in tutto il pianeta. L’umanità sviluppa una paura irrazionale per gli spazi aperti che porta alla morte immediata. Ben presto, la popolazione mondiale rimanente si ritroverà intrappolata all’interno degli edifici.</desc>
+  <programme start="20261228103239 +0100" stop="20261228125050 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Sunchaser</title>
+    <desc lang="it">Blue è un giovane navajo che sta scontando una duplice condanna ed è affetto da un tumore incurabile che non gli lascia scampo. Convinto che la sua unica speranza sia raggiungere un luogo mistico sulle montagne sacre, prende in ostaggio il medico curante...</desc>
   </programme>
-  <programme start="20261225102626 +0100" stop="20261225122957 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Captive State</title>
-    <desc lang="it">Dieci anni dopo un'invasione extra terreste, il mondo è governato dagli alieni. Gli umani si dividono in due fazioni, coloro 
-che accettano il nuovo governo e coloro che invece si oppongono dando vita alla Ribellione.</desc>
+  <programme start="20261228125051 +0100" stop="20261228145441 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Voglia di ricominciare</title>
+    <desc lang="it">La commovente storia di formazione del rapporto violento tra un ragazzo, il suo nuovo patrigno e la sua terrorizzata madre.</desc>
   </programme>
-  <programme start="20261225122958 +0100" stop="20261225142851 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Bleeding Steel: Eroe di acciaio</title>
-    <desc lang="it">Un agente delle forze speciali (Jackie Chan) impegnato nelle indagini su un misterioso progetto scientifico viene ferito gravemente nello scontro a fuoco iniziato per salvare l’ideatore dell’azione di una banda di criminali interessata ad impossessarsi della formula per l’immortalità.</desc>
+  <programme start="20261228145442 +0100" stop="20261228163731 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Attacco alla Verità</title>
+    <desc lang="it">In seguito agli attacchi terroristici dell'11 settembre 2001, il presidente George W. Bush monta un caso per invadere l'Iraq e destituire Saddam Hussein.</desc>
   </programme>
-  <programme start="20261225142852 +0100" stop="20261225160850 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Terminus</title>
-    <desc lang="it">David Chamberlain è un padre in difficoltà, vedovo con una figlia da mantenere e senza lavoro. Oltre a questo, il mondo è sull'orlo di un catastrofico conflitto nucleare. David fa una scoperta senza precedenti: un organismo extraterrestre che può contenere il segreto della vita stessa.</desc>
+  <programme start="20261228163732 +0100" stop="20261228183636 +0100" channel="drama-rakuten-tv">
+    <title lang="it">La terra delle donne</title>
+    <desc lang="it">Nella Sardegna rurale del secondo dopoguerra, Fidela nasce settima figlia ed è destinata per tradizione a diventare la "Coga", la strega del villaggio. L'incontro con la piccola Bastiana cambierà per sempre il suo destino.</desc>
   </programme>
-  <programme start="20261225160851 +0100" stop="20261225175316 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">I, Frankenstein</title>
-    <desc lang="it">Adam, l'essere riportato in vita da Victor Frankenstein (Aden Young), sopravvissuto fino ai giorni nostri a causa di una stranezza genetica legata alla sua creazione. Destreggiandosi come meglio pu in una metropoli buia e gotica, si ritrova ad essere coinvolto in una secolare guerra...</desc>
+  <programme start="20261228183637 +0100" stop="20261228204251 +0100" channel="drama-rakuten-tv">
+    <title lang="it">The whistleblower</title>
+    <desc lang="it">Katryn Bolkovac, poliziotta del Nebraska divorziata e con una figlia adolescente affidata al marito, decide di fare richiesta  per una missione dell'Onu in Bosnia. Siamo nel 1999 e le forze di pace controllano il territorio con l'aiuto di contractors della  società britannica Democra.</desc>
   </programme>
-  <programme start="20261225175317 +0100" stop="20261225210034 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Cloud Atlas</title>
-    <desc lang="it">Sei storie attraverso i secoli. Una sola anima. Tom Hanks e Halle Berry spiccano in un cast stellare, in un intreccio di storie tra passato, presente e futuro. Quando i personaggi si incontrano tra una vita e l'altra, le loro azioni generano delle conseguenze.</desc>
+  <programme start="20261228204252 +0100" stop="20261228225340 +0100" channel="drama-rakuten-tv">
+    <title lang="it">Le Due Vie del Destino - The Railway Man</title>
+    <desc lang="it">Nel 1942 la cittá di Singapore, difesa da 80 mila soldati britannici e del Commonwealth, si arrende ai giapponesi. Tra le decine di migliaia di soldati catturati e fatti prigionieri ce anche il giovane tenente Eric Lomax.</desc>
   </programme>
-  <programme start="20261225210035 +0100" stop="20261225224330 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">The Recall - L'invasione</title>
-    <desc lang="it">Quando cinque amici si ritrovano in una casa nei pressi di un remoto lago, non si aspettano niente di meno che una piacevole vacanza, ignorando che il pianeta Terra si trova sotto un’invasione aliena con rapimenti di massa.</desc>
-  </programme>
-  <programme start="20261225224331 +0100" stop="20261226004227 +0100" channel="sci-fi-rakuten-tv">
-    <title lang="it">Risen: La fine dei giorni</title>
-    <desc lang="it">Un meteorite cade in una piccola città. L'astrobiologa Lauren viene contattata perché nel luogo dell'impatto viene rivenuta una misteriosa pianta che sta rilasciando spore tossiche. Chiunque sia morto nella zona sembra tornare in vita come uno zombie. E' iniziata una vera e propria apocalisse.</desc>
+  <programme start="20261228225341 +0100" stop="20261229011542 +0100" channel="drama-rakuten-tv">
+    <title lang="it">The burial – il caso o’keefe</title>
+    <desc lang="it">Quando un accordo va a monte, il proprietario di un'impresa funebre Jeremiah O'Keefe (il premio Oscar Tommy Lee Jones) si rivolge all’avvocato Willie E. Gary (il premio Oscar Jamie Foxx) per salvare la sua azienda.</desc>
   </programme>
   <programme start="20261226004228 +0100" stop="20261226023105 +0100" channel="sci-fi-rakuten-tv">
     <title lang="it">Il ritorno dei morti viventi 3</title>
@@ -810,113 +762,58 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
     <title lang="it">Sea fever - Contagio in alto mare</title>
     <desc lang="it">Una misteriosa creatura ha intrappolato il peschereccio su cui Siobhán, solitaria studentessa di biologia marina, sta facendo delle ricerche. Nella lotta per la sopravvivenza, Siobhán dovrà guadagnarsi la fiducia dell'equipaggio.</desc>
   </programme>
-  <programme start="20261225003747 +0100" stop="20261225013148 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Brennan è costretto a tornare al suo passato criminale quando Mutant X scopre che il suo vecchio partner è coinvolto nel furto di segreti del Dominio.</desc>
+  <programme start="20261228012619 +0100" stop="20261228025743 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Free Fall</title>
+    <desc lang="it">Un survival claustrofobico dove il confine tra uomo e macchina si dissolve nella lotta per la sopravvivenza. Sbalzato nel vuoto dopo un impatto solare, un astronauta della stazione Delta è alla deriva con l'ossigeno agli sgoccioli.</desc>
   </programme>
-  <programme start="20261225013149 +0100" stop="20261225022550 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Mutant X scopre un vecchio esperimento militare che coinvolge un siero che inverte l'età ed è sorpreso di scoprire che il nonno di Jesse è uno dei soggetti del test.</desc>
+  <programme start="20261228025744 +0100" stop="20261228043913 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">The Seed - ll Seme del Male</title>
+    <desc lang="it">Tra ragazze si trovano tra loro in una esclusiva villa nel deserto per seguire una tanto attesa pioggia di meteoriti. Tra balli, alcool e droghe, la nottata, con le stelle cadenti che illuminano il cielo, prosegue alla grande.</desc>
   </programme>
-  <programme start="20261225022551 +0100" stop="20261225031952 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Scoprendo che la loro compagna di squadra Lexa è il soggetto di un esperimento segreto che la sta controllando, la squadra Mutant X dà la caccia al medico responsabile.</desc>
+  <programme start="20261228043914 +0100" stop="20261228062323 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">American Ultra</title>
+    <desc lang="it">Mike vive con la sua fidanzata Phoebe in una piccola cittadina americana, dove il suo passatempo preferito è l’uso abbondante di droghe. A sua insaputa, però, Mike è anche un agente super addestrato e letale e improvvisamente, quando il suo passato segreto torna a tormentarlo...</desc>
   </programme>
-  <programme start="20261225031953 +0100" stop="20261225041354 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Quando la vita di Jesse è in bilico, Brennan deve connettersi con lui e condurlo attraverso i ricordi passati che hanno condiviso per salvargli la vita.</desc>
+  <programme start="20261228062324 +0100" stop="20261228081958 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Baciati dalla sfortuna</title>
+    <desc lang="it">Donna sexy di Manhattan, Ashley è nota come la donna più sexy in circolazione, ma dopo un incontro romantico casuale con lo squattrinato Jake, si rende conto di aver fatto a cambio di destino con lui.</desc>
   </programme>
-  <programme start="20261225041355 +0100" stop="20261225050756 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Mutant X deve impedire a uno scienziato di clonare le donne per usarle come schiave nel suo ultra-esclusivo club per uomini.</desc>
+  <programme start="20261228081959 +0100" stop="20261228095702 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Termination Point</title>
+    <desc lang="it">L’agente Caleb Smith deve recuperare un’arma che permette di viaggiare nel tempo, rubata dallo scienziato Daniel Winter. Winter non vuole che questa tecnologia possa finire nelle mani sbagliate e rischierà tutto per evitare che l’arma venga usata contro il mondo intero.</desc>
   </programme>
-  <programme start="20261225050757 +0100" stop="20261225060000 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Brennan combatte con un Guardiano della Profezia per fermare il piano del defunto mutante Ashlocke dall'oltretomba di dominare il mondo.</desc>
+  <programme start="20261228095703 +0100" stop="20261228130420 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Cloud Atlas</title>
+    <desc lang="it">Sei storie attraverso i secoli. Una sola anima. Tom Hanks e Halle Berry spiccano in un cast stellare, in un intreccio di storie tra passato, presente e futuro. Quando i personaggi si incontrano tra una vita e l'altra, le loro azioni generano delle conseguenze.</desc>
   </programme>
-  <programme start="20261225060001 +0100" stop="20261225065352 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">I Geniti attaccano la moglie di Tyr e la colonia.</desc>
+  <programme start="20261228130421 +0100" stop="20261228145113 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Paradise Hills</title>
+    <desc lang="it">Una ragazza di nome Uma un giorno si sveglia a Paradise Hills, dove le famiglie benestanti mandano le proprie figlie per diventare la versione perfetta di loro stesse. Ma questa "perfezione" nasconde un segreto. Nel cast anche Milla Jovovich.</desc>
   </programme>
-  <programme start="20261225065353 +0100" stop="20261225074744 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">Dylan accoglie a bordo cinquanta partiti per la firma della costituzione del Nuovo Commonwealth, ma scopre presto che ci sono degli intrusi che vogliono ostacolare la firma.</desc>
+  <programme start="20261228145114 +0100" stop="20261228165445 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Captive State</title>
+    <desc lang="it">Dieci anni dopo un'invasione extra terreste, il mondo è governato dagli alieni. Gli umani si dividono in due fazioni, coloro 
+che accettano il nuovo governo e coloro che invece si oppongono dando vita alla Ribellione.</desc>
   </programme>
-  <programme start="20261225074745 +0100" stop="20261225084136 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">Dylan e Rommie devono salvare Tyr, Harper e Rev dal mondo dei Magog.</desc>
+  <programme start="20261228165446 +0100" stop="20261228193921 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">La cura dal benessere</title>
+    <desc lang="it">Dal visionario regista di The Ring, arriva un thriller psicologico. Un giovane ed ambizioso dirigente viene mandato in un misterioso "centro benessere" a riprendere l'AD della sua azienda.</desc>
   </programme>
-  <programme start="20261225084137 +0100" stop="20261225093528 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">Dylan, Beka, Rev e Tyr fanno un brusco atterraggio dopo essere scappati da una banda di Nietzscheani, ma dovranno presto affrontare una nuova minaccia: Rev ha fame.</desc>
+  <programme start="20261228193922 +0100" stop="20261228213243 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Daredevil</title>
+    <desc lang="it">Devil, duro vigilante metropolitano, si innamora della bella Elektra, esperta di arti marziali, in questa avventura spettacolare con roventi scene di battaglia e azione senza fine.</desc>
   </programme>
-  <programme start="20261225093529 +0100" stop="20261225102920 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">L'equipaggio deve rubare un gioiello che è al centro di una faida tra un proprietario di Drift e il Than. Beka s'innamora di un capo della sicurezza con un passato da ladro.</desc>
+  <programme start="20261228213244 +0100" stop="20261228231723 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">La mia super ex-ragazza</title>
+    <desc lang="it">“La mia super ex-ragazza” segue le vicissitudini di Matt Saunders (Luke Wilson), un uomo ordinario, che lascia la sua storica fidanzata (Uma Thurman) – e scopre molto presto che è una supereroina ora in cerca di vendetta.</desc>
   </programme>
-  <programme start="20261225102921 +0100" stop="20261225112312 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">L'Andromeda risponde a una chiamata di soccorso mentre una nave da carico viene attaccata.</desc>
+  <programme start="20261228231724 +0100" stop="20261229005921 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">47 Metri: Uncaged</title>
+    <desc lang="it">Dopo il primo 47 Metri, un nuovo terrificante capitolo. Quattro ragazze decidono di fare un’immersione tra le rovine di una città sommersa. Tra momenti di divertimento e varie sfide scopriranno presto di non essere sole.</desc>
   </programme>
-  <programme start="20261225112313 +0100" stop="20261225121704 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">L'equipaggio è alla ricerca di un ex capo del Commonwealth latitante.</desc>
-  </programme>
-  <programme start="20261225121705 +0100" stop="20261225131056 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">Dylan, Beka e Trance vanno con Rommie alla scoperta di un'arma inventata su un pianeta che non crede nell'AI.</desc>
-  </programme>
-  <programme start="20261225131057 +0100" stop="20261225140500 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Andromeda</title>
-    <desc lang="it">L'Andromeda ha il compito di scortare le navi mediche attraverso lo spazio Drago-Kazov.</desc>
-  </programme>
-  <programme start="20261225140501 +0100" stop="20261225145652 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">I sospetti di Lexa portano Mutant X a svelare un campo di morte itinerante, che si presenta come un circo per i rifugiati mutanti e il nemico di Mutant X all'interno del Dominio.</desc>
-  </programme>
-  <programme start="20261225145653 +0100" stop="20261225154844 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Molti dei misteri che circondano Mutant X vengono rivelati quando Lexa e Jesse vengono catturati dal Dominio, e la squadra, insieme ad Adam, va a salvarli.</desc>
-  </programme>
-  <programme start="20261225154845 +0100" stop="20261225164036 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Nell'emozionante apertura di stagione, i membri superstiti di Mutant X emergono da un'esplosione mortale per incontrare Lexa, che li fa iniziare a mettere in discussione i presupposti fondamentali del loro mondo.</desc>
-  </programme>
-  <programme start="20261225164037 +0100" stop="20261225173228 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">La squadra Mutant X deve fermare l'asta di una sostanza altamente letale che un certo numero di famigerati terroristi internazionali sono in lizza per acquisire.</desc>
-  </programme>
-  <programme start="20261225173229 +0100" stop="20261225182420 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">La squadra Mutant X viene coinvolta per aiutare una base militare che è stata infettata da una malattia mortale.</desc>
-  </programme>
-  <programme start="20261225182421 +0100" stop="20261225191822 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">La squadra Mutant X deve fermare un serial killer che lascia indizi sulle sue prossime vittime sotto forma di puzzle.</desc>
-  </programme>
-  <programme start="20261225191823 +0100" stop="20261225201224 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">Quando Lexa viene inconsapevolmente drogata con una sostanza letale, la squadra deve correre per trovare l'antidoto prima che sia troppo tardi.</desc>
-  </programme>
-  <programme start="20261225201225 +0100" stop="20261225210626 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">La squadra Mutant X è chiamata a indagare su bizzarre attività che si verificano in un ospedale locale.</desc>
-  </programme>
-  <programme start="20261225210627 +0100" stop="20261225220000 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Mutant X</title>
-    <desc lang="it">La squadra Mutant X si imbarca in una missione per localizzare e catturare un potente super-mutante che possiede poteri divini.</desc>
-  </programme>
-  <programme start="20261225220001 +0100" stop="20261225225330 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Relic Hunter</title>
-    <desc lang="it">Scotland Yard chiama Sydney e Nigel per identificare un'arma di un omicidio, risalente al 5° secolo. Si scoprirà essere la croce della sepoltura di Re Artù.</desc>
-  </programme>
-  <programme start="20261225225331 +0100" stop="20261225234700 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Relic Hunter</title>
-    <desc lang="it">Mentre Sydney e Nigel stanno per entrare nel luogo di una conferenza a Bristol, un giovane autore si avvicina a loro per avere informazioni su un indizio presente su una mappa.</desc>
-  </programme>
-  <programme start="20261225234701 +0100" stop="20261226004030 +0100" channel="filmrise-sci-fi-it">
-    <title lang="it">Relic Hunter</title>
-    <desc lang="it">Quan Shu, Manchuria 1359 a.C.: I Cinesi inventano un uovo esplosivo come regalo. New York, 2001: Un rivale batte Sydney e Nigel nell'ottenere una mappa che descrive la via verso l'Uovo di Drago.</desc>
+  <programme start="20261229005922 +0100" stop="20261229023044 +0100" channel="sci-fi-rakuten-tv">
+    <title lang="it">Don't Grow Up</title>
+    <desc lang="it">Una terribile epidemia si espande improvvisamente su una remota isola al largo della Scozia. Sei adolescenti si ritrovano da soli nel centro di recupero giovanile in cui vivono: supervisori e insegnanti sembrano essere scomparsi misteriosamente.</desc>
   </programme>
   <programme start="20261226004031 +0100" stop="20261226013400 +0100" channel="filmrise-sci-fi-it">
     <title lang="it">Relic Hunter</title>
@@ -1137,5 +1034,437 @@ che accettano il nuovo governo e coloro che invece si oppongono dando vita alla 
   <programme start="20261228004031 +0100" stop="20261228013400 +0100" channel="filmrise-sci-fi-it">
     <title lang="it">Relic Hunter</title>
     <desc lang="it">Carson Inez, una collezionista, usa un'antica collana per ottenere l'aiuto di Sydney a rinvenire Athena.</desc>
+  </programme>
+  <programme start="20261228013401 +0100" stop="20261228022730 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Quando l'amica di Meg, una studentessa di Sydney trova un amuleto stregato, Meg viene ricoverata in ospedale. Un amico del fidanzato di Meg corre a recuperare l'amuleto. Che cosa sta tramando?</desc>
+  </programme>
+  <programme start="20261228022731 +0100" stop="20261228032100 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Durante una lezione di Sydney sui Nativi Americani che hanno affrontato un misterioso cataclisma 600 anni prima, un nativo le porta una reliquia di quell'era. Qual è il suo segreto?</desc>
+  </programme>
+  <programme start="20261228032101 +0100" stop="20261228041430 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Un'urna commissionata in un monastero Cambogiano dall'imperatore cinese per conservare i resti di Confucio sta per essere distrutta da un bombardamento sistematico di quella intera provincia.</desc>
+  </programme>
+  <programme start="20261228041431 +0100" stop="20261228050800 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Nonostante il clima terribile, Sydney trascina Nigel in una base artica, dove è stata trovata una antica mummia Indiana, che si scoprirà essere di un uomo Anasazi.</desc>
+  </programme>
+  <programme start="20261228050801 +0100" stop="20261228060000 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Sydney e Nigel si dirigono ad Istanbul per far luce sulla morte di uno degli amici di Sydney, un professore che stava cercando di dimostrare l'esistenza di Ercole, cercando la Cintura di Ippolita.</desc>
+  </programme>
+  <programme start="20261228060001 +0100" stop="20261228065330 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Danielle, la moglie di un anonimo Sultano, muore in circostanze misteriose nel deserto. Tuttavia, prima di morire, Danielle aveva chiesto l'aiuto di Sydney.</desc>
+  </programme>
+  <programme start="20261228065331 +0100" stop="20261228074700 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Una guida porta Sydney Nigel in una inusuale camera sepolcrale Azteca, posizionata sottoterra. Invece di un corpo, trovano una reliquia.</desc>
+  </programme>
+  <programme start="20261228074701 +0100" stop="20261228084030 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Durante il recupero di una lancia leggendaria, Sydney e Nigel incrociano un sosia di Nigel, appena prima della sua morte.</desc>
+  </programme>
+  <programme start="20261228084031 +0100" stop="20261228093400 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Carson Inez, una collezionista, usa un'antica collana per ottenere l'aiuto di Sydney a rinvenire Athena.</desc>
+  </programme>
+  <programme start="20261228093401 +0100" stop="20261228102730 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Quando l'amica di Meg, una studentessa di Sydney trova un amuleto stregato, Meg viene ricoverata in ospedale. Un amico del fidanzato di Meg corre a recuperare l'amuleto. Che cosa sta tramando?</desc>
+  </programme>
+  <programme start="20261228102731 +0100" stop="20261228112100 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Durante una lezione di Sydney sui Nativi Americani che hanno affrontato un misterioso cataclisma 600 anni prima, un nativo le porta una reliquia di quell'era. Qual è il suo segreto?</desc>
+  </programme>
+  <programme start="20261228112101 +0100" stop="20261228121430 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Un'urna commissionata in un monastero Cambogiano dall'imperatore cinese per conservare i resti di Confucio sta per essere distrutta da un bombardamento sistematico di quella intera provincia.</desc>
+  </programme>
+  <programme start="20261228121431 +0100" stop="20261228131010 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Nonostante il clima terribile, Sydney trascina Nigel in una base artica, dove è stata trovata una antica mummia Indiana, che si scoprirà essere di un uomo Anasazi.</desc>
+  </programme>
+  <programme start="20261228131011 +0100" stop="20261228140500 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Relic Hunter</title>
+    <desc lang="it">Sydney e Nigel si dirigono ad Istanbul per far luce sulla morte di uno degli amici di Sydney, un professore che stava cercando di dimostrare l'esistenza di Ercole, cercando la Cintura di Ippolita.</desc>
+  </programme>
+  <programme start="20261228140501 +0100" stop="20261228145642 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Un pianeta abitato da superstiti del Commonwealth guidato dall'ex compagna di Dylan viene invitato a entrare a far parte del Nuovo Commonwealth.</desc>
+  </programme>
+  <programme start="20261228145643 +0100" stop="20261228154824 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Un agente dell'Abisso cerca di convincere Harper a unirsi al Magog.</desc>
+  </programme>
+  <programme start="20261228154825 +0100" stop="20261228164006 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Dylan and Tyr salvano un giovane principe da una rivolta che uccide il resto della sua famiglia e viene chiesto loro di diventare suoi consiglieri.</desc>
+  </programme>
+  <programme start="20261228164007 +0100" stop="20261228173358 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Dylan e la flotta del New Commonwealth affrontano la flotta Drago-Kazov, che si dimostra essere molto più grande del previsto.</desc>
+  </programme>
+  <programme start="20261228173359 +0100" stop="20261228182539 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Le uova Magog di Harper stanno iniziando a schiudersi, quindi il team costruisce una macchina Teseract.</desc>
+  </programme>
+  <programme start="20261228182540 +0100" stop="20261228191931 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Dylan prende il controllo di una chiatta turistica nel tentativo di sfuggire ai mercenari.</desc>
+  </programme>
+  <programme start="20261228191932 +0100" stop="20261228201323 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Qualcosa va storto durante l'identificazione di un corpo quando si scopre che l'ex collega di Beka non è affatto morto.</desc>
+  </programme>
+  <programme start="20261228201324 +0100" stop="20261228210715 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">L'Andromeda soccorre dei vagabondi in fin di vita che presto si trasformano in zombie controllati da una mente collettiva.</desc>
+  </programme>
+  <programme start="20261228210716 +0100" stop="20261228220000 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Andromeda</title>
+    <desc lang="it">Il motore della creazione è in grado di riscrivere l'universo secondo i desideri del proprietario.</desc>
+  </programme>
+  <programme start="20261228220001 +0100" stop="20261228225152 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Mutant X</title>
+    <desc lang="it">Jesse è costretto a riallacciare i rapporti con la sua ex fidanzata quando la squadra Mutant X viene a sapere che la sua azienda è coinvolta nella manipolazione genetica delle colture.</desc>
+  </programme>
+  <programme start="20261228225153 +0100" stop="20261228234344 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Mutant X</title>
+    <desc lang="it">Un mutante che ha la capacità di interfacciarsi con qualsiasi computer con la sua mente, che viene paralizzato dopo un incontro con la squadra, prende il controllo dei computer di Sanctuary.</desc>
+  </programme>
+  <programme start="20261228234345 +0100" stop="20261229003746 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Mutant X</title>
+    <desc lang="it">La squadra Mutant X viene a conoscenza del fratello gemello estraniato di Lexa quando diventa l'obiettivo principale di un'operazione sotterranea che raccoglie organi di mutanti.</desc>
+  </programme>
+  <programme start="20261229003747 +0100" stop="20261229013148 +0100" channel="filmrise-sci-fi-it">
+    <title lang="it">Mutant X</title>
+    <desc lang="it">Brennan e la squadra Mutant X uniscono le forze con un mutante che viaggia nel tempo per disinnescare una bomba che minaccia conseguenze devastanti.</desc>
+  </programme>
+  <programme start="20261226002939 +0100" stop="20261226011914 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">In questo finale ad alta tensione di The Lost Room, Joe si serve di tutte le sue risorse e alleanze per trovare l'Oggetto Primario e salvare sua figlia.</desc>
+  </programme>
+  <programme start="20261226011915 +0100" stop="20261226021120 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Crash</title>
+    <desc lang="it">Quando Axel viene interrogato riguardo alle sparatorie a K-Town, si sollevano perplessità nel distretto; Kenny viene lasciato per una volta da solo insieme ai figli; Ben viene a conoscenza di un fatto inquietante sul suo ex socio d'affari.</desc>
+  </programme>
+  <programme start="20261226021121 +0100" stop="20261226030336 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Crash</title>
+    <desc lang="it">Anthony e Ben fanno visita all'ex socio di Ben, mentre Eddie affronta il signor Park; Bebe partecipa alla ricerca di Axel; Christine cerca di rientrare nel mercato del lavoro; Inez oltrepassa il limite con Kenny.</desc>
+  </programme>
+  <programme start="20261226030337 +0100" stop="20261226035440 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Una nuova vita per Zoe</title>
+    <desc lang="it">Zoe, Dan e Sophia indagano su un matrimonio rovinato dagli irrigatori del country club. Tutti, dalla sposa ai suoceri, sembrano avere motivi per sabotare le nozze... o è solo un guasto? Intanto Zoe affronta il ritorno del padre dei ragazzi dopo sette anni d’assenza.</desc>
+  </programme>
+  <programme start="20261226035441 +0100" stop="20261226044544 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Una nuova vita per Zoe</title>
+    <desc lang="it">Zoe e Dan indagano su un uomo morto d’infarto... che era già stato dichiarato morto tre anni prima in un misterioso incidente in barca. Mentre cercano la verità, Zoe viene affiancata dalla sua temuta capa per una valutazione.</desc>
+  </programme>
+  <programme start="20261226044545 +0100" stop="20261226053757 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Manhattan</title>
+    <desc lang="it">Akley si espone quando cerca di sistemare le mancanze di Thin Man.</desc>
+  </programme>
+  <programme start="20261226053758 +0100" stop="20261226062951 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Manhattan</title>
+    <desc lang="it">La comunità vacilla dopo aver perso un suo membro, mentre le nuove misure di sicurezza influenzano il lavoro degli scienziati.</desc>
+  </programme>
+  <programme start="20261226062952 +0100" stop="20261226072344 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Sherrse Gaines è perdutamente innamorata del suo primo amore, Greg.  Ma quando lui la tradisce, lei lo lascia.  Poi incontra Steve.  E anche lui è infedele.  Sherrse ritorna con lui, ma gli dice che vuole mettersi in gioco anche lei.</desc>
+  </programme>
+  <programme start="20261226072345 +0100" stop="20261226081656 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Annette Hernandez è bellissima ma tormentata da demoni della mente e da dipendenze. Dopo aver accoltellato il suo ragazzo Cameron, scopre di essere incinta. Tornano insieme, ma Annette non riesce a contenere i suoi demoni.</desc>
+  </programme>
+  <programme start="20261226081657 +0100" stop="20261226091020 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Monica Fairview è una splendida ragazza che esce con uomini maturi e facoltosi come Rob per vivere nel lusso.  Ma il bisogno di controllo totale di Rob e l'inclinazione al dramma di Monica portano la coppia a un alterco che termina con l'accoltellamento di Rob alle spalle da parte di Monica.</desc>
+  </programme>
+  <programme start="20261226091021 +0100" stop="20261226100424 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Dopo un matrimonio senza amore, Lydia Salce si innamora del suo collega Matt.  Ma quando rimane incinta, lo sbatte fuori di casa.  Incontra Michael e pensa che sia quello giusto, ma si stanca del suo stile di vita festaiolo.</desc>
+  </programme>
+  <programme start="20261226100425 +0100" stop="20261226105746 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Crystal Johnson desidera l'amore, ma la sua profonda paranoia e la sua inclinazione alla violenza la fanno esplodere. Quando crede che il suo ragazzo la tradisca, lo pugnala con un coltello da cucina.</desc>
+  </programme>
+  <programme start="20261226105747 +0100" stop="20261226115139 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Carol Singh arriva a New York dal Suriname sperando di realizzare il sogno americano, tra cui quello di sposarsi. Ma quando il geloso fidanzato Dave diventa sempre più violento, una colluttazione con un coltello da cucina provoca la morte di Dave e Carol finisce dietro le sbarre.</desc>
+  </programme>
+  <programme start="20261226115140 +0100" stop="20261226125006 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Il cadavere di Jessica Dufresne viene ritrovato in una zona industriale, con il cranio fracassato da un oggetto contundente. Per suo fratello Maxime e sua madre Anne, la sua morte è un ultimo colpo del destino: Jessica era appena ricomparsa, dieci anni dopo la sua misteriosa scomparsa.</desc>
+  </programme>
+  <programme start="20261226125007 +0100" stop="20261226135116 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Un attore di una compagnia teatrale amatoriale viene assassinato a pochi giorni dalla prima. L'indagine si complica per Cherif e Legoff quando scoprono che la pièce che doveva essere rappresentata era scritta da... il Brigadier-Capo Baudemont.</desc>
+  </programme>
+  <programme start="20261226135117 +0100" stop="20261226145109 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Una coppia di inglesi (Scott e Paula King, 50 anni) viene ritrovata morta nella casa che avevano affittato, con il volto deformato dalla paura... La loro morte è inspiegabile: non hanno segni di ferite ed erano barricati a doppia mandata la sera dell'omicidio. Kader e Legoff conducono le indagini...</desc>
+  </programme>
+  <programme start="20261226145110 +0100" stop="20261226155004 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Un omicidio trasmesso in diretta su internet trascina Cherif e LeGoff nel mondo della sicurezza informatica e degli hacker. Riusciranno a identificare il criminale prima che colpisca di nuovo?</desc>
+  </programme>
+  <programme start="20261226155005 +0100" stop="20261226164505 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Mentre Kader deve correre in ospedale da mamma Cherif, l'indagine sull'omicidio di un gatto, vera star dei social network, assume proporzioni gravissime: un sospettato scagionato si ritrova tra la vita e la morte dopo essere stato picchiato dai difensori degli animali...</desc>
+  </programme>
+  <programme start="20261226164506 +0100" stop="20261226173659 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Un ragazzino rimane ucciso in un attentato in autostrada. Scioccati dalla morte del piccolo, André e Semir cominciano a indagare e arrivano a un boss gangster conosciuto per giri di prostituzione, traffico d'armi e rapimenti.</desc>
+  </programme>
+  <programme start="20261226173700 +0100" stop="20261226182742 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">A seguito di un guasto alla macchina, Anna prende un taxi ma il tassista Gebhardt, anziché portarla a casa, cerca di ucciderla in un luogo nascosto.</desc>
+  </programme>
+  <programme start="20261226182743 +0100" stop="20261226192021 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Durante un inseguimento accade un tragico episodio: l'auto di Anna finisce in un cortile uccidendo una donna e un bambino. Il marito giura che avrà la sua vendetta.</desc>
+  </programme>
+  <programme start="20261226192022 +0100" stop="20261226201202 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">L'auto di un cliente del distributore di gas Prooil, salta in aria al termine di un rifornimento di gas. Sulle prime si pensa ad un incidente ma prende pista una nuova ipotesi: forse il carburante conteneva un componente altamente esplosivo.</desc>
+  </programme>
+  <programme start="20261226201203 +0100" stop="20261226210307 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Semir cerca senza sosta André a Maiorca e nonostante riesca a trovare il nascondiglio delle armi di Berger, non può fare nulla contro Berger e i suoi complici.</desc>
+  </programme>
+  <programme start="20261226210308 +0100" stop="20261226215219 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison e Devin indagano sulla morte di un potente amministratore delegato. Nel frattempo, la madre di Cameron e Mariah, Jackie, torna a casa dal centro di riabilitazione.</desc>
+  </programme>
+  <programme start="20261226215220 +0100" stop="20261226224131 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison e Devin scoprono la scioccante verità al centro di una guerra per il territorio a Crestview. In seguito, Allison e Matt portano tutta la famiglia a far visita a Tim in prigione e Jackie, gelosa del modo in cui Cameron guarda Allison, fa una scelta drastica.</desc>
+  </programme>
+  <programme start="20261226224132 +0100" stop="20261226233043 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">La detective McLean mette dietro le sbarre Tim, il fratello colpevole di aver infranto la legge, e decide subito di accogliere in casa i due nipoti adolescenti e rancorosi, insieme ai suoi due figli e a un marito premuroso.</desc>
+  </programme>
+  <programme start="20261226233044 +0100" stop="20261227002000 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">Kreutzfeld, Jennifer, Wally e La Donnola cercano l'Oggetto Primario, ma uno di loro tradirà Joe mettendo in moto eventi che potrebbe porre fine al mondo così come lo conosciamo.</desc>
+  </programme>
+  <programme start="20261227002001 +0100" stop="20261227010936 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">Il detective Joe Miller indaga su un caso riguardante due uomini trovati completamente bruciati in un banco dei pegni. Apparentemente, c'entrano una strana chiave e un affare andato male.</desc>
+  </programme>
+  <programme start="20261227010937 +0100" stop="20261227021138 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Crash</title>
+    <desc lang="it">L'ex magnate della musica Ben Cendars torna a L.A. dopo un anno di riabilitazione; l'imprenditore miliardario Seth Blanchard intende dare a L.A. una squadra di football dell'NFL.</desc>
+  </programme>
+  <programme start="20261227021139 +0100" stop="20261227030909 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Crash</title>
+    <desc lang="it">Seth assume la guardia della sicurezza Kenny Battaglia nell'impresa di scoprire il significato delle sue bizzarre visioni; a Bo Olinville viene offerto di allenare Tyler.</desc>
+  </programme>
+  <programme start="20261227030910 +0100" stop="20261227040013 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Una nuova vita per Zoe</title>
+    <desc lang="it">Zoe, Dan e Sophia indagano su un blackout che ha causato danni a una boutique di formaggi e a un’agenzia di appuntamenti. Mentre Zoe si finge cliente per scoprire la verità, Marcos scopre che lei è "in appuntamento" da tre giorni e inizia ad avere dubbi.</desc>
+  </programme>
+  <programme start="20261227040014 +0100" stop="20261227045117 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Una nuova vita per Zoe</title>
+    <desc lang="it">Zoe e Dan indagano sulla morte sospetta di un toro assicurato, tra tempeste, spari e un motel da condividere. Intanto Sophia resta in ufficio per un furto di gioielli e Taylor, rimasta a casa, perde la testa per il nipote del vicino. È stato davvero solo un incidente?</desc>
+  </programme>
+  <programme start="20261227045118 +0100" stop="20261227055112 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Manhattan</title>
+    <desc lang="it">A Frank viene offerta un'opportunità di cambiare la vita, mentre Charlie si ritrova sulla graticola dell'esercito americano.</desc>
+  </programme>
+  <programme start="20261227055113 +0100" stop="20261227064335 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Manhattan</title>
+    <desc lang="it">Un ospite di alto profilo agita le acque a The Hill. Frank è perseguitato dal suo passato.</desc>
+  </programme>
+  <programme start="20261227064336 +0100" stop="20261227073728 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Carol Singh arriva a New York dal Suriname sperando di realizzare il sogno americano, tra cui quello di sposarsi. Ma quando il geloso fidanzato Dave diventa sempre più violento, una colluttazione con un coltello da cucina provoca la morte di Dave e Carol finisce dietro le sbarre.</desc>
+  </programme>
+  <programme start="20261227073729 +0100" stop="20261227082638 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Dopo un'attività di successo come spacciatrice di cocaina nella rutilante Fort Lauderdale degli anni '80, Donna Buchanan si ritrova con un signore maturo di nome Charlie. Ma Charlie si rivela essere un profittatore e un violento.</desc>
+  </programme>
+  <programme start="20261227082639 +0100" stop="20261227091743 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Diane si innamora del carismatico politico Joe Reilly, ma non appena si dicono "lo voglio" Joe manifesta il tiranno violento che è in lui.</desc>
+  </programme>
+  <programme start="20261227091744 +0100" stop="20261227100900 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Krista Clark è una disadattata sociale che è stata emarginata da sempre.  Usa il sesso per attirare l'attenzione degli uomini ed è sicura che il vero amore sarà il suo biglietto vincente per una vita più felice.</desc>
+  </programme>
+  <programme start="20261227100901 +0100" stop="20261227110037 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Madre single, Laureen Blastow inizia a frequentare il suo vicino Chris ed entra inconsapevolmente in un circolo di abusi terrificanti che dura per decenni.  Lei rifiuta di lasciarlo, pensando di poterlo cambiare.</desc>
+  </programme>
+  <programme start="20261227110038 +0100" stop="20261227115248 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Charlene Jackson rinuncia alla carriera militare per sposare Paul. Quando scopre che lui pratica sesso a tre con altre donne, scappa e parte per il Kuwait, innamorandosi di un altro soldato. Quando chiede il divorzio a Paul, si scatena una lotta all'ultimo sangue.</desc>
+  </programme>
+  <programme start="20261227115249 +0100" stop="20261227125038 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Il grande prestigiatore Artemus è nel bel mezzo delle prove di uno dei suoi trucchi spettacolari, quando uno sparo risuona dietro le quinte. La moglie del mago viene ritrovata morta. Artemus è riuscito a commettere il crimine perfetto? Cherif e LeGoff si immergeranno nel mondo delle illusioni...</desc>
+  </programme>
+  <programme start="20261227125039 +0100" stop="20261227135234 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Kader è su tutti i fronti! Sostituisce temporaneamente Doucet, convocato a Parigi per comparire davanti a un consiglio di disciplina. Ma Kader deve aiutare Gabriel che ha sparato per legittima difesa a un sospettato che stava commettendo un furto con scasso.</desc>
+  </programme>
+  <programme start="20261227135235 +0100" stop="20261227145117 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Déborah difende Emilie, 19 anni, accusata dell'omicidio della suocera. Tutto la accusa e la sua condanna al termine del processo non è in dubbio... L'avvocata riesce a convincere Kader ad aiutarla a provare l'innocenza della giovane donna... il che lo pone di fronte a Roxane.</desc>
+  </programme>
+  <programme start="20261227145118 +0100" stop="20261227155155 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Jean-Claude Deville, un procuratore di Lione, viene assassinato nel suo ufficio. Sulla scena del crimine, Roxane riceve un SMS da Kader: è partito per seguire una pista e la raggiungerà più tardi...</desc>
+  </programme>
+  <programme start="20261227155156 +0100" stop="20261227165542 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">L'intera squadra indaga sul tentato omicidio di cui è stata vittima Dejax, lasciato tra la vita e la morte. Kader e Roxane capiscono rapidamente che l'aggressione al medico è solo la parte visibile dell'iceberg. Il pericolo si aggira intorno a loro e ai loro cari...</desc>
+  </programme>
+  <programme start="20261227165543 +0100" stop="20261227174728 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">L'auto di un cliente del distributore di gas Prooil, salta in aria al termine di un rifornimento di gas. Sulle prime si pensa ad un incidente ma prende pista una nuova ipotesi: forse il carburante conteneva un componente altamente esplosivo.</desc>
+  </programme>
+  <programme start="20261227174729 +0100" stop="20261227192614 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Al suo primo giorno da nuovo commissario di polizia, Tom Kranich finisce con la sua bici contro una vecchia Mercedes. Il conducente della Mercedes accompagna Tom al lavoro – ma Tom non sospetta che si tratterà di un viaggio all'inferno…</desc>
+  </programme>
+  <programme start="20261227192615 +0100" stop="20261227201822 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Tom e Semir vedono una Porsche inseguita da un go-kart. Il conducente della Porsche sta cercando disperatamente di sfuggirgli ma dopo un incredibile inseguimento, il guidatore del go-kart riesce a piazzare una bomba sulla Porsche…</desc>
+  </programme>
+  <programme start="20261227201823 +0100" stop="20261227211015 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Un conducente, guidando contromano, causa una serie di gravi incidenti in autostrada, provocando lo sbandamento e l'uscita di strada del cellulare della Polizia che trasporta il gangster condannato per sequestro, Walter Fromm.</desc>
+  </programme>
+  <programme start="20261227211016 +0100" stop="20261227215927 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison e Devin devono indagare sul misterioso omicidio del proprietario di un ristorante che assume ex detenuti, uno dei quali è stato aiutato da Allison in passato. Nel frattempo, Mariah e Cameron cercano di inserirsi nella nuova scuola con l'aiuto non richiesto di Jeff e Rachel.</desc>
+  </programme>
+  <programme start="20261227215928 +0100" stop="20261227224838 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison si trova faccia a faccia con l'uomo che le ha sparato e il tempo a sua disposizione per incriminarlo e toglierlo dalla circolazione sta per scadere. Matt sospetta Cameron di furto. Guest star Jason Priestley.</desc>
+  </programme>
+  <programme start="20261227224839 +0100" stop="20261227233750 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison e Matt scoprono un oscuro segreto nel matrimonio di un loro amico, che trascina la detective e il collega Devin in un'indagine sorprendente. La poesia di Mariah preoccupa il suo insegnante.</desc>
+  </programme>
+  <programme start="20261227233751 +0100" stop="20261228002557 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">Dopo essere venuto in possesso della chiave, Joe scopre che è solo uno di quasi cento oggetti con poteri soprannaturali e che è legata a una stanza nascosta di un motel.</desc>
+  </programme>
+  <programme start="20261228002558 +0100" stop="20261228011531 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">Joe Miller è in fuga dopo essere stato incolpato per l'omicidio del suo collega di polizia. Si allea con Jennifer Bloom, un membro della Legione, al fine di trovare l'Oggetto che lo aiuterà a ritrovare sua figlia Anna.</desc>
+  </programme>
+  <programme start="20261228011532 +0100" stop="20261228021112 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Crash</title>
+    <desc lang="it">L'indagine di Ben sull'omicidio di sua figlia porta a una fonte sconvolgente di mercato nero di filmati di sorveglianza; Inez e Jimmy saldano i debiti di gioco di Jimmy.</desc>
+  </programme>
+  <programme start="20261228021113 +0100" stop="20261228030937 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Crash</title>
+    <desc lang="it">Ben e Anthony visitano il club di atletica dove è stata uccisa Cassie, ma vengono dissuasi dall'indagare oltre; Eddie ridicolizza il consiglio che Bo dà a Tyler, spingendo Bo a dimostrare la sua prestanza virile.</desc>
+  </programme>
+  <programme start="20261228030938 +0100" stop="20261228040041 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Una nuova vita per Zoe</title>
+    <desc lang="it">Quando una ballerina muore in un’esplosione sospetta, Zoe si infiltra come cameriera in un club di striptease, mentre Dan indaga tra le ballerine. Ma la scaltra proprietaria Mimi è difficile da ingannare.</desc>
+  </programme>
+  <programme start="20261228040042 +0100" stop="20261228045145 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Una nuova vita per Zoe</title>
+    <desc lang="it">Zoe e Dan indagano su atti vandalici in una casa legata a leggende di fantasmi. Tutto fa pensare a una frode, finché Taylor si avvicina al figlio del proprietario e rimane ferita durante una seduta spiritica. Convinta che la casa sia davvero infestata, spinge Zoe a riaprire il caso.</desc>
+  </programme>
+  <programme start="20261228045146 +0100" stop="20261228055443 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Manhattan</title>
+    <desc lang="it">Nel primo episodio della seconda stagione, Charlie è costretto a un nuovo ruolo di guida nella corsa per costruire la prima bomba atomica al mondo.</desc>
+  </programme>
+  <programme start="20261228055444 +0100" stop="20261228064654 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Manhattan</title>
+    <desc lang="it">Quando il passato torna a perseguitare Babbit, Frank si scontra con Charlie per proteggere il suo mentore.</desc>
+  </programme>
+  <programme start="20261228064655 +0100" stop="20261228073905 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Charlene Jackson rinuncia alla carriera militare per sposare Paul. Quando scopre che lui pratica sesso a tre con altre donne, scappa e parte per il Kuwait, innamorandosi di un altro soldato. Quando chiede il divorzio a Paul, si scatena una lotta all'ultimo sangue.</desc>
+  </programme>
+  <programme start="20261228073906 +0100" stop="20261228083030 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Dopo un matrimonio fallito con un marito infedele e una relazione violenta con un fidanzato crudele, Liz Cahoon trova in Eric l'uomo perfetto.</desc>
+  </programme>
+  <programme start="20261228083031 +0100" stop="20261228092234 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Nicole Taylor è una principessa viziata che non ha mai imparato a essere indipendente.  Dopo aver trascorso una vita ad abusare di droghe e a inseguire ragazzi poco raccomandabili, si innamora perdutamente di Freddie, un uomo di 12 anni più giovane di lei.</desc>
+  </programme>
+  <programme start="20261228092235 +0100" stop="20261228101431 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">L'ex stella dell'atletica leggera Fatimah Leday si arruola nell'esercito e viene inviata in Iraq, dove incontra un soldato dalla parlantina facile di nome Carlton. Quando i due tornano negli Stati Uniti, si sposano e hanno un figlio.</desc>
+  </programme>
+  <programme start="20261228101432 +0100" stop="20261228110513 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Jamie Santos è una ragazzina selvaggia che si rifiuta di essere domata. Incontra Jonathan e diventa così ossessiva da arrivare ad allontanarlo.  Dopo essersi lasciati, i due ritornano insieme, si sposano e hanno un figlio. Ma la gelosia di lei finirà per degenerare con conseguenze devastanti.</desc>
+  </programme>
+  <programme start="20261228110514 +0100" stop="20261228115604 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Mogli assassine</title>
+    <desc lang="it">Dopo la morte della madre, la bella Yekaterina Petrov, immigrata lettone, si perde nello sfarzoso mondo dei nightclub di Miami.</desc>
+  </programme>
+  <programme start="20261228115605 +0100" stop="20261228125552 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">La morsa si stringe intorno a Kader mentre Sylviane Royer, una donna strana fuggita da un ospedale psichiatrico, afferma di detenere informazioni importanti per l'indagine. Il conto alla rovescia è iniziato per Kader che affronta la sua avversaria più pericolosa...</desc>
+  </programme>
+  <programme start="20261228125553 +0100" stop="20261228135810 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Il corpo di un impiegato viene ritrovato nella stanza di un lussuoso hotel di Lione. Il Capitano Cherif e la sua nuova partner, il Capitano Adeline Briard, sono incaricati delle indagini. Questa prima collaborazione rivelerà i loro metodi a volte contraddittori ma spesso complementari.</desc>
+  </programme>
+  <programme start="20261228135811 +0100" stop="20261228145436 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Una giovane donna delle pulizie viene trovata assassinata nel suo appartamento, un asciugamano con la faccia di un clown le copre il viso. Cherif e Briard indagano nel mondo dei lavoratori sfruttati e dovranno districare il vero dal falso.</desc>
+  </programme>
+  <programme start="20261228145437 +0100" stop="20261228155137 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Cherif e Briard indagano sul duplice omicidio di una coppia trovata nel loro letto in abito da sera: una scrittrice di successo e il suo agente. Tra amore passionale e giochi di apparenza, il duo si confronterà con una storia familiare complessa.</desc>
+  </programme>
+  <programme start="20261228155138 +0100" stop="20261228165159 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Cherif</title>
+    <desc lang="it">Cinque persone vengono trovate assassinate in una casa di riposo. Cherif e Briard capiscono rapidamente che sono solo vittime collaterali di una diabolica vendetta. Tra giustizia cieca e ingiustizia flagrante, il duo dovrà fare la parte delle cose.</desc>
+  </programme>
+  <programme start="20261228165200 +0100" stop="20261228174426 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">I due fratelli Horst e Werner Weihmann rapinano una banca—ma il loro bottino porta ad un'indagine di stampo mafioso che interessa la banca. </desc>
+  </programme>
+  <programme start="20261228174427 +0100" stop="20261228183645 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Semir e Tom prestano soccorso a una donna ferita e la portano in ospedale. Non appena scoprono che la carta di identità della donna, che riporta il nome Maria, è falsa, i due poliziotti cercano di saperne di più.</desc>
+  </programme>
+  <programme start="20261228183646 +0100" stop="20261228192844 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Tom e Semir sono testimoni di un incidente in autostrada: un autista di autobus in evidente stato di ebbrezza viene travolto da un'auto. Durante le indagini, il colleghi di Tom e Semir’s colleagues trovano pacchetti di panna per caffé pieni di ero...</desc>
+  </programme>
+  <programme start="20261228192845 +0100" stop="20261228202101 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Una giovane donna di nome Karena viene uccisa in un incidente autostradale. Tom trova un proiettile, sparato da uno sconosciuto, che sembra aver perforato lo pneumatico dell'auto di Karena —l'incidente quindi è in realtà un omicidio.</desc>
+  </programme>
+  <programme start="20261228202102 +0100" stop="20261228211311 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Squadra Speciale Cobra 11</title>
+    <desc lang="it">Un cadavere penzola dal ponte dell'autostrada viene identificato: si tratta del gestore di un traffico di prostituzione, il polacco Jerzy. Tom e Semir interrogano le ragazze di Jerzy che lavorano presso l'area di servizio.</desc>
+  </programme>
+  <programme start="20261228211312 +0100" stop="20261228220223 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">La complicata relazione tra due fratelli ostacola l'indagine di Allison e Devin. Quando Matt porta Allison fuori per una serata romantica, Cameron e Mariah infrangono le regole della casa sfidando Rachel e Jeff.</desc>
+  </programme>
+  <programme start="20261228220224 +0100" stop="20261228225135 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison e Devin indagano sulla scomparsa di una studentessa modello del liceo e i ragazzi devono affrontare le conseguenze della presenza di Allison nel campus.</desc>
+  </programme>
+  <programme start="20261228225136 +0100" stop="20261228234047 +0100" channel="crime-rakuten-tv">
+    <title lang="it">Detective McLean</title>
+    <desc lang="it">Allison ha un alterco con una famosa giocatrice di calcio femminile e viene accusata di brutalità. A casa, Allison si preoccupa dell'interesse di Chris, amico di Cameron, per Rachel.</desc>
+  </programme>
+  <programme start="20261228234048 +0100" stop="20261229002947 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">Lungo il cammino, Joe e Jennifer Bloom vengono a conoscenza del misterioso passato della Stanza. Martin Ruber cerca un oggetto per entrare a far parte dell'Ordine della Riunificazione.</desc>
+  </programme>
+  <programme start="20261229002948 +0100" stop="20261229011923 +0100" channel="crime-rakuten-tv">
+    <title lang="it">The Lost Room</title>
+    <desc lang="it">In questo finale ad alta tensione di The Lost Room, Joe si serve di tutte le sue risorse e alleanze per trovare l'Oggetto Primario e salvare sua figlia.</desc>
   </programme>
 </tv>
