@@ -370,7 +370,7 @@
   </programme>
   <programme start="20261228231000 +0200" stop="20261229012500 +0200" channel="Rai1.it">
     <title lang="it">Pattini d'argento</title>
-    <desc lang="it">FILM - Alle soglie del ventesimo secolo, il diciottenne Matvey, di umili origini, vive a San Pietroburgo che d'inverno si trasforma in un paesaggio da favola, con i fiumi e i canali ghiacciati. Il ragazzo, fattorino in una panet - teria, ha come unica ricchezza dei pattini d'argento ereditati dal padre: li utilizzerà per borseggiare la gente insieme ad una banda di malviventi dopo aver ingiustamente perso il lavoro. Il suo destino si incrocerà con quello di Alisa, figlia di un ufficiale di alto rango, allergica alle rigide regole paterne e desiderosa di sfondare nel campo della scienza - (2020) Romantico Regia di Michael Lockshin Con Fëdor Fedotov, Sof'ja Priss, Jurij Borisov, Aleksej Gennad'evic Gus'kov, Severija Januauskaite </desc>
+    <desc lang="it">Il giovane Matvey, di umili origini, vive a San Pietroburgo che d'inverno si trasforma in un paesaggio da favola. Il ragazzo, dopo aver perso il lavoro come fattorino in una panetteria, decide di mettere a frutto l'unica ricchezza ereditata dal padre: dei pattini d'argento. Il suo destino si incrocerà con quello di Alisa, figlia di un ufficiale di alto rango, allergica alle rigide regole paterne e desiderosa di sfondare nel campo della scienza.</desc>
   </programme>
   <programme start="20261226000000 +0200" stop="20261226013500 +0200" channel="Rai2.it">
     <title lang="it">Valzer di Natale a Parigi</title>
@@ -1226,11 +1226,11 @@
     <title lang="it">Anica appuntamento al cinema</title>
     <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.</desc>
   </programme>
-  <programme start="20261227010500 +0200" stop="20261227022600 +0200" channel="Rai4.it">
+  <programme start="20261227010500 +0200" stop="20261227022500 +0200" channel="Rai4.it">
     <title lang="it">Trasporto eccezionale - Un racconto di Natale</title>
     <desc lang="it">In Finlandia, uno scavo in montagna sconvolge la vita di un gruppo di cacciatori: riporta alla luce il vero Babbo Natale. Ma questa figura semidivina si rivela presto molto più malvagia e terrificante della leggenda, mettendo a rischio la sicurezza di tutti.</desc>
   </programme>
-  <programme start="20261227022600 +0200" stop="20261227035800 +0200" channel="Rai4.it">
+  <programme start="20261227022500 +0200" stop="20261227035800 +0200" channel="Rai4.it">
     <title lang="it">Crater</title>
     <desc lang="it">Caleb Channing, cresciuto su una colonia mineraria lunare, è pronto a partire per un nuovo pianeta dopo la morte del padre. Prima di lasciare la Luna, però, esaudisce l'ultimo desiderio del padre: con i suoi amici Dylan, Borney, Marcus e la nuova arrivata Addison, dirottano un rover per un'avventura nel misterioso cratere. Cosa li aspetterà?</desc>
   </programme>
@@ -1484,7 +1484,7 @@
   </programme>
   <programme start="20261226081000 +0200" stop="20261226092400 +0200" channel="Rai5.it">
     <title lang="it">Concerto di Natale da Assisi 2026 - 25/12/2026</title>
-    <desc lang="it">Il tradizionale concerto di Natale dalla Basilica Superiore di San Francesco ad Assisi giunge alla sua quarantunesima edizione. Protagonista come ogni anno l'Orchestra Sinfonica Nazionale della Rai diretta in questa occasione dal Maestro David Gimenez. In programma brani musicali tratti dal repertorio sinfonico e altri più popolari della tradizione natalizia. Il concerto sarà arricchito dalla presenza di Roberto Ranfaldi, violino solista e la cantante Amii Stewart. Orchestra Sinfonica Nazionale della Rai. Direttore David Gimenez. Coro di voci bianche I Piccoli Musici. Maestro del coro Mario Mora. Tenori e bassi del Coro Maghini. Maestro del coro Claudio Chiavazza. Con la partecipazione di Roberto Ranfaldi, Violino solista ed Amii Stewart. Produttore esecutivo Eleonora De Angelis. A cura di Claudia Tarantino. Fabrizio Guttuso Alaimo.</desc>
+    <desc lang="it">Il tradizionale concerto di Natale dalla Basilica Superiore di San Francesco ad Assisi giunge alla sua quarantunesima edizione. Protagonista come ogni anno l'Orchestra Sinfonica Nazionale della Rai diretta in questa occasione dal Maestro David Gimenez. In programma brani musicali tratti dal repertorio sinfonico e altri più popolari della tradizione natalizia. Il concerto sarà arricchito dalla presenza di Roberto Ranfaldi, violino solista e la cantante Amii Stewart. Orchestra Sinfonica Nazionale della Rai. Direttore David Gimenez. Coro di voci bianche I Piccoli Musici. Maestro del coro Mario Mora. Tenori e bassi del Coro Maghini. Maestro del coro Claudio Chiavazza. Con la partecipazione di Roberto Ranfaldi, Violino solista ed Amii Stewart. </desc>
   </programme>
   <programme start="20261226092400 +0200" stop="20261226102700 +0200" channel="Rai5.it">
     <title lang="it">Riccardo Muti. Prova d'Orchestra - 20/12/2026</title>
@@ -1856,7 +1856,7 @@
   </programme>
   <programme start="20261227081000 +0200" stop="20261227081500 +0200" channel="RaiMovie.it">
     <title lang="it">Anica - Appuntamento al cinema</title>
-    <desc lang="it">RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
+    <desc lang="it">Rubrica per la promozione della cultura cinematografica in Italia.. -  2026 ITA</desc>
   </programme>
   <programme start="20261227081500 +0200" stop="20261227102500 +0200" channel="RaiMovie.it">
     <title lang="it">Someone like you - L'eco del cuore</title>
@@ -3126,10 +3126,6 @@
   <programme start="20261227090500 +0200" stop="20261227110000 +0200" channel="RaiSport.it">
     <title lang="it">Pattinaggio di Figura: Campionati Italiani 2026-2027 - Best of Ice Skating</title>
     <desc lang="it">Le migliori esibizioni e i momenti più spettacolari dei Campionati Italiani di pattinaggio di figura 2026-2027, disputati dal 21 al 23 dicembre alla Fiera Ice Arena di Rho.</desc>
-  </programme>
-  <programme start="20261227110000 +0200" stop="20261227110000 +0200" channel="RaiSport.it">
-    <title lang="it">Passaggi del 11/12/2026</title>
-    <desc lang="it">Un altro modo di raccontare lo sport: le emozioni, i ricordi e le confessioni dei protagonisti che hanno vissuto lo sport come sfida, come riscatto e talvolta come una pagina di storia da rivivere o da riscrivere.</desc>
   </programme>
   <programme start="20261227110000 +0200" stop="20261227114000 +0200" channel="RaiSport.it">
     <title lang="it">Passaggi Replay</title>
