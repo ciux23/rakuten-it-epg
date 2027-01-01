@@ -2527,84 +2527,98 @@
     <title lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDI</title>
     <desc lang="it">MATTINA 24 - ANTICIPAZIONI + METEO STUDIO DIRETTA - , - ,</desc>
   </programme>
-  <programme start="20270102060000 +0200" stop="20270102062500 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
+  <programme start="20270102060000 +0200" stop="20270102063000 +0200" channel="RaiNews24.it">
+    <title lang="it">TG PRIMO GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102062500 +0200" stop="20270102063000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO 24</title>
+  <programme start="20270102063000 +0200" stop="20270102064500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG PRIMO GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102063000 +0200" stop="20270102064300 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO</title>
+  <programme start="20270102064500 +0200" stop="20270102065700 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102064300 +0200" stop="20270102065500 +0200" channel="RaiNews24.it">
-    <title lang="it">CENTRAL PARK WEST</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102065500 +0200" stop="20270102070000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO 24</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102070000 +0200" stop="20270102073000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102073000 +0200" stop="20270102080000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102080000 +0200" stop="20270102083000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG EDIZIONE PRINCIPALE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102083000 +0200" stop="20270102085600 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102085600 +0200" stop="20270102090000 +0200" channel="RaiNews24.it">
+  <programme start="20270102065700 +0200" stop="20270102070000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102090000 +0200" stop="20270102093000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI +TG GIORNO</title>
+  <programme start="20270102070000 +0200" stop="20270102071500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102093000 +0200" stop="20270102100000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTI I FRUTTI EXTRA LARGE</title>
+  <programme start="20270102071500 +0200" stop="20270102073000 +0200" channel="RaiNews24.it">
+    <title lang="it">FUTURO 24</title>
+  </programme>
+  <programme start="20270102073000 +0200" stop="20270102074500 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG ALBA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102100000 +0200" stop="20270102102300 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
+  <programme start="20270102074500 +0200" stop="20270102080000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102102300 +0200" stop="20270102103000 +0200" channel="RaiNews24.it">
-    <title lang="it">CCIS</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102103000 +0200" stop="20270102110000 +0200" channel="RaiNews24.it">
-    <title lang="it">SULLA STRADA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102110000 +0200" stop="20270102111000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + LIS + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102111000 +0200" stop="20270102113000 +0200" channel="RaiNews24.it">
-    <title lang="it">SAPORI E COLORI</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102113000 +0200" stop="20270102120000 +0200" channel="RaiNews24.it">
-    <title lang="it">IL PUNTO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102120000 +0200" stop="20270102123000 +0200" channel="RaiNews24.it">
+  <programme start="20270102080000 +0200" stop="20270102082500 +0200" channel="RaiNews24.it">
     <title lang="it">TG EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102123000 +0200" stop="20270102130000 +0200" channel="RaiNews24.it">
-    <title lang="it">SPORT 24</title>
+  <programme start="20270102082500 +0200" stop="20270102083000 +0200" channel="RaiNews24.it">
+    <title lang="it">CISS</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102083000 +0200" stop="20270102084300 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA WEB</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102084300 +0200" stop="20270102085300 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
+  </programme>
+  <programme start="20270102085300 +0200" stop="20270102090000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO 24</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102090000 +0200" stop="20270102093000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102093000 +0200" stop="20270102100000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI DI FINE ANNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102100000 +0200" stop="20270102103000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102103000 +0200" stop="20270102104400 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102104400 +0200" stop="20270102110000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102110000 +0200" stop="20270102113000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102113000 +0200" stop="20270102113500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG LIS</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102113500 +0200" stop="20270102120000 +0200" channel="RaiNews24.it">
+    <title lang="it">FACCIA A FACCIA (REPLICHE)</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102120000 +0200" stop="20270102123000 +0200" channel="RaiNews24.it">
+    <title lang="it">TG EDIZIONE PRINCIPALE (ANTICIPATO ALLE </title>
+    <desc lang="it">TG EDIZIONE PRINCIPALE (ANTICIPATO ALLE 11.57 PER ANGELUS PAPA E IN EDIZIONE RIDOTTA) - , - ,</desc>
+  </programme>
+  <programme start="20270102123000 +0200" stop="20270102124500 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102124500 +0200" stop="20270102130000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270102130000 +0200" stop="20270102132600 +0200" channel="RaiNews24.it">
@@ -2615,185 +2629,176 @@
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102133000 +0200" stop="20270102134500 +0200" channel="RaiNews24.it">
+  <programme start="20270102133000 +0200" stop="20270102134000 +0200" channel="RaiNews24.it">
     <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102134500 +0200" stop="20270102140000 +0200" channel="RaiNews24.it">
-    <title lang="it">AR</title>
+  <programme start="20270102134000 +0200" stop="20270102140000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102140000 +0200" stop="20270102142500 +0200" channel="RaiNews24.it">
+  <programme start="20270102140000 +0200" stop="20270102143000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102142500 +0200" stop="20270102143000 +0200" channel="RaiNews24.it">
-    <title lang="it">NON SOLO 8 MARZO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270102143000 +0200" stop="20270102144500 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+    <title lang="it">SOMMARIO + TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270102144500 +0200" stop="20270102150000 +0200" channel="RaiNews24.it">
-    <title lang="it">BASTA LA SALUTE</title>
+    <title lang="it">RUBRICA SUPERCINEMA + LA VIA DEI LIBRI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102150000 +0200" stop="20270102152100 +0200" channel="RaiNews24.it">
+  <programme start="20270102150000 +0200" stop="20270102152600 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102152100 +0200" stop="20270102153000 +0200" channel="RaiNews24.it">
-    <title lang="it">SUPERCINEMA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102153000 +0200" stop="20270102160000 +0200" channel="RaiNews24.it">
-    <title lang="it">AMARCORD</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102160000 +0200" stop="20270102162500 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG GIORNO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102162500 +0200" stop="20270102163000 +0200" channel="RaiNews24.it">
+  <programme start="20270102152600 +0200" stop="20270102153000 +0200" channel="RaiNews24.it">
     <title lang="it">METEO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102163000 +0200" stop="20270102164500 +0200" channel="RaiNews24.it">
-    <title lang="it">SOMMARIO + TG GIORNO BREVE</title>
+  <programme start="20270102153000 +0200" stop="20270102160000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102164500 +0200" stop="20270102170000 +0200" channel="RaiNews24.it">
-    <title lang="it">ALTRI MONDI</title>
+  <programme start="20270102160000 +0200" stop="20270102162700 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG GIORNO + TG UCRAINO</title>
     <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102162700 +0200" stop="20270102163000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102163000 +0200" stop="20270102170000 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (R</title>
+    <desc lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (REPLICHE) - , - ,</desc>
   </programme>
   <programme start="20270102170000 +0200" stop="20270102173000 +0200" channel="RaiNews24.it">
     <title lang="it">TITOLI + TG GIORNO</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102173000 +0200" stop="20270102175500 +0200" channel="RaiNews24.it">
-    <title lang="it">24 MM</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102175500 +0200" stop="20270102180000 +0200" channel="RaiNews24.it">
-    <title lang="it">CCIS</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102180000 +0200" stop="20270102182700 +0200" channel="RaiNews24.it">
-    <title lang="it">TG EDIZIONE PRINCIPALE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102182700 +0200" stop="20270102183000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102183000 +0200" stop="20270102190000 +0200" channel="RaiNews24.it">
-    <title lang="it">SPOTLIGHT</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102190000 +0200" stop="20270102193000 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG SERA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102193000 +0200" stop="20270102194500 +0200" channel="RaiNews24.it">
-    <title lang="it">RULLO SPORT 24</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102194500 +0200" stop="20270102200000 +0200" channel="RaiNews24.it">
-    <title lang="it">CENTRAL PARK WEST</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102200000 +0200" stop="20270102203000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG LIS + TG SERA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102203000 +0200" stop="20270102210000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTI I FRUTTI EXTRA LARGE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102210000 +0200" stop="20270102212400 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG SERA</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102212400 +0200" stop="20270102213000 +0200" channel="RaiNews24.it">
-    <title lang="it">Gli Imperdibili</title>
-    <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
-  </programme>
-  <programme start="20270102213000 +0200" stop="20270102220000 +0200" channel="RaiNews24.it">
+  <programme start="20270102173000 +0200" stop="20270102174500 +0200" channel="RaiNews24.it">
     <title lang="it">SOMMARIO + TG BREVE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102220000 +0200" stop="20270102220300 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI</title>
+  <programme start="20270102174500 +0200" stop="20270102180000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI</title>
+  </programme>
+  <programme start="20270102180000 +0200" stop="20270102183000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG SERA EDIZIONE PRINCIPALE</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102220300 +0200" stop="20270102223000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+  <programme start="20270102183000 +0200" stop="20270102190000 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (R</title>
+    <desc lang="it">SOMMARIO + TG FLASH + FACCIA A FACCIA (REPLICHE) - , - ,</desc>
+  </programme>
+  <programme start="20270102190000 +0200" stop="20270102193000 +0200" channel="RaiNews24.it">
+    <title lang="it">TG EDIZIONE PRINCIPALE</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102193000 +0200" stop="20270102200000 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102200000 +0200" stop="20270102202600 +0200" channel="RaiNews24.it">
+    <title lang="it">TG LIS + TG SERA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102202600 +0200" stop="20270102203000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102203000 +0200" stop="20270102204500 +0200" channel="RaiNews24.it">
+    <title lang="it">SOMMARIO + TG SERA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102204500 +0200" stop="20270102210000 +0200" channel="RaiNews24.it">
+    <title lang="it">RUBRICA SUPERCINEMA + LA VIA DEI LIBRI</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102210000 +0200" stop="20270102213000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG SERA</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102213000 +0200" stop="20270102214500 +0200" channel="RaiNews24.it">
+    <title lang="it">SPECIALI FINE ANNO</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102214500 +0200" stop="20270102220000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI</title>
+    <desc lang="it">,. - ,</desc>
+  </programme>
+  <programme start="20270102220000 +0200" stop="20270102223000 +0200" channel="RaiNews24.it">
+    <title lang="it">TITOLI + TG SERA</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270102223000 +0200" stop="20270102230000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+    <title lang="it">AMARCORD</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270102230000 +0200" stop="20270102231500 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI + TG SERA BREVE</title>
-    <desc lang="it">,. - ,</desc>
-  </programme>
-  <programme start="20270102231500 +0200" stop="20270102233000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+  <programme start="20270102230000 +0200" stop="20270102233000 +0200" channel="RaiNews24.it">
+    <title lang="it">NOTTE 24</title>
     <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270102233000 +0200" stop="20270103000000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+    <title lang="it">NOTTE 24 - RASSEGNA STAMPA CON OSPITI</title>
     <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103000000 +0200" stop="20270103002600 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE</title>
+  <programme start="20270103000000 +0200" stop="20270103002700 +0200" channel="RaiNews24.it">
+    <title lang="it">TG EDIZIONE PRINCIPALE CON GERENZA</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103002600 +0200" stop="20270103003000 +0200" channel="RaiNews24.it">
-    <title lang="it">METEO AM</title>
+  <programme start="20270103002700 +0200" stop="20270103003000 +0200" channel="RaiNews24.it">
+    <title lang="it">METEO</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103003000 +0200" stop="20270103004500 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE</title>
-  </programme>
-  <programme start="20270103004500 +0200" stop="20270103010000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA breve</title>
+  <programme start="20270103003000 +0200" stop="20270103010000 +0200" channel="RaiNews24.it">
+    <title lang="it">AMARCORD</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103010000 +0200" stop="20270103013000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA (6 minuti)</title>
+    <title lang="it">TG NOTTE + RASSEGNA STAMPA BREVE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103013000 +0200" stop="20270103020000 +0200" channel="RaiNews24.it">
-    <title lang="it">TUTTI I FRUTTI EXTRALARGE</title>
+    <title lang="it">FOCUS 24</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103020000 +0200" stop="20270103023000 +0200" channel="RaiNews24.it">
     <title lang="it">TG NOTTE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103023000 +0200" stop="20270103030000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA (15 minuti)</title>
+  <programme start="20270103023000 +0200" stop="20270103024500 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA BREVE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103030000 +0200" stop="20270103030300 +0200" channel="RaiNews24.it">
-    <title lang="it">TITOLI</title>
+  <programme start="20270103024500 +0200" stop="20270103030000 +0200" channel="RaiNews24.it">
+    <title lang="it">TUTTIFRUTTI BREVE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103030300 +0200" stop="20270103033000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+  <programme start="20270103030000 +0200" stop="20270103031500 +0200" channel="RaiNews24.it">
+    <title lang="it">TG NOTTE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103033000 +0200" stop="20270103040000 +0200" channel="RaiNews24.it">
-    <title lang="it">DOCUMENTARIO</title>
+  <programme start="20270103031500 +0200" stop="20270103040000 +0200" channel="RaiNews24.it">
+    <title lang="it">RASSEGNA STAMPA LUNGA - REPLICA DELLE 23</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103040000 +0200" stop="20270103043000 +0200" channel="RaiNews24.it">
-    <title lang="it">TG NOTTE + RASSEGNA STAMPA (6 minuti)</title>
+    <title lang="it">TG NOTTE</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103043000 +0200" stop="20270103050000 +0200" channel="RaiNews24.it">
-    <title lang="it">SULLA STRADA</title>
+    <title lang="it">RASSEGNA STAMPA + FOCUS</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
-  <programme start="20270103050000 +0200" stop="20270103051500 +0200" channel="RaiNews24.it">
+  <programme start="20270103050000 +0200" stop="20270103053000 +0200" channel="RaiNews24.it">
     <title lang="it">TG ALBA</title>
-  </programme>
-  <programme start="20270103051500 +0200" stop="20270103053000 +0200" channel="RaiNews24.it">
-    <title lang="it">RASSEGNA STAMPA</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103053000 +0200" stop="20270103060000 +0200" channel="RaiNews24.it">
-    <title lang="it">LA SFIDA DELLA CURA</title>
+    <title lang="it">FOCUS 24</title>
+    <desc lang="it">,. - ,</desc>
   </programme>
   <programme start="20270103060000 +0200" stop="20270103062500 +0200" channel="RaiNews24.it">
     <title lang="it">NEWS + TITOLI</title>
@@ -3070,36 +3075,36 @@
     <desc lang="it">Backstage, anteprime, eventi e curiosità dentro lo schermo. È il programma che offre informazione e approfondimento sulla programmazione dei canali che compongono il bouquet Rai.</desc>
   </programme>
   <programme start="20270101183500 +0200" stop="20270101195000 +0200" channel="RaiSport.it">
-    <title lang="it">Atletica Leggera 2026: Bo Classic</title>
-    <desc lang="it">Atletica Leggera 2026: Bo Classic</desc>
+    <title lang="it">Atletica: Corsa di San Silvestro BOClassic 2026</title>
+    <desc lang="it">Torna a Bolzano la tradizionale corsa internazionale di San Silvestro BOclassic, giunta alla sua 52ª edizione. I protagonisti del mezzofondo mondiale si sfidano sulle distanze di 10 km per gli uomini e 5 km per le donne, lungo un circuito nel suggestivo centro storico altoatesino, con partenza e arrivo in Piazza Walther.</desc>
   </programme>
   <programme start="20270101195000 +0200" stop="20270101220000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallacanestro Femminile: Supercoppa Italiana Finalissima</title>
-    <desc lang="it">Pallacanestro Femminile: Supercoppa Italiana Finalissima</desc>
+    <title lang="it">Basket: Supercoppa A2A 2026 - Finale: Umana Reyer Venezia - Famila Wuber Schio</title>
+    <desc lang="it">Il PalaRomare di Schio ospita la finale della 31ª edizione della Supercoppa Italiana A2A di basket femminile. Le due vincitrici delle semifinali si affrontano per conquistare il primo trofeo della stagione.</desc>
   </programme>
   <programme start="20270101220000 +0200" stop="20270101232500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Gosau Slalom femminile - 1a manche</title>
-    <desc lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Gosau Slalom femminile - 1a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Gosau: Slalom (1a manche)</title>
+    <desc lang="it">Dopo lo slalom gigante, la tappa austriaca di Gosau ospita il quinto slalom speciale femminile della Coppa del Mondo 2026-2027. Otto le azzurre convocate per la sfida tra i pali stretti sulla pista Hornspitz.</desc>
   </programme>
   <programme start="20270101232500 +0200" stop="20270102003500 +0200" channel="RaiSport.it">
-    <title lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Gosau Slalom femminile - 2a manche</title>
-    <desc lang="it">Sci Alpino: Coppa del Mondo 2026/27 - Gosau Slalom femminile - 2a manche</desc>
+    <title lang="it">Sci Alpino: Coppa del Mondo 2026-2027 - Gosau: Slalom (2a manche)</title>
+    <desc lang="it">Seconda e decisiva manche dello slalom speciale femminile di Gosau. Le migliori trenta atlete della prima frazione si contendono la vittoria nell'ultimo appuntamento di Coppa del Mondo femminile del 2026.</desc>
   </programme>
   <programme start="20270102003500 +0200" stop="20270102022000 +0200" channel="RaiSport.it">
-    <title lang="it">Sci di Fondo: Coppa del Mondo 2026/27 - Les Rousses Sprint M.le/F.le a tecn. Classica</title>
-    <desc lang="it">Sci di Fondo: Coppa del Mondo 2026/27 - Les Rousses Sprint M.le/F.le a tecn. Classica</desc>
+    <title lang="it">Sci di Fondo: Coppa del Mondo 2026-2027 - Les Rousses: Sprint a tecnica classica</title>
+    <desc lang="it">Si apre a Les Rousses, in Francia, la 21ª edizione del Tour de Ski, prestigiosa competizione della Coppa del Mondo di sci di fondo 2026-2027. Uomini e donne si sfidano nella sprint a tecnica classica sulle nevi del massiccio del Giura, attraverso batterie a eliminazione diretta fino alle finali.</desc>
   </programme>
   <programme start="20270102022000 +0200" stop="20270102040500 +0200" channel="RaiSport.it">
-    <title lang="it">Salto con gli sci: Coppa del Mondo 2026/27 Quattro Trampolini: Garmisch</title>
-    <desc lang="it">Salto con gli sci: Coppa del Mondo 2026/27 Quattro Trampolini: Garmisch</desc>
+    <title lang="it">Salto con gli sci: Tournée dei Quattro Trampolini 2026-2027 - 2a tappa: Garmisch</title>
+    <desc lang="it">La Tournée dei Quattro Trampolini prosegue a Garmisch-Partenkirchen con la tradizionale gara di Capodanno sul trampolino olimpico HS142.</desc>
   </programme>
   <programme start="20270102040500 +0200" stop="20270102053000 +0200" channel="RaiSport.it">
-    <title lang="it">Pallanuoto Maschile: Sardinia Cup 2026 3a giornata: Italia - Croazia</title>
-    <desc lang="it">Pallanuoto Maschile: Sardinia Cup 2026 3a giornata: Italia - Croazia</desc>
+    <title lang="it">Pallanuoto Maschile: Sardinia Cup 2026 - 3a giornata: Italia - Croazia</title>
+    <desc lang="it">Il Settebello chiude il 2026 affrontando la Croazia nell'ultima giornata della Sardinia Cup. Alla piscina di Terramaini di Cagliari, gli azzurri di Alessandro Campagna sostengono l'ultimo test del quadrangolare internazionale in vista della Coppa del Mondo di Istanbul.</desc>
   </programme>
   <programme start="20270102053000 +0200" stop="20270102060000 +0200" channel="RaiSport.it">
-    <title lang="it">Ciclocross: Giro delle Regioni 6a tappa:</title>
-    <desc lang="it">Ciclocross: Giro delle Regioni 6a tappa: San Colombano Certenoli</desc>
+    <title lang="it">Ciclocross: Giro delle Regioni 2026 - 6a tappa: San Colombano</title>
+    <desc lang="it">San Colombano Certenoli ospita il 6° Gran Premio Val Fontanabuona, sesta e ultima tappa del Giro delle Regioni di ciclocross 2026. Un percorso lungo il fiume Entella, tra tratti veloci, ostacoli e passaggi in contropendenza, decide le classifiche finali del circuito.</desc>
   </programme>
   <programme start="20270102060000 +0200" stop="20270102070000 +0200" channel="RaiSport.it">
     <title lang="it">Radiocorsa</title>
