@@ -12,41 +12,9 @@
     <display-name lang="it">Pluto TV Serie Sci-Fi</display-name>
     <icon src="https://images.pluto.tv/channels/67ed14aaf7c5d70b9089c3bf/colorLogoPNG_1750259768860.png"></icon>
   </channel>
-  <programme start="20261231120000 +0200" stop="20261231161140 +0200" channel="pluto_film_tv">
+  <programme start="20270101020000 +0200" stop="20270101062630 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261231161140 +0200" stop="20261231175140 +0200" channel="pluto_film_tv">
-    <title lang="it">Alex &amp; Emma</title>
-    <desc lang="it">Alex è uno scrittore pieno di debiti. Deve scrivere un romanzo entro un mese per avere il denaro con cui saldarli. Contatta la stenografa Emma per aiutarlo nell'impresa. Tra i due si instaura un rapporto che va oltre quello professionale.</desc>
-  </programme>
-  <programme start="20261231175140 +0200" stop="20261231194619 +0200" channel="pluto_film_tv">
-    <title lang="it">Sweetness in the Belly</title>
-    <desc lang="it">Lilly, di origini inglesi, fugge dall'Etiopia per raggiungere l'Inghilterra durante la guerra civile, e, nel complesso in cui vive, inizia una missione per riunire le famiglie disperse e ritrovare Aziz, il suo amato scomparso in circostanze misteriose.</desc>
-  </programme>
-  <programme start="20261231194619 +0200" stop="20261231220028 +0200" channel="pluto_film_tv">
-    <title lang="it">Istruzioni non incluse</title>
-    <desc lang="it">Valentin è un playboy di Acapulco. Un giorno sulla sua porta viene lasciata una bambina e l'uomo decide di crescerla come fosse sua, cambiando così stile di vita ed arrivando a conquistare Hollywood come stuntman.</desc>
-  </programme>
-  <programme start="20261231220028 +0200" stop="20270101000828 +0200" channel="pluto_film_tv">
-    <title lang="it">Chiedi Alla Polvere</title>
-    <desc lang="it">Nella Los Angeles della Grande Depressione si incontrano lo scrittore italo-americano Arturo e la cameriera messicana Camilla. Lui sogna di scrivere il romanzo della vita, lei di sposare un uomo ricco e cambiare le sue umili sorti.</desc>
-  </programme>
-  <programme start="20270101000828 +0200" stop="20270101015513 +0200" channel="pluto_film_tv">
-    <title lang="it">I See You</title>
-    <desc lang="it">Un uomo scopre che la moglie lo tradisce ma i due decidono di stare insieme. Qualche tempo dopo una presenza maligna comincia però a colpire la loro famiglia e a mettere in pericolo loro figlio.</desc>
-  </programme>
-  <programme start="20270101015513 +0200" stop="20270101033013 +0200" channel="pluto_film_tv">
-    <title lang="it">Josie - Tentazioni pericolose</title>
-    <desc lang="it">Dylan gestisce un motel in una tranquilla città del Sud. Un giorno incontra Josie, un'adolescente molto matura per la sua età, con cui stringe amicizia. Ma quando il passato della ragazza viene alla luce, si manifestano anche le sue reali intenzioni.</desc>
-  </programme>
-  <programme start="20270101033013 +0200" stop="20270101051330 +0200" channel="pluto_film_tv">
-    <title lang="it">Eden</title>
-    <desc lang="it">Eden è una giovane ragazza coreana-americana, rapita e costretta a prostituirsi nel Nevada. Nei due anni di prigionia, Eden unisce le forze con i suoi rapitori in una disperata lotta per la sopravvivenza, fino al riscatto finale.</desc>
-  </programme>
-  <programme start="20270101051330 +0200" stop="20270101062630 +0200" channel="pluto_film_tv">
-    <title lang="it">Affittasi</title>
-    <desc lang="it">Dopo una lunga ricerca Clara e Mariosono convinti di aver trovato la casa giusta per loro. Dopo aver firmato il contratto scopriranno di essersi sbagliati: la casa è un incubo. Dormire sarà impossibile per tutti.</desc>
   </programme>
   <programme start="20270101062630 +0200" stop="20270101083430 +0200" channel="pluto_film_tv">
     <title lang="it">Chiedi Alla Polvere</title>
@@ -76,61 +44,53 @@
     <title lang="it">La sera di tutti i giorni</title>
     <desc lang="it">La sera di tutti i giorni, il film diretto da Felix Tissi, racconta storie slegate ma unite dal tema della vecchiaia, attraverso i temi dell'amore e della morte.</desc>
   </programme>
-  <programme start="20270101190411 +0200" stop="20270102000000 +0200" channel="pluto_film_tv">
+  <programme start="20270101190411 +0200" stop="20270101203150 +0200" channel="pluto_film_tv">
+    <title lang="it">Black Bits</title>
+    <desc lang="it">Aggirare e derubare la Black Bits, società attiva nel dark web, sembrava un'impresa impossibile che Dora e Beth hanno però portato a termine. Adesso sono in possesso di due neurochip di ultima generazione dall'inestimabile valore.</desc>
+  </programme>
+  <programme start="20270101203150 +0200" stop="20270101220150 +0200" channel="pluto_film_tv">
+    <title lang="it">L'amore non basta</title>
+    <desc lang="it">Martina è un'assistente di volo. Durante un volo conosce Angelo, un ragazzo timido e introverso che come lei vive in un piccolo paese dell'Abruzzo. Scopriranno invece di conoscersi da molto tempo.</desc>
+  </programme>
+  <programme start="20270101220150 +0200" stop="20270102000250 +0200" channel="pluto_film_tv">
+    <title lang="it">Half Nelson</title>
+    <desc lang="it">Candidatura agli Oscar per Ryan Gosling. Dan è un insegnante di scuola pubblica, brillante e capace di motivare i suoi allievi nonostante le difficoltà della vita di periferia. Nel privato però affoga i suoi tormenti nell'abuso di alcool e droghe.</desc>
+  </programme>
+  <programme start="20270102000250 +0200" stop="20270102014501 +0200" channel="pluto_film_tv">
+    <title lang="it">Boon - Il sicario</title>
+    <desc lang="it">Il mercenario Nick Boon sta cercando di espiare la sua vita come esecutore. In fuga dal suo passato, Boon si trasferisce in una zona remota del Pacifico nord-occidentale dove incontra Catherine, una vedova in difficoltà, e suo figlio.</desc>
+  </programme>
+  <programme start="20270102014501 +0200" stop="20270102031801 +0200" channel="pluto_film_tv">
+    <title lang="it">General Commander</title>
+    <desc lang="it">Un agente segreto ha visto morire uno dei suoi uomini durante un'operazione. Deciso a vendicarsi contro Orsini, capo mafioso responsabile della morte del collega, non ha il sostegno della CIA ed è costretto a formare una squadra tutta sua.</desc>
+  </programme>
+  <programme start="20270102031801 +0200" stop="20270102051058 +0200" channel="pluto_film_tv">
+    <title lang="it">L'Ora della Verità</title>
+    <desc lang="it">Una drammatica corsa contro il tempo per scoprire la verità e salvare una donna. Frank, ex avvocato, si guadagna da vivere pubblicando le ultime lettere dei condannati. Quando riceve la lettera di Cory, decide di conoscerla e di salvarla.</desc>
+  </programme>
+  <programme start="20270102051058 +0200" stop="20270102065258 +0200" channel="pluto_film_tv">
+    <title lang="it">Stranded</title>
+    <desc lang="it">Quando un meteorite si scontra con la loro stazione spaziale, Gerard e l'equipaggio scoprono che le spore del meteorite sono in grado di riprodursi e mutare forma. Ava, unica donna, viene infettata e mostra da subito i segni di una rapida gravidanza.</desc>
+  </programme>
+  <programme start="20270102065258 +0200" stop="20270102082037 +0200" channel="pluto_film_tv">
+    <title lang="it">Black Bits</title>
+    <desc lang="it">Aggirare e derubare la Black Bits, società attiva nel dark web, sembrava un'impresa impossibile che Dora e Beth hanno però portato a termine. Adesso sono in possesso di due neurochip di ultima generazione dall'inestimabile valore.</desc>
+  </programme>
+  <programme start="20270102082037 +0200" stop="20270102140000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20270102000000 +0200" stop="20270102120000 +0200" channel="pluto_film_tv">
+  <programme start="20270102140000 +0200" stop="20270103020000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20270102120000 +0200" stop="20270102180000 +0200" channel="pluto_film_tv">
+  <programme start="20270103020000 +0200" stop="20270103080000 +0200" channel="pluto_film_tv">
     <title lang="it">Pluto TV Film</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261231120000 +0200" stop="20261231152036 +0200" channel="pluto_film_azione">
+  <programme start="20270101020000 +0200" stop="20270101064828 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261231152036 +0200" stop="20261231171036 +0200" channel="pluto_film_azione">
-    <title lang="it">Striscia Vincente</title>
-    <desc lang="it">Un padre di famiglia riesce a escogitare un sistema per vincere alla roulette grazie ad abili trucchi mentali e calcoli matematici.</desc>
-  </programme>
-  <programme start="20261231171036 +0200" stop="20261231184336 +0200" channel="pluto_film_azione">
-    <title lang="it">400 giorni</title>
-    <desc lang="it">Quattro astronauti sono scelti dal governo americano per simulare una missione su un lontano pianeta e vengono rinchiusi in un sofisticato bunker sotterraneo per 400 giorni.</desc>
-  </programme>
-  <programme start="20261231184336 +0200" stop="20261231203536 +0200" channel="pluto_film_azione">
-    <title lang="it">Furious Speed - Curve Pericolose</title>
-    <desc lang="it">Mikel, fidanzato con la ricca ereditiera di una famiglia di gioiellieri, non riesce a resistere al fascino della bella cameriera Ari che, dopo aver trascorso una notte di fuoco insieme, lo trascina nel mondo delle corse clandestine.</desc>
-  </programme>
-  <programme start="20261231203536 +0200" stop="20261231213142 +0200" channel="pluto_film_azione">
-    <title lang="it">Lupin the 3rd: Ishikawa Goemon. Getto di sangue</title>
-    <desc lang="it">Il giovane Goemon diventa guardia del corpo di un boss della malavita, ma un avversario implacabile lo uccide. Per salvare il proprio onore, il samurai deve affrontare una sanguinosa sfida mettendo in gioco la propria vita.</desc>
-  </programme>
-  <programme start="20261231213142 +0200" stop="20261231223215 +0200" channel="pluto_film_azione">
-    <title lang="it">Lupin the 3rd: La bugia di Mine Fujiko</title>
-    <desc lang="it">Fujiko fugge con Gene, che conosce la posizione di 500 milioni sottratti a Godfrey Mining. Sono braccati da Binkam, assassino della società, coinvolgendo Lupin e Jigen in una sfida mortale per il bottino.</desc>
-  </programme>
-  <programme start="20261231223215 +0200" stop="20270101000741 +0200" channel="pluto_film_azione">
-    <title lang="it">Flight of fear - Terrore ad alta quota</title>
-    <desc lang="it">I passeggeri e l'equipaggio di un volo internazionale vengono attaccati da forze invisibili ed inquietanti che minacciano tutti a bordo, scatenando panico e caos.</desc>
-  </programme>
-  <programme start="20270101000741 +0200" stop="20270101015216 +0200" channel="pluto_film_azione">
-    <title lang="it">Gamer</title>
-    <desc lang="it">In un futuro gioco di controllo mentale, i condannati a morte sono costretti a combattere in un ambiente senza speranza. Il condannato Kable è controllato da Simon e deve sopravvivere a trenta sessioni per essere liberato.</desc>
-  </programme>
-  <programme start="20270101015216 +0200" stop="20270101032616 +0200" channel="pluto_film_azione">
-    <title lang="it">Heatstroke - Caccia selvaggia</title>
-    <desc lang="it">Un'operatrice umanitaria in Sudafrica affronta una prova di sopravvivenza quando il fidanzato viene ucciso da trafficanti d'armi. Obbligata ad attraversare un territorio ostile, dovrà proteggere l'ostinata figlia adolescente di lui.</desc>
-  </programme>
-  <programme start="20270101032616 +0200" stop="20270101050316 +0200" channel="pluto_film_azione">
-    <title lang="it">Morning Star</title>
-    <desc lang="it">In un'epica battaglia un Principe chiede a un Guerriero di trasmettere la notizia della sua morte a suo padre il Re.</desc>
-  </programme>
-  <programme start="20270101050316 +0200" stop="20270101064828 +0200" channel="pluto_film_azione">
-    <title lang="it">Backtrace</title>
-    <desc lang="it">Dai produttori di Escape Plan, un action con Sylvester Stallone e Matthew Modine. Dopo una rapina fallita, un criminale con amnesia finisce in ospedale psichiatrico. Dopo 7 anni, è costretto a evadere mentre un siero gli fa rivivere il passato.</desc>
   </programme>
   <programme start="20270101064828 +0200" stop="20270101092728 +0200" channel="pluto_film_azione">
     <title lang="it">T-34 Eroi D'Acciaio</title>
@@ -156,89 +116,53 @@
     <title lang="it">Trading Paint - Oltre La Leggenda</title>
     <desc lang="it">Cam, figlio di Sam Munroe (John Travolta), lascia la squadra del padre per correre con i rivali guidati da Linsky (Michael Madsen). Tra padre e figlio nasce una forte rivalità che si sfoga in una gara mozzafiato per il titolo di campione</desc>
   </programme>
-  <programme start="20270101185857 +0200" stop="20270102000000 +0200" channel="pluto_film_azione">
+  <programme start="20270101185857 +0200" stop="20270101204934 +0200" channel="pluto_film_azione">
+    <title lang="it">Crypto</title>
+    <desc lang="it">Martin, incaricato di indagare sul riciclaggio, viene mandato nella sua città natale, dove si trova tra legami familiari in crisi e un oscuro mondo di hacker, criptovalute e corruzione. Più si avvicina alla verità, più mette a rischio tutto ciò che ha.</desc>
+  </programme>
+  <programme start="20270101204934 +0200" stop="20270101223040 +0200" channel="pluto_film_azione">
+    <title lang="it">The Gaelic King</title>
+    <desc lang="it">Un fantasy ambientato nella Scozia dell` 800 d.C.: quando il male dilaga solo il re può fermarlo</desc>
+  </programme>
+  <programme start="20270101223040 +0200" stop="20270102005106 +0200" channel="pluto_film_azione">
+    <title lang="it">Ashfall - The Final Countdown</title>
+    <desc lang="it">Il Monte Paektu, un vulcano attivo al confine tra la Cina e la Corea del Nord, erutta improvvisamente, provocando forti terremoti in tutta la penisola coreana.</desc>
+  </programme>
+  <programme start="20270102005106 +0200" stop="20270102023006 +0200" channel="pluto_film_azione">
+    <title lang="it">Sherlock Holmes: notti di terrore</title>
+    <desc lang="it">Il celebre detective londinese indaga sui delitti di Jack lo squartatore. Holmes riuscirà a identificare ed eliminare il maniaco assassino, ma la verità non potrà essere rivelata, coinvolgendo direttamente la nobiltà britannica.</desc>
+  </programme>
+  <programme start="20270102023006 +0200" stop="20270102035506 +0200" channel="pluto_film_azione">
+    <title lang="it">Bloodrayne: Il Terzo Reich</title>
+    <desc lang="it">Rayne combatte contro i Nazisti nell'Europa della Seconda Guerra Mondiale.</desc>
+  </programme>
+  <programme start="20270102035506 +0200" stop="20270102053542 +0200" channel="pluto_film_azione">
+    <title lang="it">Jimmy Bobo - Bullet to the Head</title>
+    <desc lang="it">Dopo aver assistito alla morte dei rispettivi partner, un assassino di New Orleans e un detective di Washington si alleano per abbattere il nemico comune.</desc>
+  </programme>
+  <programme start="20270102053542 +0200" stop="20270102065942 +0200" channel="pluto_film_azione">
+    <title lang="it">Dinosaur world</title>
+    <desc lang="it">Un gruppo di abili gamer accetta di partecipare ad un pericoloso gioco in realtà aumentata, che mette in palio un cospicuo premio in denaro. Per trionfare dovranno darsi la caccia in un'arena virtuale popolata da preistorici dinosauri.</desc>
+  </programme>
+  <programme start="20270102065942 +0200" stop="20270102083549 +0200" channel="pluto_film_azione">
+    <title lang="it">Project Legion</title>
+    <desc lang="it">La storia di un giovane, che si ritrova intrappolato nel suo appartamento, mentre fuori dalla porta d'ingresso si è radunato un gruppo di zombie, che preme per entrare. L'uomo dovrà escogitare un piano per superare la notte, sopravvivere e fuggire.</desc>
+  </programme>
+  <programme start="20270102083549 +0200" stop="20270102140000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20270102000000 +0200" stop="20270102120000 +0200" channel="pluto_film_azione">
+  <programme start="20270102140000 +0200" stop="20270103020000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20270102120000 +0200" stop="20270102180000 +0200" channel="pluto_film_azione">
+  <programme start="20270103020000 +0200" stop="20270103080000 +0200" channel="pluto_film_azione">
     <title lang="it">Pluto TV Film Azione</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20261231120000 +0200" stop="20261231161732 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20270101020000 +0200" stop="20270101062614 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
-  </programme>
-  <programme start="20261231161732 +0200" stop="20261231170723 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: I Nubbini</title>
-    <desc lang="it">Quando una coppia di anormali carini, pelosi e apparentemente innocui viene portata per uno studio scientifico, la squadra del Santuario inizia a mostrare alcune attrazioni animali nascoste l'una per l'altra.</desc>
-  </programme>
-  <programme start="20261231170723 +0200" stop="20261231175706 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Sanctuary: I Cinque</title>
-    <desc lang="it">Durante una riunione segreta a Roma, Magnus incontra Nikola Tesla, che le confida che la Cabala è venuta a vendicarsi. Magnus si accorge che la lealtà di Tesla potrebbe non essere così salda come quando facevano parte di un ordine chiamato I Cinque.</desc>
-  </programme>
-  <programme start="20261231175706 +0200" stop="20261231184606 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Sotto la notte</title>
-    <desc lang="it">Dopo essere stato abbandonato vicino ad un buco nero, il capitano Dylan Hunt viene ritrovata da una nave  di salvataggio mercenaria e scopre di essere rimasto ibernato per 300 anni.</desc>
-  </programme>
-  <programme start="20261231184606 +0200" stop="20261231193506 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Una fiamma di dichiarazione</title>
-    <desc lang="it">Dylan protegge l'Andromeda dai mercenari mentre Beka comincia a chiedersi se stanno combattendo la fazione sbagliata.</desc>
-  </programme>
-  <programme start="20261231193506 +0200" stop="20261231202406 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Perdere il lampo fatidico</title>
-    <desc lang="it">Dylan trova una stazione spaziale popolata da bambini che credono che lui sia per lì per portare la pace e uccidere i loro nemici.</desc>
-  </programme>
-  <programme start="20261231202406 +0200" stop="20261231211306 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: D meno zero</title>
-    <desc lang="it">L'equipaggio dell’Andromeda sta ancora imparando come lavorare insieme mentre vengono attaccati dai Risolutori.</desc>
-  </programme>
-  <programme start="20261231211306 +0200" stop="20261231220206 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Doppia elica</title>
-    <desc lang="it">L'Andromeda è coinvolta in una faida tra un pianeta Than e una colonia nietzscheana.</desc>
-  </programme>
-  <programme start="20261231220206 +0200" stop="20261231225106 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Andromeda: Angelo oscuro, demone luminoso</title>
-    <desc lang="it">Uno slipstream catapulta l'Andromeda indietro nel tempo a poco prima della caduta del Commonwealth. L'equipaggio deve intervenire per proteggere la storia.</desc>
-  </programme>
-  <programme start="20261231225106 +0200" stop="20261231234632 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Un uomo senza nome</title>
-    <desc lang="it">Due villaggi rivali lottano per la sopravvivenza nei boschi della Russia medievale. Da una parte, la giovane guaritrice Draha riesce a salvare la vita di uno sconosciuto, provocando la rabbia di un potente stregone mentre l'impavida tribù Avari avanza</desc>
-  </programme>
-  <programme start="20261231234632 +0200" stop="20270101003635 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Il rito</title>
-    <desc lang="it">Draha riesce a risvegliare lo sconosciuto che ha perso ogni ricordo. I due devono gli abitanti del villaggio che istigati dallo stregone Carad vedono nel giovane un presagio di sventura. Raduz si è incoronato re e ha imposto un regno di terrore.</desc>
-  </programme>
-  <programme start="20270101003635 +0200" stop="20270101012503 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Il sacrificio</title>
-    <desc lang="it">Quando viene trovato il corpo inerme di una ragazza, la colpa ricade sul Vlad. A Farnau, le speranze di Raduz di produrre un erede sembrano concretizzarsi, ma nuove minacce nascono all’interno della sua corte.</desc>
-  </programme>
-  <programme start="20270101012503 +0200" stop="20270101022154 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: La reliquia</title>
-    <desc lang="it">Dopo il rilascio di Vlad, Belo scopre un'antica reliquia che evoca ricordi nella mente dello sconosciuto. Nel frattempo, i piani di Lada e Carad iniziano a disfarsi mentre la tensione e gli intrighi politici iniziano a prendere il sopravvento</desc>
-  </programme>
-  <programme start="20270101022154 +0200" stop="20270101031031 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Il muto</title>
-    <desc lang="it">Quando gli Avari finalmente arrivano alla periferia di Grandevalle, Vlad rivela le sue doti di guerriero. A Farnau, la stregoneria di Carad si è ritorta contro di lui e il destino di Lada ora è appeso a un filo.</desc>
-  </programme>
-  <programme start="20270101031031 +0200" stop="20270101040052 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Il traditore</title>
-    <desc lang="it">Un vecchio amico del passato viene in soccorso di Lada e la invita a incontrare Belo. Vlad, dopo aver respinto l’avanzata degli Avari, diventa sempre più popolare tra la gente di Grandevalle mentre sorgono sospetti contro Carad.</desc>
-  </programme>
-  <programme start="20270101040052 +0200" stop="20270101045017 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Il mercante</title>
-    <desc lang="it">Infine, consapevole del suo illustre passato nella terra dei franchi, Vlad intraprende un viaggio di ritorno a casa, solo per incontrare le ombre del suo travagliato passato</desc>
-  </programme>
-  <programme start="20270101045017 +0200" stop="20270101053532 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Morena</title>
-    <desc lang="it">In un flashback, Vlad percorre una nuova rotta verso est. Draha e le sue amiche cercano l'aiuto degli dei nella loro lotta contro la magia nera di Carad.</desc>
-  </programme>
-  <programme start="20270101053532 +0200" stop="20270101062614 +0200" channel="pluto_serie_sci-fi">
-    <title lang="it">Slavs: Il solstizio</title>
-    <desc lang="it">Con l'avvicinarsi del solstizio d'estate, Grandevalle è in subbuglio alla ricerca di un nuovo capotribù. Raduz riesce ad estendere il suo potere fuori da Furnau. Durante la celebrazione del solstizio, un'orgia di massa porterà a nuove rivelazioni</desc>
   </programme>
   <programme start="20270101062614 +0200" stop="20270101071430 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Slavs: Il salvatore</title>
@@ -296,15 +220,83 @@
     <title lang="it">Sanctuary: L'elogio Funebre</title>
     <desc lang="it">La dottoressa Helen Magnus lotta per trovare una chiusura dopo la distruzione di molti Santuari in tutto il mondo, mentre la squadra si prepara ad elaborare e ospitare centinaia di anormali espropriati che cercano rifugio nel Santuario di Magnus.</desc>
   </programme>
-  <programme start="20270101181420 +0200" stop="20270102000000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20270101181420 +0200" stop="20270101190320 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Una Salus Victus</title>
+    <desc lang="it">L’Andromeda ha il compito di scortare le navi mediche attraverso lo spazio Drago-Kazov.</desc>
+  </programme>
+  <programme start="20270101190320 +0200" stop="20270101195220 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Incendi domestici</title>
+    <desc lang="it">Un pianeta abitato da superstiti del Commonwealth guidato dall'ex compagna di Dylan viene invitato a entrare a far parte del Nuovo Commonwealth. Ma sembra che i Magog stiano giocando sporco quando il pianeta vota contro l’unione.</desc>
+  </programme>
+  <programme start="20270101195220 +0200" stop="20270101204120 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Nel labirinto</title>
+    <desc lang="it">Un agente dell'Abisso cerca di convincere Harper a unirsi al Magog.</desc>
+  </programme>
+  <programme start="20270101204120 +0200" stop="20270101213020 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Il principe</title>
+    <desc lang="it">Dylan and Tyr salvano un giovane principe da una rivolta che uccide il resto della sua famiglia e viene chiesto loro di diventare suoi consiglieri.</desc>
+  </programme>
+  <programme start="20270101213020 +0200" stop="20270101221920 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Bunker Hill</title>
+    <desc lang="it">Dylan e la flotta del New Commonwealth affrontano la flotta Drago-Kazov, che si dimostra essere molto più grande del previsto.</desc>
+  </programme>
+  <programme start="20270101221920 +0200" stop="20270101230820 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Ouroboros</title>
+    <desc lang="it">Le uova Magog di Harper stanno iniziando a schiudersi, quindi il team costruisce una macchina Teseract.</desc>
+  </programme>
+  <programme start="20270101230820 +0200" stop="20270101235720 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Lava e missili</title>
+    <desc lang="it">Dylan prende il controllo di una chiatta turistica nel tentativo di sfuggire ai mercenari.</desc>
+  </programme>
+  <programme start="20270101235720 +0200" stop="20270102004714 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Il Supereroe</title>
+    <desc lang="it">La dottoressa Magnus indaga su un improbabile "supereroe" che è intento a contrastare il crimine in città. Ma le sue buone azioni stanno interferendo con il lavoro del Santuario e minacciando involontariamente le vite di persone innocenti ovunque.</desc>
+  </programme>
+  <programme start="20270102004714 +0200" stop="20270102013714 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Notte Della Terra</title>
+    <desc lang="it">La dottoressa Helen Magnus si sveglia per trovare il Santuario in rovina e l'intera città decimata, senza alcun ricordo di come sia avvenuta la devastazione.</desc>
+  </programme>
+  <programme start="20270102013714 +0200" stop="20270102022603 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Il Mostro In Noi</title>
+    <desc lang="it">La dott.ssa Magnus lotta per salvare la vita di uno dei ricercatori del Santuario che è stato attaccato da un Anormale addomesticato. Henry cerca di capire cosa, o chi, abbia causato la reazione così violenta dell'Anormale.</desc>
+  </programme>
+  <programme start="20270102022603 +0200" stop="20270102031603 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: La Triade</title>
+    <desc lang="it">Will si mette contro i capi della Rete dei Santuari per difendere Magnus che è accusata di un omicidio. Ma mentre le prove si accumulano contro di lei, anche Will ha difficoltà a trovare un modo per difendere in modo convincente la sua innocenza.</desc>
+  </programme>
+  <programme start="20270102031603 +0200" stop="20270102040456 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: S.O.S In Alto Mare</title>
+    <desc lang="it">Magnus e Will si schiantano con il loro elicottero in un pozzo petrolifero abbandonato nel Golfo del Messico insieme a una creatura marina arrabbiata... senza via di fuga.</desc>
+  </programme>
+  <programme start="20270102040456 +0200" stop="20270102045350 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Fuoco Purificatore</title>
+    <desc lang="it">Magnus si riunisce con un vecchio amico, Jimmy che sta aiutando a trasportare un prezioso Anormale al Santuario. Ma l'Anormale attira l'attenzione di una pericolosa folla, mandando Jimmy a nascondersi, e Kate insieme a lui.</desc>
+  </programme>
+  <programme start="20270102045350 +0200" stop="20270102054250 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Sanctuary: Il Dominio Del Mondo</title>
+    <desc lang="it">Magnus e Will indagano su una serie di inspiegabili sparizioni di adolescenti e li rintracciano in un'insolita clinica di riabilitazione in Messico... gestita da un vecchio amico di Magnus - con un'agenda mortale.</desc>
+  </programme>
+  <programme start="20270102054250 +0200" stop="20270102063150 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Ricordati di tutti i miei peccati</title>
+    <desc lang="it">Qualcosa va storto durante l’identificazione di un corpo quando si scopre che l'ex collega di Beka non è affatto morto.</desc>
+  </programme>
+  <programme start="20270102063150 +0200" stop="20270102072050 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: Danza delle effimere</title>
+    <desc lang="it">L’Andromeda soccorre dei vagabondi in fin di vita che presto si trasformano in zombie controllati da una mente collettiva.</desc>
+  </programme>
+  <programme start="20270102072050 +0200" stop="20270102080950 +0200" channel="pluto_serie_sci-fi">
+    <title lang="it">Andromeda: In cielo ora sono tre</title>
+    <desc lang="it">Il motore della creazione è in grado di riscrivere l'universo secondo i desideri del proprietario. Dylan, Beka e Trance devono fare in modo di ottenerlo prima che qualcuno con piani loschi ne entri in possesso.</desc>
+  </programme>
+  <programme start="20270102080950 +0200" stop="20270102140000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20270102000000 +0200" stop="20270102120000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20270102140000 +0200" stop="20270103020000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
-  <programme start="20270102120000 +0200" stop="20270102180000 +0200" channel="pluto_serie_sci-fi">
+  <programme start="20270103020000 +0200" stop="20270103080000 +0200" channel="pluto_serie_sci-fi">
     <title lang="it">Pluto TV Serie Sci-Fi</title>
     <desc lang="it">no info available</desc>
   </programme>
